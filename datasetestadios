@@ -1,0 +1,918 @@
+Confederation;Stadium;City;HomeTeams;Capacity;Country;Unnamed: 6;Lat;Lon;Coord_Origen
+UEFA;Stadiumi Flamurtari;Vlorë;Flamurtari Vlorë;8200;Albania;;40.455.981;194.888.428;estadio
+UEFA;Stadiumi Niko Dovana;Durrës;Teuta;12040;Albania;;413.261.385;19.449.737;estadio
+UEFA;Stadiumi Selman Stërmasi;Tirana;KF Tirana, Dinamo, Partizani;9500;Albania;;413.189.492;19.811.249;estadio
+UEFA;Stadiumi Skënderbeu;Korçë;Skënderbeu;7500;Albania;;406.261.504;207.828.027;estadio
+UEFA;Hrazdan Stadion;Yerevan;Ararat, Kilikia;54208;Armenia;;401.803.671;444.946.703;estadio
+UEFA;Republican Stadion;Yerevan;Pyunik, Uliss;14403;Armenia;;401.720.153;445.255.451;estadio
+UEFA;Allianz Stadion;Vienna;Rapid;28345;Austria;;481.979.993;162.651.551;estadio
+UEFA;Casino-Stadion;Bregenz;Schwarz-Weiß;11112;Austria;;475.034.751;97.347.921;estadio
+UEFA;Ernst-Happel-Stadion;Vienna;-;50865;Austria;;482.071.894;164.209.171;estadio
+UEFA;Fußballakademie Burgenland;Mattersburg;SV Mattersburg;2500;Austria;;477.422.139;163.803.382;estadio
+UEFA;Generali-Arena;Vienna;Austria;13500;Austria;;481.624.078;163.883.392;estadio
+UEFA;Gernot Langes Stadion;Wattens;WSG Wattens;5200;Austria;;472.950.988;11.582.436;estadio
+UEFA;Hohe Warte;Vienna;First Vienna;6000;Austria;;482.500.411;163.550.211;estadio
+UEFA;Lavanttal-Arena;Wolfsberg;WAC;7300;Austria;;468.261.592;148.510.892;estadio
+UEFA;Linzer Stadion;Linz;Blau-Weiß;21005;Austria;;482.935.745;142.765.553;estadio
+UEFA;Merkur Arena;Graz;Grazer AK, SK Sturm;15400;Austria;;470.463.666;15.454.008;estadio
+UEFA;NV Arena;Sankt Pölten;SKN St Pölten;8000;Austria;;482.209.191;156.543.466;estadio
+UEFA;Pappelstadion;Mattersburg;SV Mattersburg;18000;Austria;;477.394.386;164.063.198;estadio
+UEFA;Red Bull Arena;Salzburg;Salzburg;31895;Austria;;478.163.956;129.982.439;estadio
+UEFA;Sonnenseestadion;Ritzing;SC Ritzing, SC Eisenstadt;5000;Austria;;476.035.842;164.933.556;estadio
+UEFA;Sportplatz Lend;Hall in Tirol;SV Hall;2000;Austria;;472.777.441;115.134.899;estadio
+UEFA;Stadion Donawitz;Leoben;DSV Leoben;6000;Austria;;473.768.118;150.788.202;estadio
+UEFA;Stadion Schuberth;Melk;SC Melk;2500;Austria;;482.190.315;153.463.884;estadio
+UEFA;Stadion Tivoli NEU;Innsbruck;Wacker;16008;Austria;;472.558.789;11.412.068;estadio
+UEFA;Wörthersee Stadion;Klagenfurt am Wörthersee;SK Austria;31957;Austria;;466.087.926;142.774.359;estadio
+UEFA;Bakcell Arena;Baku;-;11000;Azerbaijan;;404.001.612;499.439.319;estadio
+UEFA;Bakı Olimpiya Stadionu;Baku;-;69870;Azerbaijan;;40.429.982;49.919.531;estadio
+UEFA;Şəfa  Stadionu;Baku;Inter, Olimpik, Standard;7535;Azerbaijan;;404.109;498.978.837;estadio
+UEFA;Borisov Arena;Borisov;BATE;13121;Belarus;;541.928.314;284.767.187;estadio
+UEFA;Neman Stadion;Grodno;Neman;8800;Belarus;;536.889.312;23.820.839;estadio
+UEFA;Stadion Torpedo;Zhodino;Torpedo-BelAZ;6542;Belarus;;540.923.543;28.320.004;estadio
+UEFA;Stadion Torpedo;Minsk;Torpedo Minsk;5200;Belarus;;540.923.543;28.320.004;estadio
+UEFA;Stadion Traktor;Minsk;MTZ-RIPO, Zvezda-VA-BGU;17586;Belarus;;538.814.905;276.175.035;estadio
+UEFA;AFAS Stadion;Mechelen;KV Mechelen;16672;Belgium;;510.370.954;44.863.869;estadio
+UEFA;Albertparkstadion;Ostenda;KV Oostende;8000;Belgium;;512.161.247;28.863.469;estadio
+UEFA;Bosuil Stadion;Antwerp;Royal FC;15975;Belgium;;512.325.696;44.717.722;estadio
+UEFA;Constant Vanden Stock Stadion;Brussels;Anderlecht;28063;Belgium;;508.340.203;42.978.564;estadio
+UEFA;De Leunen;Geel;ASV Geel;10524;Belgium;;511.742.677;49.722.612;estadio
+UEFA;Edmond Machtens-Stadion;Sint-Jans-Molenbeek;FC Brussels;15266;Belgium;;508.550.714;43.104.985;estadio
+UEFA;Freethiel;Beveren;Waasland-Beveren;13290;Belgium;;512.141.336;424.388;estadio
+UEFA;Ghelamco Arena;Gent;KAA Gent;19999;Belgium;;510.160.755;37.325.263;estadio
+UEFA;Herman Vanderpoortenstadion;Lier;Lierse;15500;Belgium;;511.440.102;45.739.644;estadio
+UEFA;Jan Breydel Stadion;Brugge;Club Brugge, Cercle Brugge;29022;Belgium;;511.933.461;31.805.853;estadio
+UEFA;King Power at Den Dreef Stadion;Leuven;OH Leuven;10020;Belgium;;508.684.105;46.942.994;estadio
+UEFA;Olympisch Stadion;Antwerp;Beerschot Wilrijk;12771;Belgium;;511.850.755;43.820.246;estadio
+UEFA;Pierre Cornelisstadion;Aalst;Eendracht;6294;Belgium;;509.502.691;40.447.221;estadio
+UEFA;Regenboogstadion;Waregem;Zulte;11020;Belgium;;508.830.646;34.290.577;estadio
+UEFA;Staaien;Sint-Truiden;St-Truiden VV;12125;Belgium;;508.137.584;51.683.566;estadio
+UEFA;Stade Charles Tondreau;Mons;RAEC Mons;12662;Belgium;;504.619.119;39.636.725;estadio
+UEFA;Stade de la Neuville;Charleroi;ROC de Charleroi;12164;Belgium;;504.086.867;44.569.205;estadio
+UEFA;Stade de Sclessin;Liège;Standard;30023;Belgium;;506.098.727;55.435.116;estadio
+UEFA;Stade du Pays de Charleroi;Charleroi;Charleroi;14000;Belgium;;504.146.057;44.537.327;estadio
+UEFA;Stade du Tivoli;La Louvière;UR La Louvière Centre;12500;Belgium;;504.782.179;4.200.876;estadio
+UEFA;t’Kuipje;Westerlo;KVC Westerlo;10278;Belgium;;510.942.046;49.291.728;estadio
+UEFA;Stadion Banja Ilidža;Gradačac;Zvijezda;5000;Bosnia-Herzegovina;;448.871.595;184.126.652;estadio
+UEFA;Stadion Bilino Polje;Zenica;Čelik;18000;Bosnia-Herzegovina;;442.057.995;179.071.606;estadio
+UEFA;Stadion Gradski;Banja Luka;Borac;9730;Bosnia-Herzegovina;;447.761.048;17.199.612;estadio
+UEFA;Stadion Gradski;Ugljevik;Rudar;8000;Bosnia-Herzegovina;;44.690.869;189.882.751;estadio
+UEFA;Stadion Grbavica;Sarajevo;Željezničar, Olimpik;16100;Bosnia-Herzegovina;;438.465.784;183.875.944;estadio
+UEFA;Stadion Jedinstvo;Bihać;Jedinstvo;7500;Bosnia-Herzegovina;;448.065.723;158.637.766;estadio
+UEFA;Stadion Mokri Dolac;Posušje;Posušje;8000;Bosnia-Herzegovina;;434.691.869;173.282.162;estadio
+UEFA;Stadion pod Bijelim Brijegom;Mostar;HŠK Zrinjski;25000;Bosnia-Herzegovina;;433.452.311;177.950.853;estadio
+UEFA;Stadion Rođeni;Mostar;Velež;5294;Bosnia-Herzegovina;;4.337.834;17.854.378;estadio
+UEFA;Stadion „Akademik”;Sofia;Akademik;10000;Bulgaria;;426.853.594;233.685.557;estadio
+UEFA;Stadion Georgi Asparuhov;Sofia;Levski;29200;Bulgaria;;427.067.993;233.621.624;estadio
+UEFA;Stadion Hristo Botev;Plovdiv;Botev;21000;Bulgaria;;421.398.729;247.645.049;estadio
+UEFA;Stadion Hristo Botev;Blagoevgrad;Pirin;7500;Bulgaria;;420.265.712;230.999.265;estadio
+UEFA;Stadion Lazur;Burgas;Neftochimic;18339;Bulgaria;;425.124.363;274.703.779;estadio
+UEFA;Stadion Lokomotiv;Plovdiv;Lokomotiv;12000;Bulgaria;;421.374.445;24.769.725;estadio
+UEFA;Stadion Lokomotiv;Sofia;Lokomotiv;16000;Bulgaria;;427.375.319;233.147.287;estadio
+UEFA;Stadion Łowecz;Lovech;Litex;7050;Bulgaria;;431.429.974;247.248.088;estadio
+UEFA;Stadion Płowdiw;Plovdiv;-;48000;Bulgaria;;421.303.483;247.651.339;estadio
+UEFA;Stadion Spartak;Varna;Spartak;12000;Bulgaria;;432.186.741;279.123.718;estadio
+UEFA;Stadion Aldo Drosina;Pula;Istra 1961, Istra Pula;8923;Croatia;;448.616.793;138.513.457;estadio
+UEFA;Stadion Branko Čavlović-Čavlek;Karlovac;NK Karlovac;12000;Croatia;;454.844.636;155.639.482;estadio
+UEFA;Stadion Cibalia;Vinkovci;Cibalia;10000;Croatia;;452.835.777;187.971.915;estadio
+UEFA;Stadion Gospin Dolac;Imotski;NK Imotski;2766;Croatia;;434.495.376;17.215.103;estadio
+UEFA;Stadion Gradski;Koprivnica;Slaven;3134;Croatia;;461.667.425;168.351.011;estadio
+UEFA;Stadion Gradski vrt;Osijek;NK Osjiek;18856;Croatia;;455.452.715;186.952.817;estadio
+UEFA;Stadion Kamen Ingrad;Velika;Kamen Ingrad;7095;Croatia;;454.407.055;176.634.373;estadio
+UEFA;Stadion Kranjčevićeva;Zagreb;NK Zagreb, Lokomotiva;8850;Croatia;;458.045.715;159.607.614;estadio
+UEFA;Stadion Lučko;Zagreb;NK Lučko;1800;Croatia;;457.604.901;158.678.177;estadio
+UEFA;Stadion Maksimir;Zagreb;Dinamo;38168;Croatia;;458.186.879;160.179.376;estadio
+UEFA;Stadion Poljud;Split;Hajduk;34448;Croatia;;435.195.411;164.319.187;estadio
+UEFA;Stadion Radnik;Velika Gorica;HNK Gorica;8000;Croatia;;457.239.895;160.731.156;estadio
+UEFA;Stadion Rujevica;Rijeka;NK Rijeka;8279;Croatia;;45.347.713;144.021.962;estadio
+UEFA;Stadion SRC Mladost;Čakovec;Međimurje;8000;Croatia;;463.915.241;164.223.776;estadio
+UEFA;Stadion Stanovi;Zadar;NK Zadar;5860;Croatia;;441.129.562;152.469.023;estadio
+UEFA;Stadion Stjepan Spajić;Zagreb;Hrvatski dragovoljac;4500;Croatia;;457.711.269;159.722.075;estadio
+UEFA;Stadion Šubićevac;Šibenik;Šibenik;8500;Croatia;;437.440.243;158.958.838;estadio
+UEFA;Ammóchostos;Larnaca;Néa Salamís;4000;Cyprus;;349.293.376;336.140.765;estadio
+UEFA;Antonis Papadopoulos;Larnaca;Anorthosis;9319;Cyprus;;349.372.538;336.207.469;estadio
+UEFA;Makario;Nicosia;Ethnikos, Digenis;16440;Cyprus;;351.459.095;333.142.428;estadio
+UEFA;Paralimni;Paralimni;Enosis Neon Paralimni;5800;Cyprus;;350.001.562;340.684.435;estadio
+UEFA;Andrův Stadion;Olomouc;Sigma;12566;Czech Republic;;496.001.225;17.248.215;estadio
+UEFA;Ďolíček;Prague;Bohemians 1905;5000;Czech Republic;;50.067.147;144.539.944;estadio
+UEFA;Doosan Arena;Pilzno;Viktoria;11700;Czech Republic;;497.499.958;133.851.196;estadio
+UEFA;Eden Aréna;Prague;Slavia;21000;Czech Republic;;500.675.695;144.715.052;estadio
+UEFA;Generali Arena;Prague;Sparta;18944;Czech Republic;;500.997.126;144.158.918;estadio
+UEFA;Juliska;Prague;Dukla;4560;Czech Republic;;501.100.509;143.861.471;estadio
+UEFA;Letná Stadion;Zlín;FC Fastav Zlín;6375;Czech Republic;;492.312.786;176.693.889;estadio
+UEFA;Letní stadion;Pardubice;-;15000;Czech Republic;;500.405.249;15.770.444;estadio
+UEFA;Městský stadion;Karvina;MFK Karviná;4833;Czech Republic;;498.453.513;185.609.082;estadio
+UEFA;Mestsky Stadion Liberec;Liberec;FC Slovan Liberec;7000;Czech Republic;;507.529.855;150.471.383;estadio
+UEFA;Městský stadion Mladá Boleslav;Mladá Boleslav;FK Mladá Boleslav;5000;Czech Republic;;504.259.384;149.115.907;estadio
+UEFA;Městský stadión Znojmo;Znojmo;1. SC Znojmo;5000;Czech Republic;;488.583.281;160.520.211;estadio
+UEFA;Na Stínadlech;Teplice;FK Teplice;18221;Czech Republic;;506.391.571;138.176.955;estadio
+UEFA;Pod Vinicí;Pardubice;FK Pardubice;3000;Czech Republic;;500.296.462;157.815.539;estadio
+UEFA;Stadion Evžena Rošického;Prague;-;19032;Czech Republic;;500.804.471;143.836.319;estadio
+UEFA;Stadion Františka Kloze;Kladno;SK Kladno;4000;Czech Republic;;501.378.577;140.914.933;estadio
+UEFA;Stadion Markéta;Prague;Olymp, Markéta;17500;Czech Republic;;500.839.706;143.507.012;estadio
+UEFA;Stadion Miroslava Valenty;Uherské Hradiště;Slovácko;8121;Czech Republic;;490.655.369;174.714.258;estadio
+UEFA;Stadion u Nisy;Liberec;FC Slovan Liberec;9900;Czech Republic;;507.529.855;150.471.383;estadio
+UEFA;Viktoria Stadion;Prague;Viktoria Žižkov;5600;Czech Republic;;500.839.673;14.444.472;estadio
+UEFA;Aalborg Portland Park;Aalborg;AaB;13800;Denmark;;570.520.353;98.985.993;estadio
+UEFA;BioNutria Park Randers;Randers;Randers FC;10300;Denmark;;564.660.717;100.101.541;estadio
+UEFA;Blue Water Arena;Esbjerg;Esbjerg FB;18000;Denmark;;554.819.431;84.383.971;estadio
+UEFA;Brøndby Stadion;Brøndby;Brøndby IF;31400;Denmark;;556.503.988;124.172.273;estadio
+UEFA;Ceres Park;Århus;AGF Århus;20220;Denmark;;561.563.027;101.926.822;estadio
+UEFA;Helsingør Stadion;Helsingør;FC Helsingør;5500;Denmark;;560.458.809;125.968.259;estadio
+UEFA;JYSK park;Silkeborg;Silkeborg IF;10000;Denmark;;56.184.187;95.751.523;estadio
+UEFA;Lyngby Stadion;Lyngby;Lyngby BK;9000;Denmark;;55.781.307;125.057.255;estadio
+UEFA;MCH Arena;Herning;Midtjylland;11535;Denmark;;561.167.905;89.517.849;estadio
+UEFA;Næstved Stadion;Næstved;Næstved BK;10000;Denmark;;552.230.505;117.663.225;estadio
+UEFA;Right to Dream Park;Farum;Nordsjćlland;10100;Denmark;;558.161.987;123.530.326;estadio
+UEFA;Slagelse Stadion;Slagelse;Slagelse BK;10000;Denmark;;554.003.988;113.642.954;estadio
+UEFA;Sundby IP;Kopenhagen;Fremad Amager;7200;Denmark;;556.625.327;126.305.611;estadio
+UEFA;Sydbank Park;Haderslev;Sønderjysk;10000;Denmark;;55.261.333;94.877.167;estadio
+UEFA;Valby Idrætspark;Kopenhagen;Frem;12000;Denmark;;556.471.159;125.145.334;estadio
+UEFA;Abbey Stadium;Cambridge;Cambridge United;9617;England;;522.120.297;0.1541831;estadio
+UEFA;Academy Stadium;Manchester;Manchester City;7000;England;;534.812.663;-21.928.127;estadio
+UEFA;Adams Park;Wycombe;Wycombe Wanderers;10284;England;;516.304.108;-0.8002826;estadio
+UEFA;Aggborough;Kidderminster;Harriers;6238;England;;52.378.042;-22.444.235;estadio
+UEFA;Alexander Stadium;Birmingham;-;12700;England;;525.309.256;-19.061.963;estadio
+UEFA;Alexandra Stadium;Crewe;Crewe Alexandra;10153;England;;53.087.402;-24.357.344;estadio
+UEFA;Amex Stadium;Brighton & Hove;Albion;30666;England;;508.615.471;-0.0836931;estadio
+UEFA;Anfield;Liverpool;Liverpool;53394;England;;534.309.011;-29.609.719;estadio
+UEFA;Ashton Gate;Bristol;Bristol City;27699;England;;514.398.694;-26.203.405;estadio
+UEFA;Banks’s Stadium;Walsall;Walsall FC;11300;England;;525.655.014;-19.904.976;estadio
+UEFA;bet365 Stadium;Stoke-on-Trent;Stoke City;30089;England;;529.883.401;-21.755.919;estadio
+UEFA;Bloomfield Road;Blackpool;Blackpool FC;16220;England;;538.036.335;-30.504.639;estadio
+UEFA;Blundell Park;Grimsby;Grimsby Town;9052;England;;535.687.516;-0.0481806;estadio
+UEFA;Boundary Park;Oldham;Athletic;10638;England;;535.552.236;-21.283.398;estadio
+UEFA;Bramall Lane;Sheffield;Sheffield United;32702;England;;533.703.429;-14.707.145;estadio
+UEFA;Broadhurst Park;Manchester;FC United;4400;England;;535.165.978;-21.803.853;estadio
+UEFA;Brunton Park;Carlisle;United;16980;England;;548.955.532;-29.136.003;estadio
+UEFA;Carrow Road;Norwich;Norwich City;27033;England;;526.220.315;13.093.222;estadio
+UEFA;City Ground;Nottingham;Nottingham Forest;30445;England;;529.399.387;-11.328.954;estadio
+UEFA;Colchester Community Stadium;Colchester;Colchester United;10084;England;;519.234.391;0.8976478;estadio
+UEFA;County Ground;Swindon;Swindon Town FC;15728;England;;51.564.507;-17.709.987;estadio
+UEFA;Craven Cottage;London;Fulham;25700;England;;514.749.218;-0.2217448;estadio
+UEFA;Darlington Arena;Darlington;-;25000;England;;545.084.256;-15.344.062;estadio
+UEFA;Deepdale Stadium;Preston;Preston;23404;England;;537.722.148;-26.885.609;estadio
+UEFA;Elland Road;Leeds;Leeds United;39460;England;;537.788.011;-15.678.237;estadio
+UEFA;Emirates Stadium;London;Arsenal;59867;England;;515.550.404;-0.1083997;estadio
+UEFA;Etihad Stadium;Manchester;Manchester City;55017;England;;534.831.448;-22.005.273;estadio
+UEFA;Ewen Fields;Hyde;Hyde FC;4073;England;;534.503.796;-20.679.986;estadio
+UEFA;Ewood Park;Blackburn;Blackburn Rovers;31154;England;;537.285.283;-24.892.251;estadio
+UEFA;Fratton Park;Portsmouth;Portsmouth;20821;England;;507.963.238;-10.638.836;estadio
+UEFA;Gigg Lane;Bury;Bury FC;11840;England;;535.805.538;-22.949.212;estadio
+UEFA;Glanford Park;Scunthorpe;Scunthorpe United;9088;England;;535.868.129;-0.6953255;estadio
+UEFA;Globe Arena;Morecambe;Morecambe FC;6476;England;;540.614.689;-28.672.646;estadio
+UEFA;Goodison Park;Liverpool;Everton;39595;England;;534.386.898;-29.664.193;estadio
+UEFA;Griffin Park;London;Brentford FC;12300;England;;514.881.454;-0.3025798;estadio
+UEFA;Highbury Stadium;Fleetwood;Fleetwood Town;5094;England;;539.163.428;-30.246.286;estadio
+UEFA;Hillsborough;Sheffield;Sheffield Wednesday;39812;England;;53.411.379;-15.006.311;estadio
+UEFA;Home Park;Plymouth;Argyle;16388;England;;503.881.215;-41.508.747;estadio
+UEFA;Huish Park;Yeovil;Yeovil Town;9665;England;;509.502.102;-26.740.629;estadio
+UEFA;John Smith’s Stadium;Huddersfield;Huddersfield Town;24169;England;;536.543.494;-17.682.999;estadio
+UEFA;Kassam Stadium;Oxford;Oxford United;12500;England;;517.164.667;-12.076.599;estadio
+UEFA;KCOM Stadium;Hull;Hull City;24983;England;;537.540.553;-0.2648138;estadio
+UEFA;Keepmoat Stadium;Doncaster;Rovers;15231;England;;535.097.785;-11.137.713;estadio
+UEFA;Kenilworth Road;Luton;Luton Town;10226;England;;518.848.937;-0.4284145;estadio
+UEFA;King Power Stadium;Leicester;Leicester City;32273;England;;52.620.397;-11.423.352;estadio
+UEFA;Kingsmeadow;London;Kingstonian, Wimbledon;4850;England;;514.051.256;-0.2819645;estadio
+UEFA;Loftus Road;London;QPR;18000;England;;515.422.711;0.0764948;estadio
+UEFA;London Stadium;London;West Ham;60000;England;;515.386.207;-0.0166238;estadio
+UEFA;Madejski Stadium;Reading;Reading;24161;England;;514.223.346;-0.9831238;estadio
+UEFA;Matchroom Stadium;London;Leyton Orient;9271;England;;515.599.794;-0.013533;estadio
+UEFA;Meadow Lane;Nottingham;Notts County;20229;England;;529.448.376;-11.323.117;estadio
+UEFA;Merseyrail Community Stadium;Southport;Southport FC;6008;England;;536.381.177;-2.978.788;estadio
+UEFA;Mill Farm;Medlar with Wesham;AFC Fylde;6000;England;;537.973.998;-28.897.122;estadio
+UEFA;Molineux Stadium;Wolverhampton;Wolverhampton;32057;England;;525.902.723;-21.304.079;estadio
+UEFA;Montgomery Waters Meadow;Shrewsbury;Shrewsbury Town;9875;England;;52.688.616;-27.493.565;estadio
+UEFA;Moor Lane;Salford;Salford City;3339;England;;535.136.044;-22.769.071;estadio
+UEFA;Moss Rose;Macclesfield;Macclesfield Town;6355;England;;532.428.594;-21.271.259;estadio
+UEFA;New York AESSEAL Stadium;Rotherham;Rotherham United FC;12021;England;;534.267.854;-1.362.678;estadio
+UEFA;Oakwell Stadium;Barnsley;Barnsley FC;23009;England;;535.522.037;-14.676.968;estadio
+UEFA;Old Trafford;Manchester;Manchester United;74994;England;;534.631.096;-22.913.865;estadio
+UEFA;One Call Stadium;Mansfield;Mansfield Town;9186;England;;531.380.561;-12.009.171;estadio
+UEFA;Plainmoor;Torquay;Torquay United;6500;England;;504.763.509;-35.241.429;estadio
+UEFA;Portman Road;Ipswich;Ipswich Town;30311;England;;52.057.277;11.458.453;estadio
+UEFA;Prenton Park;Birkenhead;Tranmere;16587;England;;533.736.791;-3.032.617;estadio
+UEFA;Pride Park Stadium;Derby;Derby;33597;England;;529.149.454;-14.473.191;estadio
+UEFA;Priestfield Stadium;Gillingham;Gillingham FC;11582;England;;513.842.253;0.5609658;estadio
+UEFA;Princes Park;Dartford;Dartford FC;4100;England;;514.366.224;0.2303001;estadio
+UEFA;Proact Stadium;Chesterfield;Chesterfield FC;10379;England;;532.540.882;-1.427.418;estadio
+UEFA;Ricoh Arena;Coventry;Coventry City;32609;England;;524.481.175;-14.956.551;estadio
+UEFA;Riverside Stadium;Middlesbrough;Middlesbrough;33746;England;;545.783.134;-12.169.153;estadio
+UEFA;Roots Hall;Southend-on-Sea;Southend United;12392;England;;515.490.442;0.7015486;estadio
+UEFA;Sandygate Road;Sheffield;Hallam FC;700;England;;533.778.161;-15.267.995;estadio
+UEFA;Selhurst Park;London;Crystal Palace;25456;England;;513.982.429;-0.0852551;estadio
+UEFA;South Kesteven Sports Stadium;Grantham;Grantham Town;7500;England;;529.057.479;-0.6668353;estadio
+UEFA;Spotland Stadium;Rochdale;Rochdale AFC;10249;England;;536.207.953;-21.799.129;estadio
+UEFA;St James Park;Exeter;Exeter City;8541;England;;507.307.252;-35.211.247;estadio
+UEFA;St. Andrew’s Stadium;Birmingham;Birmingham City;30009;England;;524.755.671;-1.868.041;estadio
+UEFA;St. James’ Park;Newcastle;Newcastle United;52354;England;;549.754.693;-16.218.737;estadio
+UEFA;St. Mary’s Stadium;Southampton;Southampton;32384;England;;509.058.615;-13.908.774;estadio
+UEFA;Stadium mk;Milton Keynes;Dons;30700;England;;52.009.625;-0.7335404;estadio
+UEFA;Stadium of Light;Sunderland;Sunderland;48707;England;;549.143.953;-13.882.579;estadio
+UEFA;Stamford Bridge;London;Chelsea;41631;England;;514.816.869;-0.1910336;estadio
+UEFA;Swansway Chester Stadium;Chester;Chester FC;5376;England;;531.892.245;-2.923.472;estadio
+UEFA;Tameside Stadium;Ashton-under-Lyne;Curzon Ashton;4000;England;;534.942.466;-21.152.425;estadio
+UEFA;The Den;London;Millwall;20146;England;;514.859.656;-0.0509103;estadio
+UEFA;The Dripping Pan;Lewes;Lewes FC;3000;England;;508.690.118;0.0122719;estadio
+UEFA;The Hawthorns;West Bromwich;WBA;26688;England;;525.091.654;-19.636.621;estadio
+UEFA;The Hive;London;Barnet FC;6205;England;;515.565.801;-0.1586376;estadio
+UEFA;The New Lawn;Nailsworth;Forest Green Rovers;5032;England;;516.989.868;-22.377.653;estadio
+UEFA;The Valley;London;Charlton Athletic;27111;England;;514.863.915;0.0361585;estadio
+UEFA;Totally Wicked Stadium;St Helens;St. Helens RFC;17646;England;;534.475.324;-27.259.061;estadio
+UEFA;Turf Moor;Burnley;Burnley;21944;England;;537.893.642;-22.298.497;estadio
+UEFA;Twickenham;London;-;82223;England;;514.467.444;-0.3281887;estadio
+UEFA;Vale Park;Stoke-on-Trent;Port Vale;19052;England;;530.499.557;-21.926.977;estadio
+UEFA;Valley Parade Stadium;Bradford;Bradford City;25100;England;;538.043.367;-17.593.645;estadio
+UEFA;Vicarage Road;Watford;Watford FC;21000;England;;516.501.458;-0.4032427;estadio
+UEFA;Victoria Park;Hartlepool;Hartlepool United;7856;England;;546.890.602;-12.126.565;estadio
+UEFA;Victoria Road;London;Dagenham & Redbridge;6078;England;;515.475.442;0.1598273;estadio
+UEFA;Villa Park;Birmingham;Aston Villa;42682;England;;525.091.264;-18.850.354;estadio
+UEFA;Vitality Stadium;Bournemouth;AFC Bournemouth;11360;England;;507.351.815;-18.383.279;estadio
+UEFA;Wembley;London;Tottenham;90652;England;;515.560.695;-0.2796034;estadio
+UEFA;Wham Stadium;Accrington;Stanley;5057;England;;537.654.011;-2.370.969;estadio
+UEFA;White Hart Lane;London;Tottenham;32000;England;;51.604.157;-0.0662604;estadio
+UEFA;A. Le Coq Arena;Tallinn;FC Flora;15000;Estonia;;594.207.948;247.322.602;estadio
+UEFA;Kadrioru Staadion;Tallinn;Levadia;4700;Estonia;;594.344.122;247.834.584;estadio
+UEFA;Kalevi Keskstaadion;Tallinn;Tallinna Kalev;11500;Estonia;;594.257.788;247.646.799;estadio
+UEFA;Valga Keskstaadion;Valga;FC Valga;2500;Estonia;;577.774.536;260.410.484;estadio
+UEFA;Gundadalur;Tórshavn;B36, BH;5000;Faroe Islands;;620.207.547;-67.773.882;estadio
+UEFA;Skansi Arena;Argir;AB;2000;Faroe Islands;;619.949.893;-68.027.771;estadio
+UEFA;Svangaskarð;Toftir;B68;6000;Faroe Islands;;621.009.804;-67.368.809;estadio
+UEFA;Lahden Stadion;Lahti;FC Lahti;14465;Finland;;609.829.953;256.359.598;estadio
+UEFA;Myyrmäen jalkapallostadion;Vantaa;PK-35 Vantaa;4700;Finland;;602.622.575;248.385.874;estadio
+UEFA;Olympiastadion;Helsinki;-;40600;Finland;;601.870.172;24.927.241;estadio
+UEFA;Ratina Stadion;Tampere;FC Ilves;16820;Finland;;614.926.665;237.660.577;estadio
+UEFA;Sonera Stadium;Helsinki;HJK;10770;Finland;;601.876.025;249.227.359;estadio
+UEFA;Veritas Stadion;Turku;Inter, TPS;9400;Finland;;604.426.977;222.918.553;estadio
+UEFA;Allianz Riviera;Nice;OGC Nice;36178;France;;437.051.477;71.926.033;estadio
+UEFA;Groupama Stadium;Lyon;Lyon;59286;France;;457.653.624;49.820.543;estadio
+UEFA;Matmut Stadium;Lyon;-;43051;France;;457.237.756;48.322.517;estadio
+UEFA;MMArena;Le Mans;UC Le Mans;25064;France;;479.591.652;0.2231087;estadio
+UEFA;Orange Vélodrome;Marseille;Marseille;67394;France;;432.698.474;53.959.082;estadio
+UEFA;Parc des Princes;Paris;PSG;47929;France;;488.413.634;22.530.693;estadio
+UEFA;Parc des Sports d’Annecy;Annecy;-;15714;France;;45.916.893;6.119.222;estadio
+UEFA;Roazhon Park;Rennes;Stade Rennais;29778;France;;481.075.655;-17.126.543;estadio
+UEFA;Stade Armand-Cesari;Furiani;SC Bastia;17000;France;;426.514.849;94.427.194;estadio
+UEFA;Stade Auguste Bonal;Montbéliard;FC Sochaux;20005;France;;47.512.408;68.111.753;estadio
+UEFA;Stade Auguste-Delaune;Reims;Stade Reims;21684;France;;492.470.758;40.247.869;estadio
+UEFA;Stade Bauer;Saint-Ouen;-;10000;France;;48.906.094;23.411.548;estadio
+UEFA;Stade Bollaert-Delelis;Lens;Lens;38223;France;;504.328.242;28.149.863;estadio
+UEFA;Stade Chaban-Delmas;Bordeaux;-;34327;France;;44.829.308;-0.5982638;estadio
+UEFA;Stade de France;Saint-Denis;-;81338;France;;489.244.726;23.601.325;estadio
+UEFA;Stade de l‘Aar;Schiltigheim;SC Schiltigheim;2500;France;;48.605.244;77.607.231;estadio
+UEFA;Stade de l’Aube;Troyes;ES Troyes;18200;France;;483.075.171;40.985.168;estadio
+UEFA;Stade de l’Épopée;Calais;Calais RUFC;12432;France;;509.570.112;19.017.663;estadio
+UEFA;Stade de l’Ill;Mulhouse;FC Mulhouse;11303;France;;477.381.695;7.321.386;estadio
+UEFA;Stade de la Beaujoire;Nantes;Nantes;37473;France;;47.256.005;-15.247.552;estadio
+UEFA;Stade de la Libération;Boulogne-sur-Mer;US Boulogne;15034;France;;507.236.295;16.194.832;estadio
+UEFA;Stade de la Méditerranée;Béziers;ASB;18555;France;;433.347.426;32.659.822;estadio
+UEFA;Stade de la Meinau;Strasburg;Strasbourg;26500;France;;485.599.481;77.551.221;estadio
+UEFA;Stade de la Mosson;Montpellier;Montpellier;32939;France;;43.622.022;38.120.898;estadio
+UEFA;Stade de Roudourou;Guingamp;En Avant;18197;France;;485.660.192;-31.644.515;estadio
+UEFA;Stade des Alpes;Grenoble;Grenoble Foot;20068;France;;451.873.945;57.402.434;estadio
+UEFA;Stade des Costieres;Nîmes;Nimes Olympique;18482;France;;438.160.349;43.592.666;estadio
+UEFA;Stade du Hainaut;Valenciennes;Valenciennes FC;25172;France;;503.484.274;35.317.455;estadio
+UEFA;Stade du Moustoir;Lorient;FC Lorient;18500;France;;477.488.021;-33.695.412;estadio
+UEFA;Stade du Ray;Nice;OGC Nice;17415;France;;437.216.109;72.606.513;estadio
+UEFA;Stade Francis Le Basser;Laval;Stade Lavallois;18607;France;;480.822.273;-0.7547609;estadio
+UEFA;Stade Francis-Le Blé;Brest;Stade brestois 29;15305;France;;484.030.423;-44.613.605;estadio
+UEFA;Stade François-Coty;Ajaccio;AC Ajaccio;10500;France;;419.308.308;8.776.793;estadio
+UEFA;Stade Gabriel Montpied;Clermont-Ferrand;Clermont Foot;10800;France;;458.158.775;31.215.004;estadio
+UEFA;Stade Gaston-Gérard;Dijon;Dijon FCO;16288;France;;473.243.847;50.683.365;estadio
+UEFA;Stade Geoffroy-Guichard;Saint-Étienne;Saint-Étienne;41965;France;;454.607.567;43.900.932;estadio
+UEFA;Stade Jean Bouin;Paris;Stade Français;20000;France;;488.433.187;22.529.615;estadio
+UEFA;Stade Jules Deschaseaux;Le Havre;-;16400;France;;495.017.357;0.1711773;estadio
+UEFA;Stade Léon-Bollée;Le Mans;-;16500;France;;480.158.928;0.1944944;estadio
+UEFA;Stade Lille-Métropole;Lille;OSC Lille;18185;France;;506.311.492;31.375.115;estadio
+UEFA;Stade Louis Dugauguez;Sedan;Sedan;23189;France;;496.941.413;49.388.013;estadio
+UEFA;Stade Marcel Picot;Nancy;AS Nancy;20087;France;;486.957.171;62.105.366;estadio
+UEFA;Stade Marcel-Saupin;Nantes;Nantes;1880;France;;472.128.325;-15.385.972;estadio
+UEFA;Stade Marcel-Tribut;Dunkerque;USL Dunkerque;4200;France;;510.352.648;23.898.456;estadio
+UEFA;Stade Michel d’Ornano;Caen;SM Caen;20300;France;;491.794.925;-0.3969526;estadio
+UEFA;Stade Nungesser;Valenciennes;Valenciennes FC;16547;France;;503.481.985;35.248.095;estadio
+UEFA;Stade Océane;Le Havre;Le Havre AC;25178;France;;494.987.513;0.1694637;estadio
+UEFA;Stade Pierre de Coubertin;Cannes;AS Cannes;10000;France;;435.529.647;69.649.749;estadio
+UEFA;Stade Pierre Mauroy;Lille;OSC Lille;50157;France;;506.127.141;31.278.339;estadio
+UEFA;Stade René-Gaillard;Niort;Chamois Niortais;11352;France;;463.169.415;-0.4895504;estadio
+UEFA;Stade Saint Symphorien;Metz;Metz;26671;France;;49.109.636;61.596.049;estadio
+UEFA;Stade Saint-Avold;Saint-Avold;Etoile Naborienne;3000;France;;491.039.691;66.997.551;estadio
+UEFA;Stade Sébastien Charléty;Paris;Paris FC;19141;France;;488.180.501;23.461.418;estadio
+UEFA;Stade Yves-du-Manoir;Montpellier;Montpellier Hérault Rugby;14700;France;;435.930.343;3.849.691;estadio
+UEFA;Stadium de Toulouse;Toulouse;Toulouse;33300;France;;435.832.262;14.340.638;estadio
+UEFA;Stadion Mikheil Meskhi;Tbilisi;Lokomotivi, Spartaki;27223;Georgia;;417.098.044;447.462.714;estadio
+UEFA;Stadion Ramaz Shengelia;Kutaisi;Torpedo;12000;Georgia;;422.550.947;426.823.848;estadio
+UEFA;Alfred-Kunze-Sportpark;Leipzig;Sachsen, Chemie;10500;Germany;;513.594.078;123.070.365;estadio
+UEFA;Allianz Arena;Munich;Bayern;75024;Germany;;482.187.919;116.236.283;estadio
+UEFA;Alte Försterei;Berlin;Union;22012;Germany;;52.456.472;135.634.848;estadio
+UEFA;Audi-Sportpark;Ingolstadt;Ingolstadt 04;15445;Germany;;487.452.797;114.855.268;estadio
+UEFA;Auestadion;Kassel;Hessen Kassel;18800;Germany;;51.298.742;94.830.253;estadio
+UEFA;BayArena;Leverkusen;Bayer;30210;Germany;;510.381.439;70.030.964;estadio
+UEFA;Benteler-Arena;Paderborn;SC Paderborn;15000;Germany;;517.308.967;87.109.633;estadio
+UEFA;Borussia Park;Moenchengladbach;Borussia;54010;Germany;;511.746.249;63.854.094;estadio
+UEFA;Brita-Arena;Wiesbaden;Wehen;12566;Germany;;500.712.853;82.566.478;estadio
+UEFA;Bruchwegstadion;Moguncja;FSV Mainz;18000;Germany;;500.008.704;8.245.563;estadio
+UEFA;Commerzbank Arena;Frankfurt nad Menem;Eintracht Frankfurt;51500;Germany;;500.686.103;86.454.154;estadio
+UEFA;Continental Arena;Regensburg;SSV Jahn;15224;Germany;;489.908.566;121.073.501;estadio
+UEFA;Dietmar-Hopp-Stadion;Sinsheim;Hoffenheim;6350;Germany;;492.782.943;88.422.013;estadio
+UEFA;DKB Arena;Rostock;Hansa Rostock;29000;Germany;;540.850.095;120.950.945;estadio
+UEFA;Donaustadion;Ulm;SSV Ulm;19500;Germany;;484.045.182;1.000.939;estadio
+UEFA;Eintracht-Stadion;Braunschweig;Eintracht;23325;Germany;;522.901.014;105.214.686;estadio
+UEFA;Ellenfeldstadion;Neunkirchen;Borussia;23400;Germany;;493.366.719;71.799.105;estadio
+UEFA;ERDGAS Sportpark;Halle;Hallescher FC;15000;Germany;;514.653.431;119.621.289;estadio
+UEFA;Ernst-Abbe-Sportfeld;Jena;FC Carl Zeiss Jena;12630;Germany;;509.152.951;115.833.252;estadio
+UEFA;Erzgebirgsstadion;Aue;FC Erzgebirge;15690;Germany;;505.977.957;12.711.297;estadio
+UEFA;flyeralarm Arena;Würzburg;Würzburger Kickers;14500;Germany;;497.672.072;99.328.429;estadio
+UEFA;Frankenstadion;Heilbronn;FC Heilbronn;17284;Germany;;491.350.061;92.035.846;estadio
+UEFA;Frankfurter Volksbank Stadion;Frankfurt nad Menem;FSV;12500;Germany;;50.128.031;87.231.876;estadio
+UEFA;Franz-Kremer-Stadion;Cologne;1. FC Köln II;5457;Germany;;509.083.047;69.056.762;estadio
+UEFA;Friedrich-Ebert-Stadion;Hildesheim;VfV 06;8000;Germany;;521.364.349;99.477.688;estadio
+UEFA;Friedrich-Ludwig-Jahn-Sportpark;Berlin;-;19708;Germany;;525.437.161;134.074.653;estadio
+UEFA;Fritz-Walter-Stadion;Kaiserslautern;Kaiserslautern;49780;Germany;;494.345.765;77.766.303;estadio
+UEFA;Gazi-Stadion;Stuttgart;Stuttgarter Kickers;11408;Germany;;487.539.641;91.883.711;estadio
+UEFA;Grenzland-Stadion;Moenchengladbach;Borussia;10000;Germany;;511.762.645;64.467.084;estadio
+UEFA;Grotenburg;Krefeld;KFC Uerdingen;34500;Germany;;513.408.843;66.016.354;estadio
+UEFA;Grünwalder Stadion;Munich;TSV 1860;15000;Germany;;481.110.013;115.744.172;estadio
+UEFA;Hans-Walter-Wild-Stadion;Bayreuth;SpVgg Bayreuth;21500;Germany;;499.453.519;11.587.346;estadio
+UEFA;HDI-Arena;Hanover;Hanover 96;49951;Germany;;52.360.026;97.310.161;estadio
+UEFA;Hermann-Löns-Stadion;Paderborn;SC Paderborn 07;12000;Germany;;51.756.783;86.999.669;estadio
+UEFA;Holstein-Stadion;Kiel;Holstein Kiel;10200;Germany;;543.492.088;101.237.559;estadio
+UEFA;Jahnstadion Göttingen;Göttingen;Göttingen 05;17000;Germany;;515.192.551;99.266.982;estadio
+UEFA;Jahnstadion Regensburg;Regensburg;-;12510;Germany;;489.908.566;121.073.501;estadio
+UEFA;Leimbachstadion;Siegen;Sportfreunde Siegen;18500;Germany;;5.085.269;80.260.426;estadio
+UEFA;Lohmühle;Lübeck;VfL Lübeck;17869;Germany;;538.810.897;106.688.665;estadio
+UEFA;Lohrheidestadion;Bochum;Wattenscheid 09;16233;Germany;;514.857.555;7.118.613;estadio
+UEFA;Ludwig-Jahn-Stadion;Herford;SC Herford;18400;Germany;;521.052.785;86.881.446;estadio
+UEFA;Ludwigsparkstadion;Saarbrücken;1. FC Saarbrücken;35303;Germany;;492.480.777;69.839.103;estadio
+UEFA;Max-Morlock-Stadion;Nuremberg;Nürnberg;48553;Germany;;494.262.569;111.256.706;estadio
+UEFA;MDCC-Arena;Magdeburg;Magdeburg;25910;Germany;;521.260.279;116.768.605;estadio
+UEFA;Mercedes-Benz Arena;Stuttgart;Stuttgart;60441;Germany;;487.922.488;92.320.857;estadio
+UEFA;Merck-Stadion am Böllenfalltor;Darmstadt;SV Darmstadt;17468;Germany;;4.985.771;86.724.145;estadio
+UEFA;Merkur Spiel-Arena;Düsseldorf;Fortuna Düsseldorf;54600;Germany;;51.261.629;67.331.516;estadio
+UEFA;Millerntor-Stadion;Hamburg;St. Pauli;29546;Germany;;535.545.566;99.677.842;estadio
+UEFA;Olympiastadion;Berlin;Hertha;74475;Germany;;525.145.846;132.398.144;estadio
+UEFA;Olympiastadion;Munich;-;69250;Germany;;481.731.314;115.464.786;estadio
+UEFA;Opel Arena;Moguncja;FSV Mainz;34034;Germany;;499.839.451;82.244.738;estadio
+UEFA;Osnatel-Arena;Osnabrück;VfL Osnabrück;16667;Germany;;522.808.323;80.712.775;estadio
+UEFA;OSTALB Arena;Aalen;VfR Aalen;14500;Germany;;488.404.719;100.722.681;estadio
+UEFA;Preußenstadion;Münster;Preußen;15050;Germany;;519.298.146;7.624.571;estadio
+UEFA;Red Bull Arena;Leipzig;RB Leipzig;44345;Germany;;513.457.078;123.482.361;estadio
+UEFA;RheinEnergie Stadion;Cologne;Köln;50374;Germany;;509.376.311;68.746.961;estadio
+UEFA;Rosenaustadion;Augsburg;FC Augsburg;32354;Germany;;483.553.345;108.762.423;estadio
+UEFA;RSV-Stadion;Moenchengladbach;RSV;20000;Germany;;511.749.257;6.451.816;estadio
+UEFA;Schauinsland-Reisen-Arena;Duisburg;MSV Duisburg;31500;Germany;;514.090.722;67.786.382;estadio
+UEFA;Schönebürgstadion;Crailsheim;TSV Crailsheim;5500;Germany;;49.142.177;100.810.785;estadio
+UEFA;Signal Iduna Park;Dortmund;Borussia;81359;Germany;;514.924.922;74.518.549;estadio
+UEFA;Sparda-Bank-Hessen-Stadion;Offenbach am Main;Kickers Offenbach;20600;Germany;;500.946.675;8.798.641;estadio
+UEFA;Sportpark Höhenberg;Cologne;Viktoria;10000;Germany;;50.945.109;70.304.736;estadio
+UEFA;Sportpark Ronhof;Fürth;SpVgg Greuther Fürth;18000;Germany;;494.871.391;109.993.931;estadio
+UEFA;Stadion am Zoo;Wuppertal;WSV;23067;Germany;;512.392.158;71.050.805;estadio
+UEFA;Stadion Chemnitz;Chemnitz;Chemnitzer FC;15479;Germany;;508.420.587;129.454.096;estadio
+UEFA;Stadion der Freundschaft;Chociebuż;Energie Cottbus;22528;Germany;;517.516.231;14.345.579;estadio
+UEFA;Stadion Essen;Essen;Rot-Weiss;20650;Germany;;514.868.685;69.766.158;estadio
+UEFA;Stadion Niederrhein;Oberhausen;Rot-Weiß Oberhausen;21318;Germany;;514.939.339;68.542.171;estadio
+UEFA;Stadion Oberwerth;Koblenz;TuS Koblenz;15000;Germany;;503.305.202;75.866.099;estadio
+UEFA;Stadion Rote Erde;Dortmund;Borussia II;9999;Germany;;514.928.923;74.541.463;estadio
+UEFA;Stadion Zwickau;Zwickau;FSV Zwickau;10134;Germany;;507.285.524;125.192.884;estadio
+UEFA;Steigerwaldstadion;Erfurt;Rot-Weiß;18559;Germany;;50.960.161;11.037.283;estadio
+UEFA;Südstadion;Cologne;Fortuna;14944;Germany;;509.173.768;69.435.448;estadio
+UEFA;Tivoli;Aachen;Alemannia;32900;Germany;;507.931.119;60.964.285;estadio
+UEFA;Tönnies-Arena;Rheda-Wiedenbrück;FSV Gütersloh, FSC Rheda;3562;Germany;;518.612.971;83.219.738;estadio
+UEFA;Veltins Arena;Gelsenkirchen;Schalke;62271;Germany;;515.545.938;70.676.001;estadio
+UEFA;VfL-Stadion am Elsterweg;Wolfsburg;Wolfsburg;17600;Germany;;52.425.321;107.993.699;estadio
+UEFA;Voith-Arena;Heidenheim;1. FC Heidenheim;15000;Germany;;486.685.245;101.392.963;estadio
+UEFA;Volksparkstadion;Hamburg;HSV;57274;Germany;;535.871.535;98.987.056;estadio
+UEFA;Volkswagen Arena;Wolfsburg;Wolfsburg;30122;Germany;;524.326.524;108.038.151;estadio
+UEFA;Vonovia Ruhrstadion;Bochum;VFL Bochum;32645;Germany;;514.900.826;72.365.091;estadio
+UEFA;Waldstadion Homburg;Homburg;FC Homburg;16488;Germany;;493.161.633;73.549.838;estadio
+UEFA;Waldstadion Weismain;Weismain;DC Weismain;18000;Germany;;50.089.377;11.248.795;estadio
+UEFA;Walter-Mundorf-Stadion;Siegburg;SSV 04;5000;Germany;;508.060.213;72.185.013;estadio
+UEFA;Weserstadion;Bremen;Werder Bremen;42354;Germany;;530.664.479;88.376.718;estadio
+UEFA;Wildparkstadion;Karlsruhe;Karlsruher SC;29699;Germany;;490.200.043;84.129.879;estadio
+UEFA;WWK Arena;Augsburg;FC Augsburg;30660;Germany;;483.231.179;10.885.879;estadio
+UEFA;Victoria Stadium;Gibraltar;-;5000;Gibraltar;;361.492.293;-53.501.864;estadio
+UEFA;AEL Arena;Larissa;AE Lárisas;16118;Greece;;396.153.982;224.001.211;estadio
+UEFA;Panthessalikó Stádio;Vólos;Níkis;22140;Greece;;393.873.889;22.931.244;estadio
+UEFA;Stádio Alkazár;Larissa;AE Lárisas;13108;Greece;;396.486.782;224.119.931;estadio
+UEFA;Stádio Apostolos Nikolaidis;Athens;Panathinaikos;16003;Greece;;379.871.895;237.541.388;estadio
+UEFA;Stadio Georgios Kamaras;Athens;Apollonas Smyrnis, Aiyaleo;14200;Greece;;38.028.245;237.411.076;estadio
+UEFA;Stádio Kaftanzóglio;Thessaloniki;Iraklis;28028;Greece;;406.255.475;229.669.757;estadio
+UEFA;Stádio Kalamariás;Kalamariá;Apóllon;7000;Greece;;405.814.814;229.454.695;estadio
+UEFA;Stádio Kavala;Kavala;AO Kavala;12500;Greece;;409.471.371;244.361.544;estadio
+UEFA;Stádio Kérkyras;Korfu;Kérkyras;4000;Greece;;396.113.887;199.160.039;estadio
+UEFA;Stádio Kleánthis Vikelídis;Thessaloniki;Aris;23220;Greece;;406.000.659;229.695.038;estadio
+UEFA;Stádio Komotini;Komotini;Panthrakikos;3000;Greece;;411.140.544;253.965.066;estadio
+UEFA;Stádio Nea Smyrni;Athens;Panionios;11115;Greece;;379.430.303;237.099.679;estadio
+UEFA;Stádio Pankritio;Iraklio;Ergotelis;25780;Greece;;353.364.806;251.040.293;estadio
+UEFA;Stádio Peristeríou;Peristeri;Atrómitos;10000;Greece;;380.050.554;236.898.608;estadio
+UEFA;Stádio Serres;Serres;Paneserraikos;9500;Greece;;41.084.664;235.473.832;estadio
+UEFA;Stádio Stavros Mavrothalassitis;Aíyaleo;Aiyáleo Athínion;3530;Greece;;379.871.899;236.759.995;estadio
+UEFA;Stádio Toumba;Thessaloniki;PAOK;28701;Greece;;406.138.703;229.723.655;estadio
+UEFA;Stádio Vólou;Vólos;Olympiakós;9000;Greece;;393.760.192;229.364.933;estadio
+UEFA;Nuuk Stadion;Nuuk;Nuuk IL, B-67;2000;Greenland;;641.807.439;-517.322.943;estadio
+UEFA;Bozsik Stadion;Budapest;Honved;9500;Hungary;;474.425.344;19.155.545;estadio
+UEFA;ETO Park;Győr;Győri ETO;16000;Hungary;;476.957.645;176.628.672;estadio
+UEFA;Groupama Aréna;Budapest;Ferencváros;23700;Hungary;;474.754.047;190.952.134;estadio
+UEFA;Haladás Sportkomplexum;Szombathely;Haladás;8656;Hungary;;472.349.342;166.069.321;estadio
+UEFA;Hidegkuti Nándor Stadion;Budapest;MTK;5322;Hungary;;47.490.824;191.067.478;estadio
+UEFA;Illovszky Stadion;Budapest;Vasas;9000;Hungary;;475.366.406;190.801.563;estadio
+UEFA;Nagyerdei Stadion;Debrecen;DVSC;20340;Hungary;;475.539.912;216.329.084;estadio
+UEFA;Pancho Aréna;Felcsút;Puskás Akadémia FC;3500;Hungary;;47.463.962;185.866.207;estadio
+UEFA;Puskás Ferenc Stadion;Budapest;-;69368;Hungary;;47.503.109;190.980.509;estadio
+UEFA;Szusza Ferenc Stadion;Budapest;Újpest;14817;Hungary;;475.748.698;190.834.947;estadio
+UEFA;Vasút utca;Százhalombatta;Százhalombattai LK;2000;Hungary;;473.169.242;189.219.285;estadio
+UEFA;ZTE-Aréna;Zalaegerszeg;ZTE;12360;Hungary;;46.848.709;168.485.314;estadio
+UEFA;Fjölnisvöllur;Reykjavík;Fjölnir;1098;Iceland;;641.384.718;-217.881.705;estadio
+UEFA;Hlíðarendi;Reykjavík;Valur;3421;Iceland;;641.330.158;-219.230.649;estadio
+UEFA;Kaplakriki;Hafnarfjordur;Fimleikafélag Hafnarfjarðar;6450;Iceland;;640.755.078;-219.352.922;estadio
+UEFA;Kópavogsvöllur;Kópavogur;Breiðablik, HK;5501;Iceland;;64.104.198;-21.896.615;estadio
+UEFA;Laugardalsvöllur;Reykjavík;Fram;13000;Iceland;;641.435.011;-218.790.523;estadio
+UEFA;Samsung Völlurinn;Garðabær;Stjarnan;1000;Iceland;;640.873.964;-219.289.706;estadio
+UEFA;Víkingsvöllur;Reykjavík;Víkingur;1100;Iceland;;641.169.904;-218.525.285;estadio
+UEFA;Aviva Stadium;Dublin;-;51700;Ireland;;533.352.254;-62.281.851;estadio
+UEFA;Croke Park;Dublin;-;82300;Ireland;;533.603.576;-62.509.812;estadio
+UEFA;Dalymount Park;Dublin;Bohemians;4227;Ireland;;533.620.484;-62.749.209;estadio
+UEFA;Flancare Park;Longford;Longford Town;6850;Ireland;;537.208.889;-7.814.974;estadio
+UEFA;Tallaght Stadium;Tallaght;Shamrock Rovers;5947;Ireland;;532.833.599;-63.738.004;estadio
+UEFA;The Showgrounds;Sligo;Rovers;4000;Ireland;;542.700.262;-84.867.229;estadio
+UEFA;Thomond Park;Limerick;-;25630;Ireland;;526.743.731;-8.642.782;estadio
+UEFA;Tolka Park;Dublin;Shelbourne, Dublin City;6000;Ireland;;53.367.557;-62.519.815;estadio
+UEFA;Bloomfield Stadium;Tel Awiw-Jafa;Hapoel Tel Aviv, Maccabi Tel Aviv, Bnei Yehuda;14413;Israel;;320.518.369;347.615.771;estadio
+UEFA;HaMoshava Stadium;Petah Tikwa;Hapoel, Maccabi;11500;Israel;;321.041.751;348.650.703;estadio
+UEFA;Ilut Stadium;Ilut;Maccabi;4932;Israel;;32.721.744;35.265.607;estadio
+UEFA;Municipal Stadium;Herzliya;Maccabi;8400;Israel;;321.678.873;348.249.862;estadio
+UEFA;Netanya Stadium;Netanya;Maccabi;13800;Israel;;322.944.249;348.644.703;estadio
+UEFA;Ramat Gan;Tel Awiw-Jafa;-;40920;Israel;;321.003.257;348.243.766;estadio
+UEFA;Sammy Ofer Stadium;Haifa;Maccabi, Hapoel;30820;Israel;;3.278.459;34.962.626;estadio
+UEFA;Teddy Stadium;Jerusalem;Beitar, Hapoel, Hapoel Katamon;31733;Israel;;317.511.198;351.908.328;estadio
+UEFA;Turner Stadium;Beersheba;Hapoel;16126;Israel;;312.734.103;34.779.545;estadio
+UEFA;Yud-Alef;Ashdod;Ashdod;7980;Israel;;318.104.104;346.483.559;estadio
+UEFA;Allianz Stadium;Turin;Juventus;41507;Italy;;451.095.759;76.421.338;estadio
+UEFA;Arena Garibaldi;Piza;AC Pisa;14869;Italy;;437.252.802;104.001.188;estadio
+UEFA;Dacia Arena;Udine;Udinese;25144;Italy;;46.081.402;131.997.411;estadio
+UEFA;Mapei Stadium;Reggio Emilia;Reggiana, US Sassuolo;23717;Italy;;447.145.456;106.497.308;estadio
+UEFA;Stadio Alberto Braglia;Modena;FC Modena;20507;Italy;;446.534.273;109.230.941;estadio
+UEFA;Stadio Angelo Massimino;Catania;Calcio Catania;20797;Italy;;375.152.798;150.721.341;estadio
+UEFA;Stadio Arechi;Salerno;Salernitana Sport;37245;Italy;;406.455.616;148.235.898;estadio
+UEFA;Stadio Armando Picchi;Livorno;Livorno Calcio;19801;Italy;;435.267.986;103.144.125;estadio
+UEFA;Stadio Artemio Franchi;Florence;Fiorentina;47300;Italy;;437.808.838;112.828.191;estadio
+UEFA;Stadio Artemio Franchi;Siena;AC Siena;15725;Italy;;433.216.868;11.326.179;estadio
+UEFA;Stadio Atleti Azzurri d’Italia;Bergamo;Atalanta Bergamasca, Albinoleffe;24726;Italy;;457.092.068;96.808.327;estadio
+UEFA;Stadio Benito Stirpe;Frosinone;Frosinone Calcio;16125;Italy;;416.340.108;133.217.978;estadio
+UEFA;Stadio Brianteo;Monza;AC Monza;18568;Italy;;45.583.112;93.079.276;estadio
+UEFA;Stadio Carlo Castellani;Empoli;Empoli FC;16800;Italy;;437.265.476;109.547.274;estadio
+UEFA;Stadio Cino e Lillo Del Duca;Ascoli Piceno;Ascoli Picchio;20000;Italy;;428.609.864;135.938.383;estadio
+UEFA;Stadio Comunale di Torino;Turin;Torino FC;28140;Italy;;450.417.439;76.492.037;estadio
+UEFA;Stadio Danilo Martelli;Mantua;Mantova;14884;Italy;;451.463.275;107.940.835;estadio
+UEFA;Stadio Dino Manuzzi;Cesena;AC Cesena;23860;Italy;;441.432.763;122.589.017;estadio
+UEFA;Stadio Ennio Tardini;Parma;Parma;21473;Italy;;447.947.582;103.383.727;estadio
+UEFA;Stadio Erasmo Iacovone;Taranto;Taranto Calcio;26348;Italy;;404.526.583;172.703.534;estadio
+UEFA;Stadio Euganeo;Padova;Padova 1910;32336;Italy;;454.321.575;118.582.567;estadio
+UEFA;Stadio Filadelfia;Turin;Torino FC;4200;Italy;;450.382.464;76.585.483;estadio
+UEFA;Stadio Franco Ossola;Varese;AS Varese;9424;Italy;;458.344.197;88.004.999;estadio
+UEFA;Stadio Giuseppe Sinigaglia;Como;Como Calcio;13602;Italy;;458.138.295;90.723.243;estadio
+UEFA;Stadio Libero Liberati;Terni;Ternana;22000;Italy;;425.620.332;126.352.785;estadio
+UEFA;Stadio Luigi Ferraris;Genoa;Sampdoria, Genoa 1893;36348;Italy;;444.164.753;89.525.341;estadio
+UEFA;Stadio Mario Rigamonti;Brescia;AS Brescia;26072;Italy;;455.707.175;102.369.776;estadio
+UEFA;Stadio Nereo Rocco;Triest;Triestina;28565;Italy;;456.226.887;137.926.383;estadio
+UEFA;Stadio Olimpico;Rome;Roma, Lazio;70634;Italy;;419.339.423;124.547.705;estadio
+UEFA;Stadio Oreste Granillo;Reggio Calabria;Reggina;27713;Italy;;380.926.692;156.351.042;estadio
+UEFA;Stadio Paolo Mazza;Ferrara;SPAL;7000;Italy;;448.401.135;116.079.204;estadio
+UEFA;Stadio Partenio;Avellino;US Avellino;26150;Italy;;409.270.228;147.926.493;estadio
+UEFA;Stadio Piercesare Tombolato;Cittadella;AS Cittadella;7623;Italy;;456.432.583;117.811.632;estadio
+UEFA;Stadio Pino Zaccheria;Foggia;US Foggia;25085;Italy;;414.550.031;155.421.297;estadio
+UEFA;Stadio Polisportivo Provinciale;Trapani;Trapani Calcio;7787;Italy;;38.028.211;12.545.885;estadio
+UEFA;Stadio Raffaele Mancini;Fano;Alma Juventus;8800;Italy;;438.362.723;130.251.306;estadio
+UEFA;Stadio Renato Curi;Perugia;AC Perugia;27049;Italy;;431.061.929;123.570.476;estadio
+UEFA;Stadio Renato Dall’Ara;Bologna;Bologna FC;39300;Italy;;44.492.317;113.099.971;estadio
+UEFA;Stadio Renzo Barbera;Palermo;US Palermo;36349;Italy;;381.528.194;133.420.112;estadio
+UEFA;Stadio San Filippo;Messina;FC Messina;40200;Italy;;381.616.559;155.205.095;estadio
+UEFA;Stadio San Nicola;Bari;AS Bari;58270;Italy;;410.847.276;168.400.849;estadio
+UEFA;Stadio San Paolo;Neapol;SSC Napoli;60240;Italy;;408.268.904;141.951.018;estadio
+UEFA;Stadio San Siro;Milan;AC Milan, Inter FC;81277;Italy;;454.782.003;9.123.964;estadio
+UEFA;Stadio Sant’Elia;Cagliari;Cagliari Calcio;16000;Italy;;391.993.392;91.349.995;estadio
+UEFA;Stadio Silvio Piola;Novara;Novara Calcio;17875;Italy;;454.357.485;85.958.371;estadio
+UEFA;Stadio Silvio Piola;Vercelli;Pro Vercelli;4200;Italy;;453.205.009;84.201.939;estadio
+UEFA;Stadio Via del Mare;Lecce;US Lecce;36285;Italy;;403.651.144;182.089.177;estadio
+UEFA;Astana Arena;Astana;FC Astana;30254;Kazakhstan;;511.083.923;714.028.672;estadio
+UEFA;Celtnieks;Daugavpils;Dinaburg, Ditton;3480;Latvia;;558.750.448;265.500.788;estadio
+UEFA;Daugavas stadions;Riga;Olimps;10000;Latvia;;56.956.273;241.586.138;estadio
+UEFA;Daugavas stadions;Liepāja;FK Liepāja;5083;Latvia;;565.013.512;209.949.519;estadio
+UEFA;Latvijas Universitates;Riga;-;5000;Latvia;;569.478.188;241.151.889;estadio
+UEFA;Olimpija stadions;Liepāja;FK Liepāja, 1625 Liepāja;1500;Latvia;;565.126.148;209.938.889;estadio
+UEFA;Skonto;Riga;Skonto;9500;Latvia;;569.612.635;241.162.151;estadio
+UEFA;Ventspils stadions;Ventspils;FK Ventspils;3250;Latvia;;573.875.336;215.704.455;estadio
+UEFA;Aukštaitijos;Panevėžys;Ekranas;9940;Lithuania;;557.391.764;243.594.907;estadio
+UEFA;LFF Stadionas;Vilnius;Žalgiris, MRU, Polonia;5422;Lithuania;;546.685.093;252.947.954;estadio
+UEFA;Pakruojo miesto stadionas;Pakruojis;Kruoja;2000;Lithuania;;559.824.879;238.648.604;estadio
+UEFA;S. Dariaus ir S. Gireno;Kaunas;FBK;8248;Lithuania;;548.872.081;238.940.485;estadio
+UEFA;Savivaldybės stadionas;Šiauliai;FC Šiauliai, Gintra–Universitetas;2430;Lithuania;;55.937.054;232.954.989;estadio
+UEFA;Suduvos;Marijampolė;Sūduva;4000;Lithuania;;545.686.602;233.547.536;estadio
+UEFA;Stade Alphonse Theis;Hesperange;Swift;4100;Luxemburg;;495.753.329;61.585.008;estadio
+UEFA;Stade du Thillenberg;Differdange;FC Differdange;6300;Luxemburg;;495.221.364;58.775.586;estadio
+UEFA;Stade Émile Mayrisch;Esch-sur-Alzette;Fola;3900;Luxemburg;;494.920.887;59.896.054;estadio
+UEFA;Stade Jos Nosbaum;Dudelange;F91 Dudelange;2558;Luxemburg;;494.723.699;60.847.909;estadio
+UEFA;Stade Josy Barthel;Luxembourg;Racing Union;8054;Luxemburg;;496.155.569;61.097.568;estadio
+UEFA;Stade Municipal Oberkorn;Differdange;CS Oberkorn, FC Differdange 03;2400;Luxemburg;;495.133.491;58.898.187;estadio
+UEFA;Stade op Flohr;Grevenmacher;SC Grevenmacher;4062;Luxemburg;;49.686.874;64.485.758;estadio
+UEFA;Stadion Boris Trajkovski;Skopje;Madžari Solidarnost;3000;Macedonia;;420.004.281;215.029.299;estadio
+UEFA;Stadion Goce Delčev;Prilep;Pobeda;5684;Macedonia;;413.434.811;215.618.364;estadio
+UEFA;Stadion Gradski Kičevo;Kičevo;Napredok;5000;Macedonia;;415.073.571;209.635.595;estadio
+UEFA;Stadion Gradski Tetovo;Tetovo;Renova, Shkendija 79, Teteks;15000;Macedonia;;420.186.371;209.781.685;estadio
+UEFA;Centenary Stadium;Ta’ Qali;-;2000;Malta;;358.966.012;14.415.404;estadio
+UEFA;Ta’ Qali Stadium;Ta’ Qali;Birkirka, Valletta, inne;17797;Malta;;358.939.699;14.416.769;estadio
+UEFA;Victor Tedesco Stadium;Ħamrun;Ħamrun Spartans;858;Malta;;358.873.155;14.492.593;estadio
+UEFA;Dinamo;Kishinev;FC Politehnica, CSCA;2692;Moldova;;470.265.979;288.192.078;estadio
+UEFA;Republican;Kishinev;FC Dacia, Dacia-2;8009;Moldova;;470.125.713;288.388.665;estadio
+UEFA;Zimbru;Kishinev;FC Zimbru;10600;Moldova;;469.810.112;288.672.035;estadio
+UEFA;Stadion pod Goricom;Podgorica;Budućnost;15230;Montenegro;;424.448.385;192.642.878;estadio
+UEFA;AFAS Stadion;Alkmaar;AZ;17250;Netherlands;;526.128.273;47.420.619;estadio
+UEFA;Cambuurstadion;Leeuwarden;SC Cambuur;10250;Netherlands;;532.004.763;57.683.631;estadio
+UEFA;De Adelaarshorst;Deventer;Go Ahead Eagles;10400;Netherlands;;52.260.396;61.727.116;estadio
+UEFA;De Geusselt;Maastricht;MVV Maastricht;10000;Netherlands;;508.563.803;57.181.871;estadio
+UEFA;De Grolsch Veste;Enschede;Twente;30205;Netherlands;;522.364.432;68.377.597;estadio
+UEFA;De Koel;Venlo;VVV Venlo;8000;Netherlands;;513.794.283;62.001.473;estadio
+UEFA;De Oude Meerdijk;Emmen;FC Emmen;8301;Netherlands;;527.746.518;69.457.298;estadio
+UEFA;Frans Heesen Stadion;Oss;FC Oss;4560;Netherlands;;517.550.336;55.279.165;estadio
+UEFA;GelreDome;Arnhem;Vitesse;21248;Netherlands;;519.626.811;58.928.164;estadio
+UEFA;Goffertstadion;Nijmegen;NEC;12470;Netherlands;;518.224.848;58.371.565;estadio
+UEFA;Johan Cruijff ArenA;Amsterdam;Ajax;55134;Netherlands;;52.314.353;49.428.431;estadio
+UEFA;Koning Willem II Stadion;Tilburg;Willem II;14637;Netherlands;;515.426.917;50.668.066;estadio
+UEFA;Kras Stadion;Volendam;FC Volendam;6984;Netherlands;;524.943.835;50.662.792;estadio
+UEFA;Kyocera Stadion;Hague;ADO Den Haag;15000;Netherlands;;5.206.272;43.829.112;estadio
+UEFA;MAC³PARK stadion;Zwolle;PEC Zwolle;13250;Netherlands;;525.168.402;61.200.738;estadio
+UEFA;Mandemakers Stadion;Waalwijk;RKC Waalwijk;7500;Netherlands;;51.686.587;50.888.329;estadio
+UEFA;Olympisch Stadion;Amsterdam;-;22288;Netherlands;;523.434.439;48.540.543;estadio
+UEFA;Parkstad Limburg;Kerkrade;Roda;19200;Netherlands;;508.569.801;60.057.521;estadio
+UEFA;Philips Stadion;Eindhoven;PSV;35119;Netherlands;;514.417.077;54.674.257;estadio
+UEFA;Rat Verlegh Stadion;Breda;NAC;19000;Netherlands;;515.947.762;47.503.301;estadio
+UEFA;Sparta Stadion;Rotterdam;Sparta Rotterdam;11026;Netherlands;;519.194.555;44.335.507;estadio
+UEFA;Sportpark De Heikant;Groesbeek;Achilles '29;4500;Netherlands;;517.828.217;59.492.807;estadio
+UEFA;Sportpark De Hoge Bomen;Naaldwijk;Westlandia;2000;Netherlands;;51.982;4.211.044;estadio
+UEFA;Sportpark Elinkwijk;Utrecht;USV Elinkwijk;5000;Netherlands;;521.202.365;50.663.131;estadio
+UEFA;Stadion Feijenoord;Rotterdam;Feyenoord;51117;Netherlands;;518.938.646;45.232.281;estadio
+UEFA;Stadion Galgenwaard;Utrecht;Utrecht;24426;Netherlands;;52.078.356;51.458.709;estadio
+UEFA;Stadion Woudestein;Rotterdam;Exelsior;3785;Netherlands;;519.170.026;45.204.412;estadio
+UEFA;Telstar Stadion;Velsen-Zuid;Telstar;3625;Netherlands;;524.551.776;46.349.286;estadio
+UEFA;Solitude;Belfast;Cliftonville;6224;Northern Ireland;;546.195.046;-59.472.846;estadio
+UEFA;The Oval;Belfast;Glentoran;5056;Northern Ireland;;546.029.542;-5.891.295;estadio
+UEFA;Windsor Park;Belfast;Linfield;18614;Northern Ireland;;545.826.531;-59.553.063;estadio
+UEFA;Aker Stadion;Molde;Molde FK;11167;Norway;;627.334.015;71.480.721;estadio
+UEFA;Alfheim Stadion;Tromsø;Tromsø IL;7500;Norway;;696.489.185;189.343.489;estadio
+UEFA;Åråsen Stadion;Lillestrøm;Lillestrøm SK;12250;Norway;;599.627.403;11.063.566;estadio
+UEFA;Aspmyra Stadion;Bodø;Bodø/Glimt;7294;Norway;;672.766.478;143.844.344;estadio
+UEFA;Bislett Stadion;Oslo;Skeid, Lyn;15400;Norway;;599.249.299;107.333.626;estadio
+UEFA;Brann Stadion;Bergen;Brann;17686;Norway;;603.668.333;53.574.265;estadio
+UEFA;Color Line Stadion;Ålesund;Ålesund FK;10720;Norway;;624.696.703;61.885.733;estadio
+UEFA;Intility Arena;Oslo;Vålerenga;17333;Norway;;599.179.048;108.066.324;estadio
+UEFA;Lerkendal Stadion;Trondheim;Rosenborg;21366;Norway;;634.123.264;104.044.664;estadio
+UEFA;Marienlyst Stadion;Drammen;Stromsgodset, Drafn, Drammen FK;8500;Norway;;597.343.801;10.201.551;estadio
+UEFA;Nadderud Stadion;Bærum;Stabæk;4750;Norway;;599.213.185;105.804.579;estadio
+UEFA;Sarpsborg Stadion;Sarpsborg;Sarpsborg 08 FF;5000;Norway;;592.862.886;110.977.153;estadio
+UEFA;Sør Arena;Kristiansand;IK Start;14300;Norway;;581.536.965;80.302.821;estadio
+UEFA;Strømmen Stadion;Strømmen;Strømmen IF;1800;Norway;;599.396.484;110.037.319;estadio
+UEFA;Telenor Arena;Fornebu;-;15600;Norway;;599.016.653;106.207.972;estadio
+UEFA;Ullevål Stadion;Oslo;-;27200;Norway;;59.949.136;107.343.487;estadio
+UEFA;Viking Stadion;Stavanger;Viking;15300;Norway;;589.145.955;57.309.977;estadio
+UEFA;Arena Częstochowa;Częstochowa;Włókniarz;16850;Poland;;508.027.216;191.537.111;estadio
+UEFA;Arena Lublin;Lublin;Motor, Lublinianka;15400;Poland;;51.232.305;225.573.529;estadio
+UEFA;Arena Zabrze;Zabrze;Górnik;24563;Poland;;502.962.957;187.683.493;estadio
+UEFA;Arena Żagań;Zagan;Czarni;2060;Poland;;516.156.718;153.012.493;estadio
+UEFA;Dolcan Arena;Zabki;Dolcan;2100;Poland;;522.927.105;211.220.359;estadio
+UEFA;Izo Arena;Boguchwała;Izolator, Stal;943;Poland;;499.868.575;219.379.643;estadio
+UEFA;Motoarena;Toruń;Apator;15000;Poland;;530.187.926;185.472.614;estadio
+UEFA;Narodowy Stadion Rugby;Gdynia;Bałtyk;2425;Poland;;544.976.047;18.531.129;estadio
+UEFA;PGE Narodowy;Warsaw;-;57915;Poland;;522.397.726;210.454.432;estadio
+UEFA;Stadion 650-lecia;Słupsk;-;5000;Poland;;544.743.896;170.452.175;estadio
+UEFA;Stadion Alfreda Smoczyka;Leszno;Unia;16700;Poland;;518.327.122;165.873.991;estadio
+UEFA;Stadion Amiki;Wronki;Amica;5296;Poland;;527.186.903;163.736.622;estadio
+UEFA;Stadion AWF Katowice;Katowice;-;1200;Poland;;502.484.883;190.122.789;estadio
+UEFA;Stadion Broni Radom;Radom;Broń, Radomiak;4066;Poland;;513.972.119;211.482.553;estadio
+UEFA;Stadion Carbo;Gliwice;Carbo;1025;Poland;;50.282.174;186.009.504;estadio
+UEFA;Stadion Cracovii;Krakow;Cracovia;14572;Poland;;500.579.154;199.215.223;estadio
+UEFA;Stadion Edwarda Szymkowiaka;Bytom;Polonia;5500;Poland;;503.576.495;188.991.892;estadio
+UEFA;Stadion Energa Gdańsk;Gdansk;Lechia;41620;Poland;;543.899.714;186.403.066;estadio
+UEFA;Stadion Floriana Krygiera;Szczecin;Pogoń;18027;Poland;;534.364.773;145.185.159;estadio
+UEFA;Stadion GOS;Nadarzyn;GLKS Nadarzyn;900;Poland;;520.977.307;207.921.352;estadio
+UEFA;Stadion Henryka Reymana;Krakow;Wisła;33130;Poland;;500.635.558;199.116.239;estadio
+UEFA;Stadion im. Włodzimierza Smolarka;Aleksandrów Łódzki;Sokół;2086;Poland;;518.091.471;193.034.498;estadio
+UEFA;Stadion Jezioraka;Iława;Jeziorak;5000;Poland;;535.973.492;195.503.978;estadio
+UEFA;Stadion Józefa Pawełczyka;Czeladz;CKS;1300;Poland;;503.144.827;190.676.652;estadio
+UEFA;Stadion Karpat;Krosno;Karpaty, KSM;6000;Poland;;49.672.593;217.465.623;estadio
+UEFA;Stadion Kazimierza Deyny;Starogard Gdański;KP Starogard;3291;Poland;;539.703.901;18.533.774;estadio
+UEFA;Stadion Kazimierza Górskiego;Płock;Wisła;10978;Poland;;525.619.871;196.842.373;estadio
+UEFA;Stadion KSZO;Ostrowiec Świętokrzyski;KSZO;7430;Poland;;509.241.451;213.788.529;estadio
+UEFA;Stadion Kuźniczka;Kędzierzyn-Koźle;Chemik;3000;Poland;;503.519.623;182.064.017;estadio
+UEFA;Stadion Lecha Poznań;Poznan;Lech Poznań;42837;Poland;;523.976.795;168.581.003;estadio
+UEFA;Stadion Lechii Dzierżoniów;Dzierzoniow;Lechia;4500;Poland;;507.348.612;166.561.279;estadio
+UEFA;Stadion Ludowy;Sosnowiec;Zagłębie;7500;Poland;;502.773.278;191.036.425;estadio
+UEFA;Stadion Mariana Paska;Konin;Górnik;850;Poland;;522.095.982;182.369.115;estadio
+UEFA;Stadion Miejski Tychy;Tychy;GKS Tychy;15150;Poland;;501.240.404;189.906.087;estadio
+UEFA;Stadion Miejski w Bielsku-Białej;Bielsko-Biała;Podbeskidzie, BKS Stal;15076;Poland;;49.817.393;190.540.037;estadio
+UEFA;Stadion Miejski w Kluczborku;Kluczbork;MKS Kluczbork;2586;Poland;;509.690.026;182.272.933;estadio
+UEFA;Stadion Miejski w Nowym Tomyślu;Nowy Tomyśl;Polonia, TS05;1030;Poland;;523.150.918;161.336.634;estadio
+UEFA;Stadion Miejski w Polkowicach;Polkowice;KS Polkowice;3325;Poland;;514.993.594;160.649.007;estadio
+UEFA;Stadion Miejski we Wrześni;Września;Victoria;927;Poland;;523.291.734;175.672.498;estadio
+UEFA;Stadion MOSiR Brzeg;Brzeg;Stal;2100;Poland;;508.554.844;174.550.114;estadio
+UEFA;Stadion MOSiR Bystrzyca;Lublin;Motor, TŻ Lublin;10000;Poland;;512.388.437;225.648.277;estadio
+UEFA;Stadion MOSiR Puławy;Puławy;Wisła;4418;Poland;;514.243.475;219.729.632;estadio
+UEFA;Stadion Nowe Miasto;Wałbrzych;-;15000;Poland;;507.731.424;162.892.001;estadio
+UEFA;Stadion OCKF;Olawa;MKS Oława;3000;Poland;;509.484.573;173.014.182;estadio
+UEFA;Stadion Olimpii Grudziądz;Grudziądz;Olimpia;5500;Poland;;534.879.236;187.601.695;estadio
+UEFA;Stadion Olimpijski;Wroclaw;Sparta;11000;Poland;;511.195.926;170.966.604;estadio
+UEFA;Stadion Olimpijski w Słubicach;Slubice;Polonia;3056;Poland;;523.449.347;145.884.313;estadio
+UEFA;Stadion Orła Białego;Legnica;Miedź;6194;Poland;;512.036.337;161.698.763;estadio
+UEFA;Stadion OSiR Gorzów;Gorzów Wielkopolski;Stilon;4000;Poland;;527.317.703;152.075.899;estadio
+UEFA;Stadion OSiR Skałka;Swietochlowice;Śląsk;244;Poland;;503.009.973;189.200.974;estadio
+UEFA;Stadion Patrii Buk;Buk;Patria;900;Poland;;523.606.834;165.257.285;estadio
+UEFA;Stadion Polonii Bydgoszcz;Bydgoszcz;Polonia;20000;Poland;;531.274.879;180.242.159;estadio
+UEFA;Stadion RCS Lubin;Lubin;-;1100;Poland;;513.943.347;161.987.042;estadio
+UEFA;Stadion Sebastiana Karpiniuka;Kołobrzeg;Kotwica;3014;Poland;;541.761.098;155.620.945;estadio
+UEFA;Stadion Śląska Wrocław;Wroclaw;Śląsk;42771;Poland;;511.411.861;169.438.067;estadio
+UEFA;Stadion Śląski;Chorzów;-;54378;Poland;;502.882.457;189.734.993;estadio
+UEFA;Stadion Sparty Szamotuły;Szamotuły;Sparta;2877;Poland;;526.021.937;165.912.778;estadio
+UEFA;Stadion Sparty Zabrze;Zabrze;Sparta;13000;Poland;;503.344.521;187.764.303;estadio
+UEFA;Stadion Stali Gorzów;Gorzów Wielkopolski;Stal;15024;Poland;;527.208.622;152.284.709;estadio
+UEFA;Stadion Unii Racibórz;Racibórz;Unia;2500;Poland;;500.922.832;182.401.463;estadio
+UEFA;Stadion Widzewa;Łódź;Widzew;18018;Poland;;517.650.642;195.117.428;estadio
+UEFA;Stadion Wiesława Maniaka;Szczecin;-;1638;Poland;;534.530.526;145.058.052;estadio
+UEFA;Stadion Wojska Polskiego;Warsaw;Legia;30967;Poland;;522.204.683;210.407.462;estadio
+UEFA;Stadion Zbigniewa Podleckiego;Gdansk;Wybrzeże;10000;Poland;;543.461.667;186.714.988;estadio
+UEFA;Stadion Zdzisława Krzyszkowiaka;Bydgoszcz;SP Zawisza;20247;Poland;;531.457.669;180.205.428;estadio
+UEFA;Stadion Złotej Jedenastki;Konin;Medyk;7871;Poland;;522.185.086;182.555.032;estadio
+UEFA;Suche Stawy;Krakow;Nowy Hutnik;6000;Poland;;50.067.554;200.599.039;estadio
+UEFA;Suzuki Arena;Kielce;Korona;15500;Poland;;508.614.677;206.247.365;estadio
+UEFA;Caixa Futebol Campus;Seixal;Benfica;2708;Portugal;;386.407.957;-90.906.608;estadio
+UEFA;Estádio  do Mar;Matosinhos;Leixões;9730;Portugal;;411.842.636;-86.662.164;estadio
+UEFA;Estádio  do Restelo;Lisbon;Belenenses;19980;Portugal;;387.025.819;-92.079.326;estadio
+UEFA;Estádio  Municipal de Chaves;Chaves;GD Chaves;8800;Portugal;;417.506.323;-74.649.841;estadio
+UEFA;Estádio Algarve;Faro/Loulé;-;30305;Portugal;;370.882.389;-79.746.629;estadio
+UEFA;Estádio Antonio Coimbra;Estoril;Estoril Praia;8000;Portugal;;387.158.618;-94.064.087;estadio
+UEFA;Estádio Bento Pessoa;Figueira da Foz;Naval;10000;Portugal;;401.627.383;-88.598.337;estadio
+UEFA;Estádio Campo do Pragal;Almada;Almada AC;3000;Portugal;;386.768.121;-91.695.389;estadio
+UEFA;Estádio Cidade de Coimbra;Coimbra;Académica;30210;Portugal;;402.031.908;-84.076.567;estadio
+UEFA;Estádio da Luz;Lisbon;Benfica;66147;Portugal;;387.526.893;-91.846.899;estadio
+UEFA;Estádio da Madeira;Funchal;Nacional Madeira;5132;Portugal;;326.706.231;-168.835.636;estadio
+UEFA;Estádio da Mata Real;Paços de Ferreira;P. Ferreira;6452;Portugal;;412.707.767;-83.844.129;estadio
+UEFA;Estádio de Machico;Machico;AD de Machico;3300;Portugal;;327.288.832;-167.734.106;estadio
+UEFA;Estádio de São Luís;Faro;Farense;7000;Portugal;;370.228.852;-79.282.722;estadio
+UEFA;Estádio do Bessa XXI;Porto;Boavista;28263;Portugal;;411.621.978;-86.426.013;estadio
+UEFA;Estádio do Bonfim;Setubal;Vitória;18728;Portugal;;385.313.436;-88.911.816;estadio
+UEFA;Estádio do Dragão;Porto;FC Porto;50948;Portugal;;411.618.235;-85.837.492;estadio
+UEFA;Estádio do Maritimo;Funchal;Marítimo;10932;Portugal;;326.455.744;-169.283.862;estadio
+UEFA;Estádio Dom Afonso Henriques;Guimarâes;Vitória;30452;Portugal;;414.452.458;-83.001.473;estadio
+UEFA;Estádio Dr. Francisco Vieira;Silves;Silves FC;3000;Portugal;;371.863.022;-84.423.904;estadio
+UEFA;Estádio Dr. Magalhaes Pessoa;Leiria;Leiria;23850;Portugal;;397.488.299;-8.812.928;estadio
+UEFA;Estádio João Cardoso;Tondela;CD Tondela;4500;Portugal;;405.119.993;-80.827.943;estadio
+UEFA;Estádio Jose Alvalade;Lisbon;Sporting;50044;Portugal;;387.612.024;-91.607.832;estadio
+UEFA;Estádio Municipal 25 de Abril;Penafiel;FC de Panafiel;6500;Portugal;;41.211.805;-8.277.222;estadio
+UEFA;Estádio Municipal de Albufeira;Albufeira;Imortal;5000;Portugal;;370.986.027;-8.240.363;estadio
+UEFA;Estádio Municipal de Arouca;Arouca;FC Arouca;5000;Portugal;;409.322.921;-82.504.309;estadio
+UEFA;Estádio Municipal de Aveiro;Aveiro;Beira Mar;30970;Portugal;;406.477.749;-85.937.069;estadio
+UEFA;Estádio Municipal de Braga;Braga;Braga;30154;Portugal;;415.624.996;-84.298.677;estadio
+UEFA;Estádio Municipal de Lagos;Lagos;CF Esperança;4600;Portugal;;37.116.322;-86.779.891;estadio
+UEFA;Estádio Municipal de Portimão;Portimão;Portimonense;6204;Portugal;;371.356.935;-85.398.305;estadio
+UEFA;Estádio Pina Manique;Lisbon;Casa Pia;2574;Portugal;;387.372.137;-92.037.646;estadio
+UEFA;Estádio Varzim SC;Póvoa de Varzim;Varzim SC;11000;Portugal;;413.879.942;-87.732.612;estadio
+UEFA;Cluj Arena;Cluj-Napoca;U Cluj;30335;Romania;;467.685.779;235.724.532;estadio
+UEFA;Stadionul Areni;Suceava;Rapid, Sporting;12500;Romania;;47.656.296;262.612.726;estadio
+UEFA;Stadionul Avântul;Reghin;Avântul Reghin;3000;Romania;;467.808.884;247.107.646;estadio
+UEFA;Stadionul Ceahlăul;Piatra Neamţ;Ceahlăul;18000;Romania;;469.385.825;263.544.926;estadio
+UEFA;Stadionul Concordia;Chiajna;Concordia;5123;Romania;;444.628.317;259.755.043;estadio
+UEFA;Stadionul Cotroceni;Bucarest;Progresul;14542;Romania;;444.276.922;260.749.847;estadio
+UEFA;Stadionul Dan Paltinisanu;Timişoara;Poli;32019;Romania;;457.404.744;212.442.738;estadio
+UEFA;Stadionul Dinamo;Bucarest;Dinamo;15300;Romania;;444.550.761;26.102.311;estadio
+UEFA;Stadionul Dr. Constantin Rădulescu;Cluj-Napoca;CFR Cluj;23500;Romania;;46.779.749;235.777.658;estadio
+UEFA;Stadionul Emil Alexandrescu;Iași;CSMS Iași;11390;Romania;;471.845.646;275.611.979;estadio
+UEFA;Stadionul Farul;Constanţa;Farul;15500;Romania;;441.988.001;286.378.707;estadio
+UEFA;Stadionul Flacăra;Moreni;Flacăra;10000;Romania;;449.818.404;256.496.731;estadio
+UEFA;Stadionul Francisc von Neumann;Arad;UTA;12500;Romania;;461.925.536;21.311.995;estadio
+UEFA;Stadionul Ghencea;Bucarest;Steaua;27063;Romania;;444.130.838;260.403.045;estadio
+UEFA;Stadionul Ilie Oană;Ploieşti;Petrolul;15500;Romania;;449.405.339;260.345.019;estadio
+UEFA;Stadionul Ion Oblemenco;Craiova;Universitatea;30983;Romania;;443.140.302;237.842.614;estadio
+UEFA;Stadionul Iuliu Bodola;Oradea;Bihor;11000;Romania;;470.719.904;219.300.602;estadio
+UEFA;Stadionul Ladislau Bölöni;Târgu Mureş;Maris Târgu Mureş;15000;Romania;;465.498.898;245.490.733;estadio
+UEFA;Stadionul Marin Anastasovici;Giurgiu;Astra;8500;Romania;;43.896.155;259.813.357;estadio
+UEFA;Stadionul Mircea Chivu;Reșița;-;6100;Romania;;452.818.811;218.893.479;estadio
+UEFA;Stadionul Municipal Bacău;Bacău;FCM Bacău;17500;Romania;;465.573.313;269.134.996;estadio
+UEFA;Stadionul Municipal Botoșani;Botoșani;FC Botoșani;8500;Romania;;477.481.676;266.520.133;estadio
+UEFA;Stadionul Municipal Brăila;Brăila;CF Brăila;20194;Romania;;452.582.199;279.470.538;estadio
+UEFA;Stadionul Municipal Buzău;Buzău;Gloria;18000;Romania;;453.768.504;270.312.592;estadio
+UEFA;Stadionul Municipal Sibiu;Sibiu;Hermannstadt;14200;Romania;;457.833.248;241.438.103;estadio
+UEFA;Stadionul Naţional;Bucarest;FCSB;55634;Romania;;444.333.348;261.528.363;estadio
+UEFA;Stadionul Regie;Bucarest;Sportul;12000;Romania;;444.480.597;260.530.303;estadio
+UEFA;Stadionul Tineretului;Urziceni;-;8000;Romania;;447.127.232;266.560.595;estadio
+UEFA;Stadionul Viitorul;Scornicești;Olt;13500;Romania;;445.927.695;245.515.389;estadio
+UEFA;Achmat Arena;Grozny;Akhmat;30597;Russia;;433.232.052;457.452.586;estadio
+UEFA;Anji Arena;Kaspiysk;Anji;27000;Russia;;429.067.339;476.196.598;estadio
+UEFA;Arena Khimki;Khimki;Dinamo, CSKA;18636;Russia;;558.854.007;374.541.815;estadio
+UEFA;Arsenał Stadion;Tula;FK Arsenal;20048;Russia;;541.745.382;37.602.532;estadio
+UEFA;Centralnyj Stadion;Kazan;-;26920;Russia;;557.964.138;490.971.915;estadio
+UEFA;Dinamo Stadion;Vladivostok;Luch-Energiya;10200;Russia;;431.194.643;1.318.785.792;estadio
+UEFA;Kazan Arena;Kazan;Rubin;45105;Russia;;558.231.198;491.641.209;estadio
+UEFA;Kuban Stadion;Krasnodar;Kuban;31654;Russia;;450.250.422;389.993.053;estadio
+UEFA;Lokomotiv Stadion;Moscow;Lokomotiv;28800;Russia;;557.405.472;377.740.596;estadio
+UEFA;Luzhniki;Moscow;-;80788;Russia;;557.206.173;375.613.109;estadio
+UEFA;Metallurg Stadion;Samara;Krylia Sovietov;33001;Russia;;532.386.099;502.711.322;estadio
+UEFA;Mordovia Arena;Saransk;Mordovia;44149;Russia;;541.818.304;452.044.289;estadio
+UEFA;Olimp-2 Stadion;Rostov-on-Don;FK Rostov;17023;Russia;;472.432.076;397.608.284;estadio
+UEFA;Petrovsky Stadion;Petersburg;Zenit;21838;Russia;;599.519.439;30.286.251;estadio
+UEFA;Rostov Arena;Rostov-on-Don;FK Rostov;45335;Russia;;472.093.548;397.382.824;estadio
+UEFA;Samara Arena;Samara;Krylia Sovetov;44918;Russia;;532.780.085;502.375.022;estadio
+UEFA;Spartak Stadion;Novosibirsk;FK Sibir;12500;Russia;;550.383.303;829.242.112;estadio
+UEFA;Stadion Dynamo;Moscow;Dinamo;37000;Russia;;558.372.718;374.792.289;estadio
+UEFA;Stadion FK Krasnodar;Krasnodar;FK Krasnodar;34291;Russia;;450.429.762;39.026.715;estadio
+UEFA;Stadion Kaliningrad;Kaliningrad;Baltika;35212;Russia;;546.981.191;205.348.946;estadio
+UEFA;Stadion Nizhny Novgorod;Nizhny Novgorod;Olimpiyets;45000;Russia;;562.672.506;438.915.114;estadio
+UEFA;Stadion Sankt Petersburg;Petersburg;Zenit;68134;Russia;;599.723.766;302.210.608;estadio
+UEFA;Torpedo Stadion;Vladimir;Torpedo;18500;Russia;;561.233.262;403.925.825;estadio
+UEFA;Torpedo Stadion;Moscow;Torpedo;14274;Russia;;557.169.097;376.564.036;estadio
+UEFA;VEB Arena;Moscow;CSKA;30000;Russia;;557.913.992;375.166.535;estadio
+UEFA;Volgograd Arena;Volgograd;Rotor;45568;Russia;;487.344.642;445.473.936;estadio
+UEFA;Zvezda Stadion;Perm;Amkar;20000;Russia;;579.908.707;562.437.438;estadio
+UEFA;Broadwood Stadium;Cumbernauld;Clyde;8029;Scotland;;559.445.881;-40.378.432;estadio
+UEFA;BT Murrayfield;Edinburgh;-;67130;Scotland;;559.460.467;-32.478.177;estadio
+UEFA;Caledonian Stadium;Inverness;Inverness CT;7512;Scotland;;574.947.132;-42.169.732;estadio
+UEFA;Cappielow;Greenock;Greenock Morton;11100;Scotland;;559.412.288;-47.270.308;estadio
+UEFA;Cathkin Park;Glasgow;-;500;Scotland;;558.298.641;-42.530.791;estadio
+UEFA;Celtic Park;Glasgow;Celtic;60832;Scotland;;558.501.815;-42.068.227;estadio
+UEFA;Dam Park;Ayr;Whitletts Victoria;1478;Scotland;;554.585.541;-46.190.229;estadio
+UEFA;East End Park;Dunfermline;Dunfermline Athletic;11780;Scotland;;56.075.646;-3.441.992;estadio
+UEFA;Easter Road Stadium;Edinburgh;Hibernian;20421;Scotland;;559.616.856;-31.651.678;estadio
+UEFA;Excelsior Stadium;Airdrie;Airdrie United;10171;Scotland;;558.602.667;-39.601.127;estadio
+UEFA;Falkirk Stadium;Falkirk;Falkirk FC;6857;Scotland;;56.005.383;-37.525.969;estadio
+UEFA;Fir Park;Motherwell;Motherwell FC;13742;Scotland;;557.804.229;-39.802.627;estadio
+UEFA;Galabank;Annan;Annan Athletic;2504;Scotland;;549.946.425;-32.614.172;estadio
+UEFA;Global Energy Stadium;Dingwall;Ross County;6310;Scotland;;575.957.581;-4.419.075;estadio
+UEFA;Hampden Park;Glasgow;Queens Park;51866;Scotland;;55.825.996;-42.519.051;estadio
+UEFA;Ibrox Stadium;Glasgow;Rangers;50817;Scotland;;558.532.207;-43.093.239;estadio
+UEFA;McDiarmid Park;Perth;St. Johnstone;10723;Scotland;;564.098.709;-3.476.894;estadio
+UEFA;Meadow Park;Irvine;Irvine Meadow XI;5000;Scotland;;556.217.412;-46.675.715;estadio
+UEFA;Meadowbank;Edinburgh;Edinburgh City;16500;Scotland;;559.562.189;-31.597.486;estadio
+UEFA;New Douglas Park;Hamilton;Academical;6018;Scotland;;557.821.657;-40.578.783;estadio
+UEFA;Palmerston Park;Dumfries;Queen of the South;6412;Scotland;;550.703.969;-36.246.156;estadio
+UEFA;Petershill Park;Glasgow;Petershill, Rossvale;2000;Scotland;;558.777.429;-42.291.335;estadio
+UEFA;Pittodrie Stadium;Aberdeen;Aberdeen FC;20961;Scotland;;571.587.345;-20.884.178;estadio
+UEFA;Rugby Park;Kilmarnock;Kilmarnock FC;18128;Scotland;;556.040.974;-45.093.662;estadio
+UEFA;Stark’s Park;Kirkcaldy;Raith Rovers;8473;Scotland;;560.997.751;-31.684.283;estadio
+UEFA;Tannadice Park;Dundee;Dundee United;14209;Scotland;;564.745.804;-29.690.463;estadio
+UEFA;Tony Macaroni Arena;Livingston;Livingston FC;9521;Scotland;;558.859.615;-35.220.181;estadio
+UEFA;Tynecastle Park;Edinburgh;Hearts;20099;Scotland;;559.390.197;-32.322.709;estadio
+UEFA;Gradski Stadion Subotica;Subotica;Spartak;13000;Serbia;;46.082.055;196.765.781;estadio
+UEFA;Gradski Stadion Užice;Užice;Sloboda;12000;Serbia;;438.515.655;198.468.614;estadio
+UEFA;Omladinski Stadion;Belgrade;OFK Beograd;20000;Serbia;;448.153.174;204.939.196;estadio
+UEFA;Stadion Čair;Niš;Radnički;18151;Serbia;;433.155.009;219.088.398;estadio
+UEFA;Stadion Čika Dača;Kragujevac;Radnički 1923;15100;Serbia;;440.207.879;208.995.226;estadio
+UEFA;Stadion FK Smederevo;Smederevo;FK Smederevo;17200;Serbia;;446.605.656;209.016.427;estadio
+UEFA;Stadion FK Zemun;Belgrade;Zemun;10000;Serbia;;448.479.687;203.979.626;estadio
+UEFA;Stadion Karađorđe;Novi Sad;Vojvodina, Proleter;12303;Serbia;;452.468.606;198.421.778;estadio
+UEFA;Stadion Kralj Petar Prvi;Belgrade;Rad;6000;Serbia;;447.649.887;204.720.289;estadio
+UEFA;Stadion Metalac;Gornji Milanovac;FK Metalac;4600;Serbia;;440.264.174;204.666.146;estadio
+UEFA;Stadion Mladost Kruševac;Kruševac;Napredak;10331;Serbia;;435.832.468;213.380.544;estadio
+UEFA;Stadion Obilić;Belgrade;FK Obilić;4508;Serbia;;447.917.327;204.947.775;estadio
+UEFA;Stadion Rajko Mitić;Belgrade;Crvena Zvezda;55538;Serbia;;447.832.203;204.646.751;estadio
+UEFA;Stadion Voždovac;Belgrade;FK Voždovac;5174;Serbia;;447.748.986;204.901.233;estadio
+UEFA;Futbalový štadión Prievidza;Prievidza;HFK Prievidza;6000;Slovakia;;487.787.636;186.238.865;estadio
+UEFA;Mestský štadión Skalica;Skalica;MFK Skalica;2000;Slovakia;;488.396.619;172.266.543;estadio
+UEFA;Štadión FC ViOn;Zlaté Moravce;FC ViOn;4000;Slovakia;;483.993.076;184.040.715;estadio
+UEFA;Štadión Lokomotívy;Košice;VSS Košice;10787;Slovakia;;487.389.529;212.451.501;estadio
+UEFA;Štadión MFK Ružomberok;Ružomberok;MFK Ružomberok;5000;Slovakia;;490.823.376;192.838.682;estadio
+UEFA;Štadión NTC;Senec;FC Senec;3264;Slovakia;;480.809.269;172.638.242;estadio
+UEFA;Štadión Pasienky;Bratislava;Slovan;13401;Slovakia;;481.661.977;171.423.941;estadio
+UEFA;Štadión Petržalka;Bratislava;Artmedia;7500;Slovakia;;481.197.527;171.334.029;estadio
+UEFA;Štadión pod Dubňom;Žilina;MŠK Žilina;11313;Slovakia;;492.291.616;187.455.201;estadio
+UEFA;Štadión pod Zoborom;Nitra;FC Nitra;11384;Slovakia;;483.216.617;180.874.828;estadio
+UEFA;Štadión ŠKP Dúbravka;Bratislava;ŠKP Dúbravka;10500;Slovakia;;48.176.096;170.508.836;estadio
+UEFA;Štadión Tatran;Prešov;1.FC Tatran;14000;Slovakia;;490.067.995;21.235.522;estadio
+UEFA;Ljudski Vrt;Maribor;NK Maribor;12435;Slovenia;;465.626.329;156.413.038;estadio
+UEFA;Športni Park Domžale;Domžale;NK Domžale;2813;Slovenia;;461.346.257;146.016.622;estadio
+UEFA;Športni Park Nova Gorica;Nova Gorica;ND Gorica;3066;Slovenia;;45.956.071;13.641.509;estadio
+UEFA;Stadion Bežigrad;Ljubljana;NK Bežigrad;8211;Slovenia;;460.690.511;145.086.721;estadio
+UEFA;Stadion Fazanerija;Murska Sobota;NK Mura;5400;Slovenia;;466.687.348;161.576.139;estadio
+UEFA;Stadion Stožice;Ljubljana;NK Olimpija;16038;Slovenia;;460.804.962;145.249.292;estadio
+UEFA;Stadion Z’dežele;Celje;CM Celje;13059;Slovenia;;462.465.287;152.700.075;estadio
+UEFA;Abanca Balaídos;Vigo;Celta de Vigo;31800;Spain;;422.117.659;-87.396.656;estadio
+UEFA;Abanca-Riazor;La Coruńa;Deportivo;32660;Spain;;433.687.157;-84.175.098;estadio
+UEFA;Camp d'Esports;Lleida;UE Lleida;13031;Spain;;416.212.986;0.6135542;estadio
+UEFA;Camp Municipal Narcís Sala;Barcelona;Sant Andreu;6563;Spain;;414.288.133;2.193.041;estadio
+UEFA;Camp Nou;Barcelona;Barcelona;99354;Spain;;413.807.783;21.156.486;estadio
+UEFA;Campo de Fútbol de Vallecas;Madrid;Rayo Vallecano;14708;Spain;;403.917.566;-36.587.366;estadio
+UEFA;Coliseum Alfonso Pérez;Getafe;Getafe CF;14478;Spain;;403.257.247;-37.149.326;estadio
+UEFA;Estadi Ciutat de Valencia;Valencia;Levante;26354;Spain;;394.946.425;-0.3638622;estadio
+UEFA;Estadi Nova Creu Alta;Sabadell;Sabadell FC;20000;Spain;;415.547.247;2.091.333;estadio
+UEFA;Estadi Olimpic;Terrassa;Terrassa FC;11500;Spain;;415.761.993;20.111.466;estadio
+UEFA;Estadi Olímpic Lluís Companys;Barcelona;-;55926;Spain;;4.136.472;21.556.451;estadio
+UEFA;Estadio Anoeta;San Sebastian;Real Sociedad;32076;Spain;;433.013.899;-19.735.689;estadio
+UEFA;Estadio Benito Villamarín;Sevilla;Real Betis;60720;Spain;;373.564.503;-59.809.176;estadio
+UEFA;Estadio Carlos Belmonte;Albacete;Albacete Balompié;17524;Spain;;389.810.821;-1.852.144;estadio
+UEFA;Estadio Carlos Tartiere;Oviedo;Real Oviedo;30500;Spain;;433.608.716;-58.703.316;estadio
+UEFA;Estadio Cartagonova;Cartagena;-;15105;Spain;;376.096.661;-0.9960368;estadio
+UEFA;Estadio Ciudad de Lepe;Lepe;San Roque;3512;Spain;;372.511.942;-71.934.861;estadio
+UEFA;Estadio de Butarque;Leganés;CD Leganés;10958;Spain;;403.405.621;-3.760.643;estadio
+UEFA;Estadio de la Cerámica;Villarreal;Villareal CF;24890;Spain;;399.442.083;-0.1034046;estadio
+UEFA;Estadio de La Romareda;Zaragoza;Real Zaragoza;34600;Spain;;416.397.807;-0.9040757;estadio
+UEFA;Estadio de Lasesarre;Barakaldo;Barakaldo CF;7960;Spain;;433.029.341;-29.865.359;estadio
+UEFA;Estadio de Mendizorrotza;Vitoria-Gasteiz;Deportivo;19840;Spain;;428.374.204;-26.908.989;estadio
+UEFA;Estadio de Pasarón;Pontevedra;Pontevedra CF;12000;Spain;;424.385.929;-86.413.575;estadio
+UEFA;Estadio de Tenerife;Santa Cruz de Tenerife;Tenerife;22948;Spain;;28.446.217;-163.070.004;estadio
+UEFA;Estadio El Molinón;Gijón;Real Gijón;29538;Spain;;435.362.711;-56.374.766;estadio
+UEFA;Estadio El Sadar;Pamplona;Osasuna;18375;Spain;;427.966.625;-16.371.311;estadio
+UEFA;Estadio El Sardinero;Santander;Racing;22346;Spain;;434.762.607;-37.939.533;estadio
+UEFA;Estadio Francisco Muñoz Pérez;Estepona;Unión Estepona;3800;Spain;;364.312.408;-51.586.888;estadio
+UEFA;Estadio Gran Canaria;Las Palmas;UD Las Palmas;31250;Spain;;281.002.336;-154.567.247;estadio
+UEFA;Estadio Helmántico;Salamanca;UD Salamanca;17341;Spain;;409.954.407;-5.665.675;estadio
+UEFA;Estadio Iberoamericano 2010;San Fernando;CD San Fernando;8000;Spain;;364.700.933;-62.074.453;estadio
+UEFA;Estadio Ipurúa;Eibar;SD Eibar;6267;Spain;;431.817.231;-24.758.836;estadio
+UEFA;Estadio José Rico Pérez;Alicante;Hércules CF;29584;Spain;;383.573.459;-0.4925974;estadio
+UEFA;Estadio José Zorrilla;Valladolid;Real Valladolid;26512;Spain;;416.445.789;-47.612.638;estadio
+UEFA;Estadio La Condomina;Murcia;UCAM Murcia;13500;Spain;;379.863.024;-11.214.757;estadio
+UEFA;Estadio La Rosaleda;Málaga;Malaga CF;28963;Spain;;367.349.435;-44.265.346;estadio
+UEFA;Estadio Manuel Martinez Valero;Elche;Elche;36017;Spain;;382.670.445;-0.6633051;estadio
+UEFA;Estadio Mediterráneo;Almería;UD Almeria;15200;Spain;;368.411.508;-24.335.327;estadio
+UEFA;Estadio Mestalla;Valencia;Valencia;55000;Spain;;394.745.279;-0.3581566;estadio
+UEFA;Estadio Municipal de Anduva;Miranda de Ebro;Mirandés;6900;Spain;;426.808.132;-29.353.975;estadio
+UEFA;Estadio Nueva Balastera;Palencia;Palencia CF;8100;Spain;;420.118.048;-45.154.906;estadio
+UEFA;Estadio Nueva Condomina;Murcia;Real Murcia;33045;Spain;;380.422.241;-11.447.324;estadio
+UEFA;Estadio Nuevo  Arcángel;Cordoba;Córdoba CF;16600;Spain;;378.721.207;-47.635.163;estadio
+UEFA;Estadio Nuevo Colombino;Huelva;Recreativo Huelva;20200;Spain;;37.246.663;-69.542.045;estadio
+UEFA;Estadio Nuevo Los Cármenes;Granada;Granada CF;22524;Spain;;371.528.908;-35.958.939;estadio
+UEFA;Estadio Nuevo Vivero;Badajoz;CD Badajoz;15598;Spain;;388.588.656;-70.061.135;estadio
+UEFA;Estadio Olímpico de Sevilla;Sevilla;-;57619;Spain;;374.172.353;-60.046.134;estadio
+UEFA;Estadio Ramon de Carranza;Cádiz;Cadiz CF;22087;Spain;;365.026.039;-62.730.167;estadio
+UEFA;Estadio Romano;Mérida;-;14600;Spain;;389.139.812;-63.366.719;estadio
+UEFA;Estadio Santiago Bernabéu;Madrid;Real Madrid;85454;Spain;;404.530.437;-3.688.197;estadio
+UEFA;Estadio Silvestre Carrillo;Santa Cruz de La Palma;CD Mensajero;6000;Spain;;286.875.005;-177.740.834;estadio
+UEFA;Mini Estadi;Barcelona;Barcelona;15276;Spain;;418.286.581;18.932.232;estadio
+UEFA;Nou Estadi;Tarragona;CG Tarragona;12000;Spain;;41.127.007;12.736.358;estadio
+UEFA;Nou Sardenya;Barcelona;CE Europa;8000;Spain;;414.117.734;21.615.382;estadio
+UEFA;RCDE Stadium;Barcelona;Espanyol;40500;Spain;;413.478.567;20.756.302;estadio
+UEFA;San Mamés Barria;Bilbao;Athletic;53289;Spain;;43.264.204;-29.493.915;estadio
+UEFA;Stadium Gal;Irun;RUC Irun;6344;Spain;;43.345.297;-17.863.936;estadio
+UEFA;Arosvallen;Västerås;-;10000;Sweden;;596.204.024;165.406.131;estadio
+UEFA;Behrn Arena;Örebro;Örebro SK;13000;Sweden;;592.662.832;152.233.857;estadio
+UEFA;Borås Arena;Borås;Elfsborg;16284;Sweden;;577.344.001;129.347.656;estadio
+UEFA;Fredriksskans IP;Kalmar;-;8500;Sweden;;566.663.085;163.623.679;estadio
+UEFA;Friends Arena;Solna;AIK;54329;Sweden;;593.725.039;180.016.672;estadio
+UEFA;Gamla Ullevi;Göteborg;IFK, GAIS;18416;Sweden;;57.706.261;119.801.228;estadio
+UEFA;Gavlevallen;Gävle;Gefle IF;6432;Sweden;;606.919.717;17.134.554;estadio
+UEFA;Guldfågeln Arena;Kalmar;Kalmar FF;12182;Sweden;;566.912.863;163.140.116;estadio
+UEFA;Jämtkraft Arena;Östersund;Östersunds FK;6028;Sweden;;631.949.187;146.560.406;estadio
+UEFA;Jernvallen;Sandviken;Sandvikens IF, Sandvikens AIK;2700;Sweden;;606.081.312;167.724.836;estadio
+UEFA;Klostergårdens;Lund;Lunds BK, Lunds BoiS;8560;Sweden;;556.965.098;131.783.423;estadio
+UEFA;Kopparvallen;Åtvidaberg;Åtvidabergs FF;8000;Sweden;;581.946.445;159.957.317;estadio
+UEFA;Landskrona IP;Landskrona;Landskrona BoIS;12500;Sweden;;558.898.868;128.376.852;estadio
+UEFA;Malmö Stadion;Malmö;-;26930;Sweden;;555.859.136;129.893.554;estadio
+UEFA;Olympia Stadion;Helsingborgs;Helsingborgs IF;17200;Sweden;;560.499.907;127.077.617;estadio
+UEFA;Örjans Vall;Halmstad;Halmstads BK;15500;Sweden;;566.849.037;128.679.973;estadio
+UEFA;Södertälje Fotbollsarena;Södertälje;Assyriska, Syrianska;6500;Sweden;;591.875.562;175.704.293;estadio
+UEFA;Sollentunavallen;Sollentuna;Sollentuna FK;4500;Sweden;;594.363.411;179.533.687;estadio
+UEFA;Stockholms Stadion;Stockholm;-;14417;Sweden;;593.452.112;18.078.824;estadio
+UEFA;Swedbank Stadion;Malmö;Malmö FF;24000;Sweden;;555.837.345;12.987.735;estadio
+UEFA;Tele2 Arena;Stockholm;Hammarby, Djurgårdens;33000;Sweden;;592.910.328;180.845.427;estadio
+UEFA;Tunavallen;Eskilstuna;IFK, City, United;7800;Sweden;;593.706.685;164.959.531;estadio
+UEFA;Ullevi Stadion;Göteborg;IFK, GAIS;43200;Sweden;;577.059.197;119.873.276;estadio
+UEFA;Varendsvallen;Vaxjo;-;13062;Sweden;;568.812.374;147.720.668;estadio
+UEFA;La Maladière;Neuchâtel;Xamax;12000;Switzerland;;470.220.307;70.006.013;estadio
+UEFA;Letzigrund;Zurich;FC Zürich, Grasshoppers;25000;Switzerland;;473.828.206;85.037.387;estadio
+UEFA;St. Jakob-Park;Basel;FC Basel;38512;Switzerland;;475.416.464;76.201.249;estadio
+UEFA;Stade de Genéve;Geneve;Servette;30084;Switzerland;;461.778.265;61.274.087;estadio
+UEFA;Stade de Suisse;Bern;Young Boys;31783;Switzerland;;469.631.042;74.648.638;estadio
+UEFA;Stadio Comunale di Bellinzona;Bellinzona;AC Bellinzona;6000;Switzerland;;461.978.325;9.022.033;estadio
+UEFA;Stadion Gurzelen;Biel/Bienne;FC Biel-Bienne;5500;Switzerland;;471.453.043;7.260.919;estadio
+UEFA;Stadion Schützenwiese;Winterthur;FC Winterthur;8550;Switzerland;;475.007.545;87.181.317;estadio
+UEFA;Stockhorn Arena;Thun;FC Thun;9500;Switzerland;;467.445.867;76.065.694;estadio
+UEFA;Tissot Arena;Biel/Bienne;FC Biel-Bienne;5200;Switzerland;;471.556.223;72.816.966;estadio
+UEFA;Tourbillon;Sion;FC Sion;20187;Switzerland;;462.364.622;73.668.733;estadio
+UEFA;19 Mayıs Stadyumu;Ankara;Gençlerbirliği, Ankaragücü, Ankarasp;20070;Turkey;;399.417.299;3.284.783;estadio
+UEFA;19 Mayıs Stadyumu;Samsun;Samsunspor;33919;Turkey;;412.279.669;364.585.622;estadio
+UEFA;Akdeniz Üniversitesi Stadyumu;Antalya;-;7083;Turkey;;368.937.544;306.468.336;estadio
+UEFA;Atatürk Olimpiyat Stadyumu;Istanbul;-;76092;Turkey;;410.744.732;287.656.611;estadio
+UEFA;Atatürk Stadyumu;Bursa;Bursaspor;25661;Turkey;;401.919.907;290.487.628;estadio
+UEFA;Bornova Stadyumu;Izmir;Göztepe, Altınordu, Bornova Belediyespor;6049;Turkey;;384.470.244;27.262.238;estadio
+UEFA;Çaykur Didi Stadyumu;Rize;Çaykur Rizespor;15558;Turkey;;410.420.212;405.725.731;estadio
+UEFA;Fatih Terim Stadyumu;Istanbul;IBFK;17319;Turkey;;411.228.067;288.093.852;estadio
+UEFA;Gümüşhane Stadyumu;Gümüşhane;Gümüşhanespor;4000;Turkey;;404.726.912;394.630.135;estadio
+UEFA;Hasan Polat Stadyumu;Istanbul;Maltepespor;5000;Turkey;;409.204.393;291.313.521;estadio
+UEFA;İzmir Atatürk Stadyumu;Izmir;Göztepe;51295;Turkey;;384.349.835;271.780.114;estadio
+UEFA;Osmanlı Stadyumu;Sincan;Osmanlıspor;18029;Turkey;;400.116.701;325.023.672;estadio
+UEFA;Özer Türk Stadyumu;Kusadasi;Kuşadasıspor;8000;Turkey;;378.477.732;272.512.591;estadio
+UEFA;Recep Tayyip Erdoğan Stadyumu;Istanbul;Kasımpaşa Spor;14234;Turkey;;410.327.948;289.723.833;estadio
+UEFA;Torku Arena;Konya;Konyaspor;41981;Turkey;;380.157.385;325.120.481;estadio
+UEFA;Yeni Eskişehir Stadyumu;Eskişehir;Eskişehirspor;34930;Turkey;;397.623.603;304.670.527;estadio
+UEFA;Yeni Malatya Stadyumu;Malatya;Yeni Malatyaspor;27044;Turkey;;383.373.205;384.458.981;estadio
+UEFA;Yusuf Ziya Öniş Stadyumu;Istanbul;Sarıyer;5000;Turkey;;411.726.071;290.502.775;estadio
+UEFA;Zeytinburnu Stadyumu;Istanbul;Zeytinburnuspor;16000;Turkey;;409.940.507;289.120.914;estadio
+UEFA;Arena Lviv;Lviv;FK Lviv;34512;Ukraine;;497.747.866;240.287.322;estadio
+UEFA;Dnipro Arena;Dnipropetrovsk;Dnipro;31003;Ukraine;;484.603.932;350.314.989;estadio
+UEFA;Donbass Arena;Donieck;Shakhtar;51504;Ukraine;;480.211.038;378.090.531;estadio
+UEFA;Obolon Arena;Kiev;Obolon;5103;Ukraine;;505.270.697;30.507.526;estadio
+UEFA;Stadion Bukovyna;Chernivtsi;Bukovyna;12000;Ukraine;;482.750.501;259.425.429;estadio
+UEFA;Stadion Metalist;Kharkiv;Shakhtar;38613;Ukraine;;499.807.415;362.615.183;estadio
+UEFA;Stadion Meteor;Dnipropetrovsk;Dnipro;24381;Ukraine;;484.356.684;350.047.179;estadio
+UEFA;Stadion Ukraina;Lviv;Karpaty;28051;Ukraine;;49.819.156;240.479.139;estadio
+UEFA;Stadion Vorskla;Poltava;Vorskla;24795;Ukraine;;495.947.913;345.491.331;estadio
+UEFA;Cardiff City Stadium;Cardiff;Cardiff City;32898;Wales;;514.728.209;-32.029.602;estadio
+UEFA;Liberty Stadium;Swansea;Swansea City;21088;Wales;;516.435.965;-39.366.986;estadio
+UEFA;Parc y Scarlets;Llanelli;Scarlets, Llanelli RFC;14870;Wales;;516.787.787;-41.275.483;estadio
+UEFA;Park Avenue;Aberystwyth;Aberystwyth Town;5000;Wales;;524.115.422;-40.802.674;estadio
+UEFA;Principality Stadium;Cardiff;-;74500;Wales;;514.782.484;-31.826.256;estadio
+UEFA;Racecourse Ground;Wrexham;Wrexham AFC;15850;Wales;;53.051.824;-30.036.636;estadio
