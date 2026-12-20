@@ -9,12 +9,12 @@ Imagínese realizar un tour por toda Europa visitando estadios. Nuestro proyecto
 
 ## Instalación
 Desde la carpeta "proyectografos" descargar:
-`
+```
 git clone <URL-del-repositorio>
 cd <carpeta-del-repositorio>
 pip install matplotlib pillow
 g++ -O2 -std=c++17 -o tsp_estadios tsp_estadios.cpp
-`
+```
 ## Descargar mapa
 El mapa base es *world.geojson*.
 Está incluido en el repositorio, así que no hay que descargar nada más: mapa_ruta.py lo busca por defecto en la misma carpeta que el script. 
