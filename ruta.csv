@@ -1,0 +1,930 @@
+orden;estadio;ciudad;pais;lat;lon;km_tramo;km_acumulado
+0;Old Trafford;Manchester;England;53.463056;-2.291389;0.00;0.00
+1;Moss Rose;Macclesfield;England;53.242859;-2.127126;26.80;26.80
+2;Vale Park;Stoke-on-Trent;England;53.049956;-2.192698;21.89;48.69
+3;bet365 Stadium;Stoke-on-Trent;England;52.988340;-2.175592;6.95;55.64
+4;Alexandra Stadium;Crewe;England;53.087402;-2.435734;20.59;76.23
+5;Montgomery Waters Meadow;Shrewsbury;England;52.688616;-2.749357;49.08;125.31
+6;Aggborough;Kidderminster;England;52.378042;-2.244423;48.57;173.88
+7;Molineux Stadium;Wolverhampton;England;52.590272;-2.130408;24.83;198.71
+8;Banks’s Stadium;Walsall;England;52.565501;-1.990498;9.85;208.56
+9;The Hawthorns;West Bromwich;England;52.509165;-1.963662;6.52;215.08
+10;Alexander Stadium;Birmingham;England;52.530926;-1.906196;4.58;219.66
+11;Villa Park;Birmingham;England;52.509126;-1.885035;2.82;222.47
+12;St. Andrew’s Stadium;Birmingham;England;52.475567;-1.868041;3.90;226.38
+13;Ricoh Arena;Coventry;England;52.448118;-1.495655;25.41;251.79
+14;King Power Stadium;Leicester;England;52.620397;-1.142335;30.63;282.42
+15;Pride Park Stadium;Derby;England;52.914945;-1.447319;38.65;321.07
+16;City Ground;Nottingham;England;52.939939;-1.132895;21.26;342.33
+17;Meadow Lane;Nottingham;England;52.944803;-1.132221;0.54;342.87
+18;One Call Stadium;Mansfield;England;53.138056;-1.200917;21.97;364.84
+19;Proact Stadium;Chesterfield;England;53.254088;-1.427418;19.85;384.70
+20;Bramall Lane;Sheffield;England;53.370343;-1.470714;13.24;397.94
+21;Sandygate Road;Sheffield;England;53.377816;-1.526800;3.81;401.75
+22;Hillsborough;Sheffield;England;53.411379;-1.500631;4.12;405.87
+23;New York AESSEAL Stadium;Rotherham;England;53.426785;-1.362678;9.30;415.17
+24;Oakwell Stadium;Barnsley;England;53.552204;-1.467697;15.58;430.75
+25;Keepmoat Stadium;Doncaster;England;53.509779;-1.113771;23.86;454.61
+26;Glanford Park;Scunthorpe;England;53.586813;-0.695326;28.94;483.55
+27;KCOM Stadium;Hull;England;53.754055;-0.264814;33.91;517.47
+28;Blundell Park;Grimsby;England;53.568752;-0.048181;25.07;542.53
+29;South Kesteven Sports Stadium;Grantham;England;52.905748;-0.666835;84.44;626.97
+30;Abbey Stadium;Cambridge;England;52.212030;0.154183;95.03;722.00
+31;Carrow Road;Norwich;England;52.622031;1.309322;90.64;812.64
+32;Portman Road;Ipswich;England;52.057277;1.145845;63.77;876.41
+33;Colchester Community Stadium;Colchester;England;51.923439;0.897648;22.59;899.00
+34;Roots Hall;Southend-on-Sea;England;51.549044;0.701549;43.77;942.77
+35;Priestfield Stadium;Gillingham;England;51.384225;0.560966;20.75;963.52
+36;Princes Park;Dartford;England;51.436622;0.230300;23.66;987.18
+37;Victoria Road;London;England;51.547544;0.159827;13.26;1000.45
+38;The Valley;London;England;51.486392;0.036159;10.93;1011.38
+39;The Den;London;England;51.485966;-0.050910;6.03;1017.41
+40;London Stadium;London;England;51.538621;-0.016624;6.32;1023.72
+41;Matchroom Stadium;London;England;51.559979;-0.013533;2.38;1026.11
+42;White Hart Lane;London;England;51.604157;-0.066260;6.12;1032.22
+43;Tottenham Hotspur Stadium;London;England;51.604444;-0.066389;0.03;1032.26
+44;Emirates Stadium;London;England;51.555040;-0.108400;6.21;1038.47
+45;The Hive;London;England;51.556580;-0.158638;3.48;1041.95
+46;Loftus Road;London;England;51.508976;-0.230445;7.26;1049.21
+47;Craven Cottage;London;England;51.474922;-0.221745;3.83;1053.04
+48;Stamford Bridge;London;England;51.481687;-0.191034;2.26;1055.30
+49;Selhurst Park;London;England;51.398243;-0.085255;11.83;1067.12
+50;Kingsmeadow;London;England;51.405126;-0.281965;13.67;1080.79
+51;Twickenham;London;England;51.446744;-0.328189;5.63;1086.42
+52;Griffin Park;London;England;51.488145;-0.302580;4.93;1091.35
+53;Wembley;London;England;51.556069;-0.279603;7.72;1099.07
+54;Vicarage Road;Watford;England;51.647921;-0.407347;13.50;1112.57
+55;Kenilworth Road;Luton;England;51.884894;-0.428414;26.39;1138.96
+56;Stadium mk;Milton Keynes;England;52.009625;-0.733540;25.09;1164.05
+57;Adams Park;Wycombe;England;51.630411;-0.800283;42.42;1206.47
+58;Madejski Stadium;Reading;England;51.422335;-0.983124;26.37;1232.84
+59;Kassam Stadium;Oxford;England;51.716467;-1.207660;36.20;1269.04
+60;County Ground;Swindon;England;51.564507;-1.770999;42.39;1311.43
+61;The New Lawn;Nailsworth;England;51.698987;-2.237765;35.52;1346.94
+62;Ashton Gate;Bristol;England;51.439869;-2.620341;39.11;1386.05
+63;Principality Stadium;Cardiff;Wales;51.478248;-3.182626;39.19;1425.24
+64;Cardiff City Stadium;Cardiff;Wales;51.472821;-3.202960;1.53;1426.77
+65;Liberty Stadium;Swansea;Wales;51.643684;-3.936847;54.18;1480.95
+66;Parc y Scarlets;Llanelli;Wales;51.678779;-4.127548;13.72;1494.67
+67;Home Park;Plymouth;England;50.388121;-4.150875;143.52;1638.19
+68;Plainmoor;Torquay;England;50.476351;-3.524143;45.46;1683.65
+69;St James Park;Exeter;England;50.730725;-3.521125;28.29;1711.94
+70;Huish Park;Yeovil;England;50.950210;-2.674063;64.29;1776.23
+71;Vitality Stadium;Bournemouth;England;50.735182;-1.838328;63.36;1839.59
+72;St. Mary’s Stadium;Southampton;England;50.905862;-1.390877;36.72;1876.31
+73;Fratton Park;Portsmouth;England;50.796324;-1.063884;25.99;1902.30
+74;Amex Stadium;Brighton & Hove;England;50.861547;-0.083693;69.22;1971.52
+75;The Dripping Pan;Lewes;England;50.869012;0.012272;6.79;1978.31
+76;Stade de la Libération;Boulogne-sur-Mer;France;50.723630;1.619483;114.11;2092.42
+77;Stade de l’Épopée;Calais;France;50.957011;1.901766;32.65;2125.07
+78;Stade Marcel-Tribut;Dunkerque;France;51.035265;2.389846;35.25;2160.32
+79;Albertparkstadion;Ostenda;Belgium;51.216125;2.886347;40.06;2200.38
+80;Jan Breydel Stadion;Brugge;Belgium;51.193346;3.180585;20.65;2221.04
+81;Regenboogstadion;Waregem;Belgium;50.883065;3.429058;38.63;2259.67
+82;Stade Lille-Métropole;Lille;France;50.631149;3.137512;34.72;2294.38
+83;Stade Pierre Mauroy;Lille;France;50.612714;3.127834;2.16;2296.55
+84;Stade Bollaert-Delelis;Lens;France;50.432824;2.814986;29.82;2326.37
+85;Stade Nungesser;Valenciennes;France;50.349356;3.524482;51.15;2377.51
+86;Stade du Hainaut;Valenciennes;France;50.348427;3.531745;0.53;2378.04
+87;Stade Charles Tondreau;Mons;Belgium;50.461912;3.963672;33.11;2411.15
+88;Stade du Tivoli;La Louvière;Belgium;50.478218;4.200876;16.89;2428.03
+89;Stade du Pays de Charleroi;Charleroi;Belgium;50.414606;4.453733;19.25;2447.28
+90;Stade de la Neuville;Charleroi;Belgium;50.408687;4.456920;0.70;2447.98
+91;Stade Louis Dugauguez;Sedan;France;49.694141;4.938801;86.58;2534.56
+92;Stade du Thillenberg;Differdange;Luxemburg;49.522136;5.877559;70.29;2604.86
+93;Stade Municipal Oberkorn;Differdange;Luxemburg;49.513349;5.889819;1.32;2606.18
+94;Stade Émile Mayrisch;Esch-sur-Alzette;Luxemburg;49.492089;5.989605;7.58;2613.76
+95;Stade Jos Nosbaum;Dudelange;Luxemburg;49.472370;6.084791;7.22;2620.98
+96;Stade Alphonse Theis;Hesperange;Luxemburg;49.575333;6.158501;12.62;2633.60
+97;Stade Josy Barthel;Luxembourg;Luxemburg;49.615557;6.109757;5.69;2639.29
+98;Stade op Flohr;Grevenmacher;Luxemburg;49.686874;6.448576;25.65;2664.94
+99;Stade Saint Symphorien;Metz;France;49.109636;6.159605;67.51;2732.44
+100;Stade Marcel Picot;Nancy;France;48.695717;6.210537;46.18;2778.62
+101;Stade Saint-Avold;Saint-Avold;France;49.103969;6.699755;57.79;2836.41
+102;Ludwigsparkstadion;Saarbrücken;Germany;49.248078;6.983910;26.14;2862.55
+103;Ellenfeldstadion;Neunkirchen;Germany;49.336672;7.179911;17.29;2879.85
+104;Waldstadion Homburg;Homburg;Germany;49.316163;7.354984;12.89;2892.74
+105;Fritz-Walter-Stadion;Kaiserslautern;Germany;49.434576;7.776630;33.25;2925.98
+106;Stade de l‘Aar;Schiltigheim;France;48.605244;7.760723;92.22;3018.21
+107;Stade de la Meinau;Strasburg;France;48.559948;7.755122;5.05;3023.26
+108;Wildparkstadion;Karlsruhe;Germany;49.020004;8.412988;70.28;3093.54
+109;Gazi-Stadion;Stuttgart;Germany;48.753964;9.188371;63.95;3157.49
+110;Mercedes-Benz Arena;Stuttgart;Germany;48.792249;9.232086;5.33;3162.82
+111;Frankenstadion;Heilbronn;Germany;49.135006;9.203585;38.17;3200.99
+112;Dietmar-Hopp-Stadion;Sinsheim;Germany;49.278294;8.842201;30.71;3231.70
+113;Merck-Stadion am Böllenfalltor;Darmstadt;Germany;49.857710;8.672415;65.58;3297.28
+114;Opel Arena;Moguncja;Germany;49.983945;8.224474;35.01;3332.28
+115;Bruchwegstadion;Moguncja;Germany;50.000870;8.245563;2.41;3334.70
+116;Brita-Arena;Wiesbaden;Germany;50.071285;8.256648;7.87;3342.57
+117;Commerzbank Arena;Frankfurt nad Menem;Germany;50.068610;8.645415;27.75;3370.31
+118;Frankfurter Volksbank Stadion;Frankfurt nad Menem;Germany;50.128031;8.723188;8.63;3378.94
+119;Sparda-Bank-Hessen-Stadion;Offenbach am Main;Germany;50.094667;8.798641;6.54;3385.48
+120;flyeralarm Arena;Würzburg;Germany;49.767207;9.932843;88.97;3474.45
+121;Schönebürgstadion;Crailsheim;Germany;49.142177;10.081079;70.32;3544.77
+122;OSTALB Arena;Aalen;Germany;48.840472;10.072268;33.55;3578.33
+123;Voith-Arena;Heidenheim;Germany;48.668524;10.139296;19.74;3598.07
+124;Donaustadion;Ulm;Germany;48.404518;10.009390;30.87;3628.94
+125;Casino-Stadion;Bregenz;Austria;47.503475;9.734792;102.26;3731.20
+126;Stadion Schützenwiese;Winterthur;Switzerland;47.500754;8.718132;76.37;3807.57
+127;Letzigrund;Zurich;Switzerland;47.382821;8.503739;20.78;3828.35
+128;St. Jakob-Park;Basel;Switzerland;47.541646;7.620125;68.73;3897.09
+129;Stade de l’Ill;Mulhouse;France;47.738169;7.321386;31.28;3928.37
+130;Stade Auguste Bonal;Montbéliard;France;47.512408;6.811175;45.74;3974.11
+131;La Maladière;Neuchâtel;Switzerland;47.022031;7.000601;56.37;4030.48
+132;Stadion Gurzelen;Biel/Bienne;Switzerland;47.145304;7.260919;24.01;4054.49
+133;Tissot Arena;Biel/Bienne;Switzerland;47.155622;7.281697;1.95;4056.43
+134;Stade de Suisse;Bern;Switzerland;46.963104;7.464864;25.51;4081.94
+135;Stockhorn Arena;Thun;Switzerland;46.744587;7.606569;26.58;4108.52
+136;Tourbillon;Sion;Switzerland;46.236462;7.366873;59.41;4167.93
+137;Stade de Genéve;Geneve;Switzerland;46.177827;6.127409;95.60;4263.53
+138;Parc des Sports d’Annecy;Annecy;France;45.916893;6.119222;29.02;4292.55
+139;Stade des Alpes;Grenoble;France;45.187395;5.740243;86.32;4378.87
+140;Groupama Stadium;Lyon;France;45.765362;4.982054;87.32;4466.19
+141;Matmut Stadium;Lyon;France;45.723776;4.832252;12.51;4478.70
+142;Stade Geoffroy-Guichard;Saint-Étienne;France;45.460757;4.390093;45.16;4523.85
+143;Stade Gabriel Montpied;Clermont-Ferrand;France;45.815877;3.121500;106.24;4630.09
+144;Stade Gaston-Gérard;Dijon;France;47.324385;5.068337;224.23;4854.32
+145;Stade de l’Aube;Troyes;France;48.307517;4.098517;131.13;4985.44
+146;Stade Auguste-Delaune;Reims;France;49.247076;4.024787;104.61;5090.06
+147;Stade de France;Saint-Denis;France;48.924473;2.360133;126.42;5216.48
+148;Stade Bauer;Saint-Ouen;France;48.906094;2.341155;2.47;5218.95
+149;Stade Sébastien Charléty;Paris;France;48.818050;2.346142;9.80;5228.75
+150;Parc des Princes;Paris;France;48.841363;2.253069;7.29;5236.04
+151;Stade Jean Bouin;Paris;France;48.843319;2.252962;0.22;5236.25
+152;Stade Jules Deschaseaux;Le Havre;France;49.501736;0.171177;168.11;5404.36
+153;Stade Océane;Le Havre;France;49.498751;0.169464;0.35;5404.72
+154;Stade Michel d’Ornano;Caen;France;49.179493;-0.396953;54.26;5458.98
+155;Stade Léon-Bollée;Le Mans;France;48.015893;0.194494;136.50;5595.48
+156;MMArena;Le Mans;France;47.959165;0.223109;6.66;5602.14
+157;Stade Francis Le Basser;Laval;France;48.082227;-0.754761;74.00;5676.14
+158;Roazhon Park;Rennes;France;48.107565;-1.712654;71.20;5747.34
+159;Stade de Roudourou;Guingamp;France;48.566019;-3.164452;118.80;5866.14
+160;Stade Francis-Le Blé;Brest;France;48.403042;-4.461360;97.29;5963.43
+161;Stade du Moustoir;Lorient;France;47.748802;-3.369541;108.96;6072.38
+162;Stade de la Beaujoire;Nantes;France;47.256005;-1.524755;149.01;6221.40
+163;Stade Marcel-Saupin;Nantes;France;47.212832;-1.538597;4.91;6226.31
+164;Stade René-Gaillard;Niort;France;46.316941;-0.489550;127.70;6354.01
+165;Stade Chaban-Delmas;Bordeaux;France;44.829308;-0.598264;165.63;6519.65
+166;Stadium Gal;Irun;Spain;43.345297;-1.786394;190.35;6710.00
+167;Estadio Anoeta;San Sebastian;Spain;43.301390;-1.973569;15.91;6725.91
+168;Estadio Ipurúa;Eibar;Spain;43.181723;-2.475884;42.81;6768.71
+169;San Mamés Barria;Bilbao;Spain;43.264204;-2.949391;39.45;6808.16
+170;Estadio de Lasesarre;Barakaldo;Spain;43.302934;-2.986536;5.25;6813.41
+171;Estadio El Sardinero;Santander;Spain;43.476261;-3.793953;68.03;6881.44
+172;Estadio El Molinón;Gijón;Spain;43.536271;-5.637477;148.83;7030.27
+173;Estadio Carlos Tartiere;Oviedo;Spain;43.360872;-5.870332;27.09;7057.36
+174;Abanca-Riazor;La Coruńa;Spain;43.368716;-8.417510;205.90;7263.26
+175;Estadio de Pasarón;Pontevedra;Spain;42.438593;-8.641357;105.02;7368.28
+176;Abanca Balaídos;Vigo;Spain;42.211766;-8.739666;26.49;7394.77
+177;Estádio  Municipal de Chaves;Chaves;Portugal;41.750632;-7.464984;117.18;7511.94
+178;Estádio Dom Afonso Henriques;Guimarâes;Portugal;41.445246;-8.300147;77.30;7589.25
+179;Estádio Municipal de Braga;Braga;Portugal;41.562500;-8.429868;16.93;7606.18
+180;Estádio Varzim SC;Póvoa de Varzim;Portugal;41.387994;-8.773261;34.57;7640.75
+181;Estádio  do Mar;Matosinhos;Portugal;41.184264;-8.666216;24.36;7665.10
+182;Estádio do Bessa XXI;Porto;Portugal;41.162198;-8.642601;3.15;7668.25
+183;Estádio do Dragão;Porto;Portugal;41.161823;-8.583749;4.93;7673.18
+184;Estádio da Mata Real;Paços de Ferreira;Portugal;41.270777;-8.384413;20.61;7693.79
+185;Estádio Municipal 25 de Abril;Penafiel;Portugal;41.211805;-8.277222;11.11;7704.90
+186;Estádio Municipal de Arouca;Arouca;Portugal;40.932292;-8.250431;31.16;7736.06
+187;Estádio Municipal de Aveiro;Aveiro;Portugal;40.647775;-8.593707;42.85;7778.91
+188;Estádio João Cardoso;Tondela;Portugal;40.511999;-8.082794;45.71;7824.62
+189;Estádio Cidade de Coimbra;Coimbra;Portugal;40.203191;-8.407657;44.01;7868.63
+190;Estádio Bento Pessoa;Figueira da Foz;Portugal;40.162738;-8.859834;38.68;7907.30
+191;Estádio Dr. Magalhaes Pessoa;Leiria;Portugal;39.748830;-8.812928;46.20;7953.50
+192;Estádio Jose Alvalade;Lisbon;Portugal;38.761202;-9.160783;113.83;8067.33
+193;Estádio da Luz;Lisbon;Portugal;38.752689;-9.184690;2.28;8069.61
+194;Estádio Pina Manique;Lisbon;Portugal;38.737214;-9.203765;2.39;8072.00
+195;Estádio Antonio Coimbra;Estoril;Portugal;38.715862;-9.406409;17.74;8089.74
+196;Estádio  do Restelo;Lisbon;Portugal;38.702582;-9.207933;17.28;8107.02
+197;Estádio Campo do Pragal;Almada;Portugal;38.676812;-9.169539;4.39;8111.42
+198;Caixa Futebol Campus;Seixal;Portugal;38.640796;-9.090661;7.93;8119.35
+199;Estádio do Bonfim;Setubal;Portugal;38.531344;-8.891182;21.18;8140.53
+200;Estadio Nuevo Vivero;Badajoz;Spain;38.858866;-7.006113;167.60;8308.13
+201;Estadio Romano;Mérida;Spain;38.913981;-6.336672;58.27;8366.40
+202;Estadio Nuevo  Arcángel;Cordoba;Spain;37.872121;-4.763516;179.49;8545.89
+203;Estadio Olímpico de Sevilla;Sevilla;Spain;37.417235;-6.004613;120.41;8666.30
+204;Estadio Ramón Sánchez-Pizjuán;Sevilla;Spain;37.383889;-5.970556;4.77;8671.07
+205;Estadio Benito Villamarín;Sevilla;Spain;37.356450;-5.980918;3.19;8674.26
+206;Estadio Nuevo Colombino;Huelva;Spain;37.246663;-6.954205;86.95;8761.21
+207;Estadio Ciudad de Lepe;Lepe;Spain;37.251194;-7.193486;21.19;8782.39
+208;Estádio de São Luís;Faro;Portugal;37.022885;-7.928272;69.91;8852.30
+209;Estádio Algarve;Faro/Loulé;Portugal;37.088239;-7.974663;8.35;8860.65
+210;Estádio Municipal de Albufeira;Albufeira;Portugal;37.098603;-8.240363;23.59;8884.25
+211;Estádio Dr. Francisco Vieira;Silves;Portugal;37.186302;-8.442390;20.39;8904.64
+212;Estádio Municipal de Portimão;Portimão;Portugal;37.135694;-8.539831;10.31;8914.94
+213;Estádio Municipal de Lagos;Lagos;Portugal;37.116322;-8.677989;12.44;8927.38
+214;Estádio de Machico;Machico;Portugal;32.728883;-16.773411;884.20;9811.58
+215;Estádio da Madeira;Funchal;Portugal;32.670623;-16.883564;12.17;9823.75
+216;Estádio do Maritimo;Funchal;Portugal;32.645574;-16.928386;5.04;9828.79
+217;Estadio Silvestre Carrillo;Santa Cruz de La Palma;Spain;28.687500;-17.774083;447.48;10276.27
+218;Estadio de Tenerife;Santa Cruz de Tenerife;Spain;28.446217;-16.307000;145.76;10422.03
+219;Estadio Gran Canaria;Las Palmas;Spain;28.100234;-15.456725;91.72;10513.76
+220;Estadio Ramon de Carranza;Cádiz;Spain;36.502604;-6.273017;1270.65;11784.41
+221;Estadio Iberoamericano 2010;San Fernando;Spain;36.470093;-6.207445;6.89;11791.30
+222;Victoria Stadium;Gibraltar;Gibraltar;36.149229;-5.350186;84.70;11875.99
+223;Estadio Francisco Muñoz Pérez;Estepona;Spain;36.431241;-5.158689;35.75;11911.74
+224;Estadio La Rosaleda;Málaga;Spain;36.734943;-4.426535;73.58;11985.32
+225;Estadio Nuevo Los Cármenes;Granada;Spain;37.152891;-3.595894;87.23;12072.55
+226;Estadio Mediterráneo;Almería;Spain;36.841151;-2.433533;108.89;12181.44
+227;Estadio Cartagonova;Cartagena;Spain;37.609666;-0.996037;153.30;12334.74
+228;Estadio La Condomina;Murcia;Spain;37.986302;-1.121476;43.31;12378.05
+229;Estadio Nueva Condomina;Murcia;Spain;38.042224;-1.144732;6.54;12384.59
+230;Estadio Manuel Martinez Valero;Elche;Spain;38.267044;-0.663305;48.96;12433.55
+231;Estadio José Rico Pérez;Alicante;Spain;38.357346;-0.492597;17.96;12451.51
+232;Estadio Mestalla;Valencia;Spain;39.474528;-0.358157;124.77;12576.28
+233;Estadi Ciutat de Valencia;Valencia;Spain;39.494642;-0.363862;2.29;12578.57
+234;Estadio de la Cerámica;Villarreal;Spain;39.944208;-0.103405;54.73;12633.30
+235;Estadio Carlos Belmonte;Albacete;Spain;38.981082;-1.852144;184.40;12817.70
+236;Riyadh Air Metropolitano;Madrid;Spain;40.436111;-3.599444;220.26;13037.96
+237;Estadio Santiago Bernabéu;Madrid;Spain;40.453044;-3.688197;7.74;13045.70
+238;Campo de Fútbol de Vallecas;Madrid;Spain;40.391757;-3.658737;7.26;13052.96
+239;Coliseum Alfonso Pérez;Getafe;Spain;40.325725;-3.714933;8.75;13061.71
+240;Estadio de Butarque;Leganés;Spain;40.340562;-3.760643;4.21;13065.92
+241;Estadio Helmántico;Salamanca;Spain;40.995441;-5.665675;176.40;13242.32
+242;Estadio José Zorrilla;Valladolid;Spain;41.644579;-4.761264;104.47;13346.79
+243;Estadio Nueva Balastera;Palencia;Spain;42.011805;-4.515491;45.63;13392.42
+244;Estadio Municipal de Anduva;Miranda de Ebro;Spain;42.680813;-2.935398;149.65;13542.07
+245;Estadio de Mendizorrotza;Vitoria-Gasteiz;Spain;42.837420;-2.690899;26.49;13568.56
+246;Estadio El Sadar;Pamplona;Spain;42.796662;-1.637131;86.07;13654.63
+247;Estadio de La Romareda;Zaragoza;Spain;41.639781;-0.904076;142.10;13796.73
+248;Camp d'Esports;Lleida;Spain;41.621299;0.613554;126.15;13922.88
+249;Nou Estadi;Tarragona;Spain;41.127007;1.273636;77.81;14000.69
+250;RCDE Stadium;Barcelona;Spain;41.347857;2.075630;71.41;14072.10
+251;Camp Nou;Barcelona;Spain;41.380778;2.115649;4.96;14077.06
+252;Estadi Olímpic Lluís Companys;Barcelona;Spain;41.364720;2.155645;3.79;14080.84
+253;Nou Sardenya;Barcelona;Spain;41.411773;2.161538;5.26;14086.10
+254;Camp Municipal Narcís Sala;Barcelona;Spain;41.428813;2.193041;3.24;14089.34
+255;Estadi Nova Creu Alta;Sabadell;Spain;41.554725;2.091333;16.36;14105.70
+256;Estadi Olimpic;Terrassa;Spain;41.576199;2.011147;7.09;14112.79
+257;Mini Estadi;Barcelona;Spain;41.828658;1.893223;29.73;14142.52
+258;Stadium de Toulouse;Toulouse;France;43.583226;1.434064;198.67;14341.19
+259;Stade de la Méditerranée;Béziers;France;43.334743;3.265982;150.42;14491.61
+260;Stade de la Mosson;Montpellier;France;43.622022;3.812090;54.42;14546.03
+261;Stade Yves-du-Manoir;Montpellier;France;43.593034;3.849691;4.42;14550.45
+262;Stade des Costieres;Nîmes;France;43.816035;4.359267;47.88;14598.33
+263;Orange Vélodrome;Marseille;France;43.269847;5.395908;103.29;14701.63
+264;Stade Pierre de Coubertin;Cannes;France;43.552965;6.964975;130.59;14832.22
+265;Allianz Riviera;Nice;France;43.705148;7.192603;24.94;14857.16
+266;Stade du Ray;Nice;France;43.721611;7.260651;5.77;14862.93
+267;Stade Louis II;Monaco;Monaco;43.727778;7.415556;12.47;14875.39
+268;Stadio Luigi Ferraris;Genoa;Italy;44.416475;8.952534;144.71;15020.10
+269;Stadio Filadelfia;Turin;Italy;45.038246;7.658548;123.41;15143.51
+270;Stadio Comunale di Torino;Turin;Italy;45.041744;7.649204;0.83;15144.34
+271;Allianz Stadium;Turin;Italy;45.109576;7.642134;7.56;15151.90
+272;Stadio Silvio Piola;Vercelli;Italy;45.320501;8.420194;65.30;15217.21
+273;Stadio Silvio Piola;Novara;Italy;45.435749;8.595837;18.77;15235.98
+274;Stadio Franco Ossola;Varese;Italy;45.834420;8.800500;47.10;15283.08
+275;Stadio Comunale di Bellinzona;Bellinzona;Switzerland;46.197832;9.022033;43.88;15326.96
+276;Stadio Giuseppe Sinigaglia;Como;Italy;45.813829;9.072324;42.88;15369.84
+277;Stadio San Siro;Milan;Italy;45.478200;9.123964;37.54;15407.37
+278;Stadio Brianteo;Monza;Italy;45.583112;9.307928;18.48;15425.85
+279;Stadio Atleti Azzurri d’Italia;Bergamo;Italy;45.709207;9.680833;32.20;15458.05
+280;Stadio Mario Rigamonti;Brescia;Italy;45.570718;10.236978;45.90;15503.95
+281;Stadio Danilo Martelli;Mantua;Italy;45.146327;10.794083;64.20;15568.15
+282;Stadio Ennio Tardini;Parma;Italy;44.794758;10.338373;53.04;15621.19
+283;Mapei Stadium;Reggio Emilia;Italy;44.714546;10.649731;26.15;15647.34
+284;Stadio Alberto Braglia;Modena;Italy;44.653427;10.923094;22.66;15670.00
+285;Stadio Renato Dall’Ara;Bologna;Italy;44.492317;11.309997;35.50;15705.50
+286;Stadio Artemio Franchi;Florence;Italy;43.780884;11.282819;79.14;15784.63
+287;Stadio Artemio Franchi;Siena;Italy;43.321687;11.326179;51.18;15835.81
+288;Stadio Carlo Castellani;Empoli;Italy;43.726548;10.954727;54.07;15889.88
+289;Arena Garibaldi;Piza;Italy;43.725280;10.400119;44.57;15934.45
+290;Stadio Armando Picchi;Livorno;Italy;43.526799;10.314412;23.12;15957.57
+291;Stade Armand-Cesari;Furiani;France;42.651485;9.442719;120.35;16077.92
+292;Stade François-Coty;Ajaccio;France;41.930831;8.776793;97.06;16174.99
+293;Stadio Sant’Elia;Cagliari;Italy;39.199339;9.134147;305.22;16480.21
+294;Stadio Polisportivo Provinciale;Trapani;Italy;38.028211;12.545885;323.74;16803.95
+295;Stadio Renzo Barbera;Palermo;Italy;38.152819;13.342011;71.04;16874.99
+296;Centenary Stadium;Ta’ Qali;Malta;35.896601;14.415404;268.36;17143.35
+297;Ta’ Qali Stadium;Ta’ Qali;Malta;35.893970;14.416769;0.32;17143.67
+298;Victor Tedesco Stadium;Ħamrun;Malta;35.887315;14.492593;6.87;17150.54
+299;Stadio Angelo Massimino;Catania;Italy;37.515280;15.072134;188.25;17338.79
+300;Stadio Oreste Granillo;Reggio Calabria;Italy;38.092669;15.635104;81.04;17419.83
+301;Stadio San Filippo;Messina;Italy;38.161656;15.520509;12.62;17432.45
+302;Stadio Via del Mare;Lecce;Italy;40.365114;18.208918;337.01;17769.47
+303;Stadio Erasmo Iacovone;Taranto;Italy;40.452658;17.270353;80.06;17849.53
+304;Stadio San Nicola;Bari;Italy;41.084728;16.840085;79.07;17928.60
+305;Stadio Pino Zaccheria;Foggia;Italy;41.455003;15.542130;116.03;18044.63
+306;Stadio Partenio;Avellino;Italy;40.927023;14.792649;85.90;18130.53
+307;Stadio Arechi;Salerno;Italy;40.645562;14.823590;31.41;18161.94
+308;Stadio San Paolo;Neapol;Italy;40.826890;14.195102;56.66;18218.60
+309;Stadio Benito Stirpe;Frosinone;Italy;41.634011;13.321798;115.71;18334.30
+310;Stadio Olimpico;Rome;Italy;41.933942;12.454771;79.25;18413.55
+311;Stadio Libero Liberati;Terni;Italy;42.562033;12.635279;71.40;18484.95
+312;Stadio Renato Curi;Perugia;Italy;43.106193;12.357048;64.62;18549.58
+313;Stadio Cino e Lillo Del Duca;Ascoli Piceno;Italy;42.860986;13.593838;104.23;18653.81
+314;Stadio Raffaele Mancini;Fano;Italy;43.836272;13.025131;117.79;18771.60
+315;Stadio Dino Manuzzi;Cesena;Italy;44.143276;12.258902;70.16;18841.77
+316;Stadio Paolo Mazza;Ferrara;Italy;44.840114;11.607920;93.11;18934.88
+317;Stadio Euganeo;Padova;Italy;45.432158;11.858257;68.70;19003.58
+318;Stadio Piercesare Tombolato;Cittadella;Italy;45.643258;11.781163;24.23;19027.81
+319;Dacia Arena;Udine;Italy;46.081402;13.199741;120.16;19147.97
+320;Športni Park Nova Gorica;Nova Gorica;Slovenia;45.956071;13.641509;36.85;19184.82
+321;Stadio Nereo Rocco;Triest;Italy;45.622689;13.792638;38.88;19223.70
+322;Stadion Aldo Drosina;Pula;Croatia;44.861679;13.851346;84.75;19308.44
+323;Stadion Rujevica;Rijeka;Croatia;45.347713;14.402196;69.21;19377.65
+324;Stadion Bežigrad;Ljubljana;Slovenia;46.069051;14.508672;80.63;19458.29
+325;Stadion Stožice;Ljubljana;Slovenia;46.080496;14.524929;1.79;19460.07
+326;Športni Park Domžale;Domžale;Slovenia;46.134626;14.601662;8.44;19468.51
+327;Wörthersee Stadion;Klagenfurt am Wörthersee;Austria;46.608793;14.277436;58.30;19526.81
+328;Lavanttal-Arena;Wolfsberg;Austria;46.826159;14.851089;49.97;19576.78
+329;Merkur Arena;Graz;Austria;47.046367;15.454008;51.91;19628.69
+330;Stadion Donawitz;Leoben;Austria;47.376812;15.078820;46.40;19675.09
+331;Linzer Stadion;Linz;Austria;48.293574;14.276555;118.22;19793.32
+332;Red Bull Arena;Salzburg;Austria;47.816396;12.998244;108.82;19902.14
+333;Gernot Langes Stadion;Wattens;Austria;47.295099;11.582436;121.03;20023.17
+334;Sportplatz Lend;Hall in Tirol;Austria;47.277744;11.513490;5.55;20028.71
+335;Stadion Tivoli NEU;Innsbruck;Austria;47.255879;11.412068;8.03;20036.74
+336;Grünwalder Stadion;Munich;Germany;48.111001;11.574417;95.86;20132.60
+337;Olympiastadion;Munich;Germany;48.173131;11.546479;7.21;20139.81
+338;Allianz Arena;Munich;Germany;48.218792;11.623628;7.65;20147.46
+339;WWK Arena;Augsburg;Germany;48.323118;10.885879;55.82;20203.28
+340;Rosenaustadion;Augsburg;Germany;48.355334;10.876242;3.65;20206.94
+341;Audi-Sportpark;Ingolstadt;Germany;48.745280;11.485527;62.38;20269.32
+342;Continental Arena;Regensburg;Germany;48.990857;12.107350;53.05;20322.37
+343;Jahnstadion Regensburg;Regensburg;Germany;48.990857;12.107350;0.00;20322.37
+344;Max-Morlock-Stadion;Nuremberg;Germany;49.426257;11.125671;86.19;20408.56
+345;Sportpark Ronhof;Fürth;Germany;49.487139;10.999393;11.36;20419.92
+346;Hans-Walter-Wild-Stadion;Bayreuth;Germany;49.945352;11.587346;66.20;20486.13
+347;Waldstadion Weismain;Weismain;Germany;50.089377;11.248795;29.01;20515.14
+348;Ernst-Abbe-Sportfeld;Jena;Germany;50.915295;11.583325;94.84;20609.97
+349;Steigerwaldstadion;Erfurt;Germany;50.960161;11.037283;38.59;20648.56
+350;Jahnstadion Göttingen;Göttingen;Germany;51.519255;9.926698;99.21;20747.77
+351;Auestadion;Kassel;Germany;51.298742;9.483025;39.35;20787.11
+352;Leimbachstadion;Siegen;Germany;50.852690;8.026043;113.23;20900.34
+353;Stadion Oberwerth;Koblenz;Germany;50.330520;7.586610;65.83;20966.17
+354;Walter-Mundorf-Stadion;Siegburg;Germany;50.806021;7.218501;58.92;21025.09
+355;Sportpark Höhenberg;Cologne;Germany;50.945109;7.030474;20.33;21045.42
+356;Südstadion;Cologne;Germany;50.917377;6.943545;6.83;21052.24
+357;Franz-Kremer-Stadion;Cologne;Germany;50.908305;6.905676;2.84;21055.08
+358;RheinEnergie Stadion;Cologne;Germany;50.937011;6.877372;3.76;21058.84
+359;BayArena;Leverkusen;Germany;51.038144;7.003096;14.28;21073.12
+360;Stadion am Zoo;Wuppertal;Germany;51.239216;7.105080;23.46;21096.59
+361;Stadion Rote Erde;Dortmund;Germany;51.492892;7.454146;37.19;21133.77
+362;Signal Iduna Park;Dortmund;Germany;51.492492;7.451855;0.16;21133.94
+363;Vonovia Ruhrstadion;Bochum;Germany;51.490083;7.236509;14.91;21148.85
+364;Lohrheidestadion;Bochum;Germany;51.485756;7.118613;8.18;21157.03
+365;Veltins Arena;Gelsenkirchen;Germany;51.554594;7.067600;8.43;21165.46
+366;Stadion Essen;Essen;Germany;51.486868;6.976616;9.82;21175.27
+367;Stadion Niederrhein;Oberhausen;Germany;51.493934;6.854217;8.51;21183.78
+368;Schauinsland-Reisen-Arena;Duisburg;Germany;51.409072;6.778638;10.79;21194.57
+369;Merkur Spiel-Arena;Düsseldorf;Germany;51.261629;6.733152;16.70;21211.27
+370;Grotenburg;Krefeld;Germany;51.340884;6.601635;12.70;21223.97
+371;De Koel;Venlo;Netherlands;51.379428;6.200147;28.20;21252.17
+372;Borussia Park;Moenchengladbach;Germany;51.174625;6.385409;26.17;21278.34
+373;Grenzland-Stadion;Moenchengladbach;Germany;51.176265;6.446708;4.28;21282.62
+374;RSV-Stadion;Moenchengladbach;Germany;51.174926;6.451816;0.39;21283.00
+375;Tivoli;Aachen;Germany;50.793112;6.096429;49.21;21332.21
+376;Parkstad Limburg;Kerkrade;Netherlands;50.856980;6.005752;9.54;21341.75
+377;De Geusselt;Maastricht;Netherlands;50.856380;5.718187;20.19;21361.94
+378;Stade de Sclessin;Liège;Belgium;50.609873;5.543512;30.04;21391.98
+379;Staaien;Sint-Truiden;Belgium;50.813758;5.168357;34.81;21426.79
+380;King Power at Den Dreef Stadion;Leuven;Belgium;50.868411;4.694299;33.84;21460.62
+381;Edmond Machtens-Stadion;Sint-Jans-Molenbeek;Belgium;50.855071;4.310498;26.98;21487.60
+382;Constant Vanden Stock Stadion;Brussels;Belgium;50.834020;4.297856;2.50;21490.10
+383;Pierre Cornelisstadion;Aalst;Belgium;50.950269;4.044722;21.96;21512.07
+384;Ghelamco Arena;Gent;Belgium;51.016075;3.732526;23.05;21535.11
+385;Daknamstadion;Lokeren;Belgium;51.116554;3.987368;21.02;21556.14
+386;Freethiel;Beveren;Belgium;51.214134;4.243880;20.92;21577.06
+387;Olympisch Stadion;Antwerp;Belgium;51.185076;4.382025;10.15;21587.21
+388;Bosuil Stadion;Antwerp;Belgium;51.232570;4.471772;8.18;21595.39
+389;Herman Vanderpoortenstadion;Lier;Belgium;51.144010;4.573964;12.15;21607.55
+390;AFAS Stadion;Mechelen;Belgium;51.037095;4.486387;13.37;21620.92
+391;t’Kuipje;Westerlo;Belgium;51.094205;4.929173;31.59;21652.50
+392;De Leunen;Geel;Belgium;51.174268;4.972261;9.40;21661.90
+393;Philips Stadion;Eindhoven;Netherlands;51.441708;5.467426;45.49;21707.38
+394;Koning Willem II Stadion;Tilburg;Netherlands;51.542692;5.066807;29.92;21737.31
+395;Mandemakers Stadion;Waalwijk;Netherlands;51.686587;5.088833;16.07;21753.38
+396;Rat Verlegh Stadion;Breda;Netherlands;51.594776;4.750330;25.49;21778.87
+397;Stadion Feijenoord;Rotterdam;Netherlands;51.893865;4.523228;36.75;21815.62
+398;Stadion Woudestein;Rotterdam;Netherlands;51.917003;4.520441;2.58;21818.20
+399;Sparta Stadion;Rotterdam;Netherlands;51.919455;4.433551;5.97;21824.17
+400;Sportpark De Hoge Bomen;Naaldwijk;Netherlands;51.982000;4.211044;16.76;21840.93
+401;Kyocera Stadion;Hague;Netherlands;52.062720;4.382911;14.79;21855.72
+402;Telstar Stadion;Velsen-Zuid;Netherlands;52.455178;4.634929;46.89;21902.61
+403;AFAS Stadion;Alkmaar;Netherlands;52.612827;4.742062;18.97;21921.58
+404;Kras Stadion;Volendam;Netherlands;52.494383;5.066279;25.57;21947.15
+405;Olympisch Stadion;Amsterdam;Netherlands;52.343444;4.854054;22.11;21969.26
+406;Johan Cruijff ArenA;Amsterdam;Netherlands;52.314353;4.942843;6.85;21976.11
+407;Sportpark Elinkwijk;Utrecht;Netherlands;52.120236;5.066313;23.17;21999.27
+408;Stadion Galgenwaard;Utrecht;Netherlands;52.078356;5.145871;7.16;22006.43
+409;Frans Heesen Stadion;Oss;Netherlands;51.755034;5.527916;44.49;22050.92
+410;Goffertstadion;Nijmegen;Netherlands;51.822485;5.837156;22.55;22073.47
+411;Sportpark De Heikant;Groesbeek;Netherlands;51.782822;5.949281;8.88;22082.35
+412;GelreDome;Arnhem;Netherlands;51.962681;5.892816;20.37;22102.72
+413;De Adelaarshorst;Deventer;Netherlands;52.260396;6.172712;38.23;22140.95
+414;MAC³PARK stadion;Zwolle;Netherlands;52.516840;6.120074;28.74;22169.69
+415;Cambuurstadion;Leeuwarden;Netherlands;53.200476;5.768363;79.60;22249.29
+416;De Oude Meerdijk;Emmen;Netherlands;52.774652;6.945730;91.94;22341.23
+417;De Grolsch Veste;Enschede;Netherlands;52.236443;6.837760;60.29;22401.52
+418;Preußenstadion;Münster;Germany;51.929815;7.624571;63.66;22465.18
+419;Tönnies-Arena;Rheda-Wiedenbrück;Germany;51.861297;8.321974;48.46;22513.64
+420;Benteler-Arena;Paderborn;Germany;51.730897;8.710963;30.43;22544.07
+421;Hermann-Löns-Stadion;Paderborn;Germany;51.756783;8.699967;2.98;22547.04
+422;Ludwig-Jahn-Stadion;Herford;Germany;52.105278;8.688145;38.76;22585.80
+423;Osnatel-Arena;Osnabrück;Germany;52.280832;8.071278;46.36;22632.16
+424;Weserstadion;Bremen;Germany;53.066448;8.837672;101.49;22733.65
+425;HDI-Arena;Hanover;Germany;52.360026;9.731016;98.95;22832.60
+426;Friedrich-Ebert-Stadion;Hildesheim;Germany;52.136435;9.947769;28.91;22861.51
+427;Eintracht-Stadion;Braunschweig;Germany;52.290101;10.521469;42.66;22904.17
+428;VfL-Stadion am Elsterweg;Wolfsburg;Germany;52.425321;10.799370;24.13;22928.30
+429;Volkswagen Arena;Wolfsburg;Germany;52.432652;10.803815;0.87;22929.17
+430;MDCC-Arena;Magdeburg;Germany;52.126028;11.676861;68.48;22997.66
+431;ERDGAS Sportpark;Halle;Germany;51.465343;11.962129;76.04;23073.69
+432;Alfred-Kunze-Sportpark;Leipzig;Germany;51.359408;12.307037;26.66;23100.36
+433;Red Bull Arena;Leipzig;Germany;51.345708;12.348236;3.24;23103.60
+434;Stadion Zwickau;Zwickau;Germany;50.728552;12.519288;69.66;23173.26
+435;Erzgebirgsstadion;Aue;Germany;50.597796;12.711297;19.86;23193.12
+436;Stadion Chemnitz;Chemnitz;Germany;50.842059;12.945410;31.77;23224.89
+437;Na Stínadlech;Teplice;Czech Republic;50.639157;13.817695;65.40;23290.29
+438;Doosan Arena;Pilzno;Czech Republic;49.749996;13.385120;103.55;23393.84
+439;Stadion Františka Kloze;Kladno;Czech Republic;50.137858;14.091493;66.45;23460.29
+440;Stadion Markéta;Prague;Czech Republic;50.083971;14.350701;19.43;23479.72
+441;Stadion Evžena Rošického;Prague;Czech Republic;50.080447;14.383632;2.38;23482.10
+442;Juliska;Prague;Czech Republic;50.110051;14.386147;3.30;23485.40
+443;Generali Arena;Prague;Czech Republic;50.099713;14.415892;2.41;23487.81
+444;Viktoria Stadion;Prague;Czech Republic;50.083967;14.444472;2.69;23490.50
+445;Ďolíček;Prague;Czech Republic;50.067147;14.453994;1.99;23492.49
+446;Eden Aréna;Prague;Czech Republic;50.067569;14.471505;1.25;23493.74
+447;Městský stadion Mladá Boleslav;Mladá Boleslav;Czech Republic;50.425944;14.912122;50.69;23544.43
+448;Mestsky Stadion Liberec;Liberec;Czech Republic;50.752986;15.047138;37.59;23582.02
+449;Stadion u Nisy;Liberec;Czech Republic;50.752986;15.047138;0.00;23582.02
+450;Letní stadion;Pardubice;Czech Republic;50.040525;15.770444;94.36;23676.39
+451;Pod Vinicí;Pardubice;Czech Republic;50.029646;15.781554;1.45;23677.83
+452;Stadion Nowe Miasto;Wałbrzych;Poland;50.773142;16.289200;90.16;23768.00
+453;Stadion Lechii Dzierżoniów;Dzierzoniow;Poland;50.734861;16.656128;26.16;23794.16
+454;Stadion Śląska Wrocław;Wroclaw;Poland;51.141186;16.943807;49.47;23843.63
+455;Stadion Olimpijski;Wroclaw;Poland;51.119593;17.096660;10.93;23854.56
+456;Stadion OCKF;Olawa;Poland;50.948457;17.301418;23.81;23878.38
+457;Stadion MOSiR Brzeg;Brzeg;Poland;50.855484;17.455011;14.93;23893.31
+458;Stadion Miejski w Kluczborku;Kluczbork;Poland;50.969003;18.227293;55.60;23948.90
+459;Arena Częstochowa;Częstochowa;Poland;50.802722;19.153711;67.57;24016.47
+460;Stadion Widzewa;Łódź;Poland;51.765064;19.511743;109.87;24126.34
+461;Stadion im. Włodzimierza Smolarka;Aleksandrów Łódzki;Poland;51.809147;19.303450;15.14;24141.48
+462;Stadion Złotej Jedenastki;Konin;Poland;52.218509;18.255503;84.94;24226.42
+463;Stadion Mariana Paska;Konin;Poland;52.209598;18.236912;1.61;24228.03
+464;Stadion Miejski we Wrześni;Września;Poland;52.329173;17.567250;47.47;24275.50
+465;Stadion Lecha Poznań;Poznan;Poland;52.397680;16.858100;48.75;24324.25
+466;Stadion Sparty Szamotuły;Szamotuły;Poland;52.602194;16.591278;29.04;24353.29
+467;Stadion Amiki;Wronki;Poland;52.718690;16.373662;19.58;24372.87
+468;Stadion Patrii Buk;Buk;Poland;52.360683;16.525728;41.12;24413.98
+469;Stadion Miejski w Nowym Tomyślu;Nowy Tomyśl;Poland;52.315092;16.133663;27.12;24441.10
+470;Stadion Alfreda Smoczyka;Leszno;Poland;51.832712;16.587399;61.96;24503.05
+471;Stadion Miejski w Polkowicach;Polkowice;Poland;51.499359;16.064901;51.70;24554.75
+472;Stadion RCS Lubin;Lubin;Poland;51.394335;16.198704;14.91;24569.66
+473;Stadion Orła Białego;Legnica;Poland;51.203634;16.169876;21.30;24590.96
+474;Arena Żagań;Zagan;Poland;51.615672;15.301249;75.69;24666.65
+475;Stadion der Freundschaft;Chociebuż;Germany;51.751623;14.345579;67.60;24734.25
+476;Olympiastadion;Berlin;Germany;52.514585;13.239814;113.55;24847.79
+477;Friedrich-Ludwig-Jahn-Sportpark;Berlin;Germany;52.543716;13.407465;11.79;24859.59
+478;Alte Försterei;Berlin;Germany;52.456576;13.565680;14.44;24874.03
+479;Stadion Olimpijski w Słubicach;Slubice;Poland;52.344935;14.588431;70.49;24944.52
+480;Stadion Stali Gorzów;Gorzów Wielkopolski;Poland;52.720862;15.228471;60.18;25004.70
+481;Stadion OSiR Gorzów;Gorzów Wielkopolski;Poland;52.731770;15.207590;1.86;25006.55
+482;Stadion Floriana Krygiera;Szczecin;Poland;53.436477;14.518516;90.87;25097.43
+483;Stadion Wiesława Maniaka;Szczecin;Poland;53.453053;14.505805;2.03;25099.46
+484;Stadion Sebastiana Karpiniuka;Kołobrzeg;Poland;54.176110;15.562095;106.17;25205.63
+485;Stadion 650-lecia;Słupsk;Poland;54.474390;17.045217;101.73;25307.36
+486;Stadion Kazimierza Deyny;Starogard Gdański;Poland;53.970390;18.533774;111.82;25419.18
+487;Stadion Zbigniewa Podleckiego;Gdansk;Poland;54.346167;18.671499;42.74;25461.92
+488;Stadion Energa Gdańsk;Gdansk;Poland;54.389971;18.640307;5.27;25467.19
+489;Narodowy Stadion Rugby;Gdynia;Poland;54.497605;18.531129;13.90;25481.09
+490;Stadion Kaliningrad;Kaliningrad;Russia;54.698119;20.534895;130.98;25612.07
+491;Stadion Jezioraka;Iława;Poland;53.597349;19.550398;138.17;25750.24
+492;Stadion Olimpii Grudziądz;Grudziądz;Poland;53.487924;18.760169;53.61;25803.86
+493;Stadion Zdzisława Krzyszkowiaka;Bydgoszcz;Poland;53.145767;18.020543;62.14;25866.00
+494;Stadion Polonii Bydgoszcz;Bydgoszcz;Poland;53.127488;18.024216;2.05;25868.04
+495;Motoarena;Toruń;Poland;53.018793;18.547261;36.97;25905.02
+496;Stadion Kazimierza Górskiego;Płock;Poland;52.561987;19.684237;91.79;25996.80
+497;Dolcan Arena;Zabki;Poland;52.292710;21.122036;101.98;26098.78
+498;PGE Narodowy;Warsaw;Poland;52.239773;21.045443;7.86;26106.65
+499;Stadion Wojska Polskiego;Warsaw;Poland;52.220468;21.040746;2.17;26108.82
+500;Stadion GOS;Nadarzyn;Poland;52.097731;20.792135;21.77;26130.58
+501;Stadion Broni Radom;Radom;Poland;51.397212;21.148255;81.66;26212.25
+502;Stadion MOSiR Puławy;Puławy;Poland;51.424348;21.972963;57.28;26269.52
+503;Stadion MOSiR Bystrzyca;Lublin;Poland;51.238844;22.564828;46.00;26315.53
+504;Arena Lublin;Lublin;Poland;51.232305;22.557353;0.89;26316.42
+505;Stadion KSZO;Ostrowiec Świętokrzyski;Poland;50.924145;21.378853;89.17;26405.60
+506;Suzuki Arena;Kielce;Poland;50.861468;20.624737;53.35;26458.95
+507;Suche Stawy;Krakow;Poland;50.066214;20.059987;97.04;26555.99
+508;Stadion Cracovii;Krakow;Poland;50.057915;19.921522;9.93;26565.92
+509;Stadion Henryka Reymana;Krakow;Poland;50.063556;19.911624;0.94;26566.86
+510;Stadion Miejski Tychy;Tychy;Poland;50.124040;18.990609;66.04;26632.90
+511;Stadion AWF Katowice;Katowice;Poland;50.248488;19.012279;13.92;26646.83
+512;Stadion Ludowy;Sosnowiec;Poland;50.277328;19.103642;7.24;26654.07
+513;Stadion Józefa Pawełczyka;Czeladz;Poland;50.314483;19.067665;4.86;26658.93
+514;Stadion Śląski;Chorzów;Poland;50.288246;18.973499;7.30;26666.23
+515;Stadion OSiR Skałka;Swietochlowice;Poland;50.300997;18.920097;4.05;26670.28
+516;Stadion Edwarda Szymkowiaka;Bytom;Poland;50.357650;18.899189;6.47;26676.75
+517;Stadion Sparty Zabrze;Zabrze;Poland;50.334452;18.776430;9.08;26685.83
+518;Arena Zabrze;Zabrze;Poland;50.296296;18.768349;4.28;26690.11
+519;Stadion Carbo;Gliwice;Poland;50.282174;18.600950;12.00;26702.11
+520;Stadion Kuźniczka;Kędzierzyn-Koźle;Poland;50.351962;18.206402;29.07;26731.18
+521;Stadion Unii Racibórz;Racibórz;Poland;50.092283;18.240146;28.97;26760.15
+522;Městský stadion;Karvina;Czech Republic;49.845351;18.560908;35.78;26795.93
+523;Stadion Miejski w Bielsku-Białej;Bielsko-Biała;Poland;49.817393;19.054004;35.50;26831.44
+524;Štadión pod Dubňom;Žilina;Slovakia;49.229162;18.745520;69.09;26900.53
+525;Štadión MFK Ružomberok;Ružomberok;Slovakia;49.082338;19.283868;42.42;26942.95
+526;Futbalový štadión Prievidza;Prievidza;Slovakia;48.778764;18.623887;58.86;27001.80
+527;Štadión FC ViOn;Zlaté Moravce;Slovakia;48.399308;18.404072;45.19;27046.99
+528;Štadión pod Zoborom;Nitra;Slovakia;48.321662;18.087483;24.93;27071.92
+529;Szusza Ferenc Stadion;Budapest;Hungary;47.574870;19.083495;111.35;27183.27
+530;Illovszky Stadion;Budapest;Hungary;47.536641;19.080156;4.26;27187.53
+531;Puskás Ferenc Stadion;Budapest;Hungary;47.503109;19.098051;3.96;27191.49
+532;Hidegkuti Nándor Stadion;Budapest;Hungary;47.490824;19.106748;1.51;27193.00
+533;Groupama Aréna;Budapest;Hungary;47.475405;19.095213;1.92;27194.93
+534;Bozsik Stadion;Budapest;Hungary;47.442534;19.155545;5.83;27200.75
+535;Vasút utca;Százhalombatta;Hungary;47.316924;18.921928;22.46;27223.21
+536;Pancho Aréna;Felcsút;Hungary;47.463962;18.586621;30.07;27253.29
+537;ETO Park;Győr;Hungary;47.695765;17.662867;73.93;27327.21
+538;Štadión NTC;Senec;Slovakia;48.080927;17.263824;52.15;27379.36
+539;Štadión Petržalka;Bratislava;Slovakia;48.119753;17.133403;10.60;27389.97
+540;Štadión Pasienky;Bratislava;Slovakia;48.166198;17.142394;5.21;27395.17
+541;Štadión ŠKP Dúbravka;Bratislava;Slovakia;48.176096;17.050884;6.87;27402.05
+542;Mestský štadión Skalica;Skalica;Slovakia;48.839662;17.226654;74.91;27476.96
+543;Stadion Miroslava Valenty;Uherské Hradiště;Czech Republic;49.065537;17.471426;30.83;27507.79
+544;Letná Stadion;Zlín;Czech Republic;49.231279;17.669389;23.39;27531.17
+545;Andrův Stadion;Olomouc;Czech Republic;49.600122;17.248215;51.09;27582.27
+546;Městský stadión Znojmo;Znojmo;Czech Republic;48.858328;16.052021;119.78;27702.05
+547;Stadion Schuberth;Melk;Austria;48.219031;15.346388;88.05;27790.09
+548;NV Arena;Sankt Pölten;Austria;48.220919;15.654347;22.82;27812.91
+549;Allianz Stadion;Vienna;Austria;48.197999;16.265155;45.33;27858.24
+550;Hohe Warte;Vienna;Austria;48.250041;16.355021;8.82;27867.06
+551;Ernst-Happel-Stadion;Vienna;Austria;48.207189;16.420917;6.82;27873.89
+552;Generali-Arena;Vienna;Austria;48.162408;16.388339;5.53;27879.42
+553;Fußballakademie Burgenland;Mattersburg;Austria;47.742214;16.380338;46.73;27926.15
+554;Pappelstadion;Mattersburg;Austria;47.739439;16.406320;1.97;27928.11
+555;Sonnenseestadion;Ritzing;Austria;47.603584;16.493356;16.45;27944.57
+556;Haladás Sportkomplexum;Szombathely;Hungary;47.234934;16.606932;41.87;27986.44
+557;ZTE-Aréna;Zalaegerszeg;Hungary;46.848709;16.848531;46.69;28033.13
+558;Stadion Gradski;Koprivnica;Croatia;46.166742;16.835101;75.84;28108.96
+559;Stadion SRC Mladost;Čakovec;Croatia;46.391524;16.422378;40.38;28149.35
+560;Stadion Fazanerija;Murska Sobota;Slovenia;46.668735;16.157614;36.88;28186.23
+561;Ljudski Vrt;Maribor;Slovenia;46.562633;15.641304;41.16;28227.39
+562;Stadion Z’dežele;Celje;Slovenia;46.246529;15.270008;45.23;28272.62
+563;Stadion Kranjčevićeva;Zagreb;Croatia;45.804572;15.960761;72.52;28345.14
+564;Stadion Maksimir;Zagreb;Croatia;45.818688;16.017938;4.70;28349.85
+565;Stadion Radnik;Velika Gorica;Croatia;45.723990;16.073116;11.37;28361.21
+566;Stadion Stjepan Spajić;Zagreb;Croatia;45.771127;15.972207;9.42;28370.64
+567;Stadion Lučko;Zagreb;Croatia;45.760490;15.867818;8.18;28378.82
+568;Stadion Branko Čavlović-Čavlek;Karlovac;Croatia;45.484464;15.563948;38.74;28417.55
+569;Stadion Jedinstvo;Bihać;Bosnia-Herzegovina;44.806572;15.863777;78.96;28496.52
+570;Stadion Stanovi;Zadar;Croatia;44.112956;15.246902;91.35;28587.87
+571;Stadion Šubićevac;Šibenik;Croatia;43.744024;15.895884;66.21;28654.08
+572;Stadion Poljud;Split;Croatia;43.519541;16.431919;49.84;28703.92
+573;Stadion Gospin Dolac;Imotski;Croatia;43.449538;17.215103;63.66;28767.59
+574;Stadion Mokri Dolac;Posušje;Bosnia-Herzegovina;43.469187;17.328216;9.39;28776.97
+575;Stadion pod Bijelim Brijegom;Mostar;Bosnia-Herzegovina;43.345231;17.795085;40.15;28817.13
+576;Stadion Rođeni;Mostar;Bosnia-Herzegovina;43.378340;17.854378;6.04;28823.17
+577;Stadion Grbavica;Sarajevo;Bosnia-Herzegovina;43.846578;18.387594;67.48;28890.65
+578;Stadion Bilino Polje;Zenica;Bosnia-Herzegovina;44.205799;17.907161;55.42;28946.07
+579;Stadion Gradski;Banja Luka;Bosnia-Herzegovina;44.776105;17.199612;84.68;29030.75
+580;Stadion Kamen Ingrad;Velika;Croatia;45.440705;17.663437;82.38;29113.13
+581;Stadion Banja Ilidža;Gradačac;Bosnia-Herzegovina;44.887160;18.412665;85.08;29198.21
+582;Stadion Gradski;Ugljevik;Bosnia-Herzegovina;44.690869;18.988275;50.40;29248.61
+583;Stadion Cibalia;Vinkovci;Croatia;45.283578;18.797192;67.60;29316.20
+584;Stadion Gradski vrt;Osijek;Croatia;45.545271;18.695282;30.17;29346.37
+585;Gradski Stadion Subotica;Subotica;Serbia;46.082055;19.676578;96.68;29443.05
+586;Stadion Karađorđe;Novi Sad;Serbia;45.246861;19.842178;93.76;29536.80
+587;Stadion FK Zemun;Belgrade;Serbia;44.847969;20.397963;62.24;29599.04
+588;Omladinski Stadion;Belgrade;Serbia;44.815317;20.493920;8.39;29607.44
+589;Stadion Obilić;Belgrade;Serbia;44.791733;20.494778;2.62;29610.06
+590;Stadion Rajko Mitić;Belgrade;Serbia;44.783220;20.464675;2.56;29612.62
+591;Stadion Kralj Petar Prvi;Belgrade;Serbia;44.764989;20.472029;2.11;29614.73
+592;Stadion Voždovac;Belgrade;Serbia;44.774899;20.490123;1.80;29616.53
+593;Stadion FK Smederevo;Smederevo;Serbia;44.660566;20.901643;34.91;29651.44
+594;Stadion Čair;Niš;Serbia;43.315501;21.908840;169.89;29821.33
+595;Stadion Mladost Kruševac;Kruševac;Serbia;43.583247;21.338054;54.86;29876.19
+596;Stadion Čika Dača;Kragujevac;Serbia;44.020788;20.899523;60.05;29936.23
+597;Stadion Metalac;Gornji Milanovac;Serbia;44.026417;20.466615;34.62;29970.85
+598;Gradski Stadion Užice;Užice;Serbia;43.851565;19.846861;53.30;30024.15
+599;Stadion pod Goricom;Podgorica;Montenegro;42.444839;19.264288;163.40;30187.55
+600;Stadiumi Niko Dovana;Durrës;Albania;41.326138;19.449737;125.34;30312.89
+601;Stadiumi Selman Stërmasi;Tirana;Albania;41.318949;19.811249;30.20;30343.09
+602;Stadiumi Flamurtari;Vlorë;Albania;40.455981;19.488843;99.71;30442.80
+603;Stádio Kérkyras;Korfu;Greece;39.611389;19.916004;100.71;30543.51
+604;Stadiumi Skënderbeu;Korçë;Albania;40.626150;20.782803;134.77;30678.29
+605;Stadion Goce Delčev;Prilep;Macedonia;41.343481;21.561836;103.14;30781.43
+606;Stadion Gradski Kičevo;Kičevo;Macedonia;41.507357;20.963559;53.11;30834.53
+607;Stadion Gradski Tetovo;Tetovo;Macedonia;42.018637;20.978168;56.86;30891.40
+608;Stadion Boris Trajkovski;Skopje;Macedonia;42.000428;21.502930;43.40;30934.80
+609;Stadion Hristo Botev;Blagoevgrad;Bulgaria;42.026571;23.099926;131.97;31066.77
+610;Stadion „Akademik”;Sofia;Bulgaria;42.685359;23.368556;76.51;31143.28
+611;Stadion Georgi Asparuhov;Sofia;Bulgaria;42.703295;23.364864;2.02;31145.30
+612;Stadion Lokomotiv;Sofia;Bulgaria;42.737532;23.314729;5.59;31150.89
+613;Stadion Łowecz;Lovech;Bulgaria;43.142997;24.724809;123.32;31274.21
+614;Stadion Hristo Botev;Plovdiv;Bulgaria;42.139873;24.764505;111.59;31385.79
+615;Stadion Lokomotiv;Plovdiv;Bulgaria;42.137445;24.769725;0.51;31386.30
+616;Stadion Płowdiw;Plovdiv;Bulgaria;42.130348;24.765134;0.88;31387.18
+617;Stádio Komotini;Komotini;Greece;41.114054;25.396507;124.60;31511.78
+618;Stádio Kavala;Kavala;Greece;40.947137;24.436154;82.67;31594.44
+619;Stádio Serres;Serres;Greece;41.084664;23.547383;76.12;31670.56
+620;Stádio Kaftanzóglio;Thessaloniki;Greece;40.625548;22.966976;70.63;31741.19
+621;Stádio Toumba;Thessaloniki;Greece;40.613870;22.972365;1.38;31742.57
+622;Stádio Kleánthis Vikelídis;Thessaloniki;Greece;40.600066;22.969504;1.55;31744.12
+623;Stádio Kalamariás;Kalamariá;Greece;40.581481;22.945470;2.90;31747.02
+624;Stádio Alkazár;Larissa;Greece;39.648678;22.411993;113.21;31860.23
+625;AEL Arena;Larissa;Greece;39.615398;22.400121;3.84;31864.07
+626;Panthessalikó Stádio;Vólos;Greece;39.387389;22.931244;52.15;31916.21
+627;Stádio Vólou;Vólos;Greece;39.376019;22.936493;1.34;31917.56
+628;Stadio Georgios Kamaras;Athens;Greece;38.028245;23.741108;165.33;32082.89
+629;Stádio Apostolos Nikolaidis;Athens;Greece;37.987189;23.754139;4.71;32087.59
+630;Stádio Peristeríou;Peristeri;Greece;38.005055;23.689861;5.97;32093.57
+631;Stádio Stavros Mavrothalassitis;Aíyaleo;Greece;37.987190;23.675999;2.33;32095.89
+632;Stadio Georgios Karaiskakis;Piraeus;Greece;37.943056;23.665000;5.00;32100.90
+633;Stádio Nea Smyrni;Athens;Greece;37.943030;23.709968;3.94;32104.84
+634;Stádio Pankritio;Iraklio;Greece;35.336481;25.104029;315.39;32420.23
+635;Özer Türk Stadyumu;Kusadasi;Turkey;37.847773;27.251259;338.69;32758.91
+636;İzmir Atatürk Stadyumu;Izmir;Turkey;38.434984;27.178011;65.61;32824.52
+637;Bornova Stadyumu;Izmir;Turkey;38.447024;27.262238;7.46;32831.98
+638;Akdeniz Üniversitesi Stadyumu;Antalya;Turkey;36.893754;30.646834;344.31;33176.29
+639;Torku Arena;Konya;Turkey;38.015738;32.512048;206.56;33382.85
+640;Makario;Nicosia;Cyprus;35.145910;33.314243;327.05;33709.90
+641;Ammóchostos;Larnaca;Cyprus;34.929338;33.614077;36.40;33746.30
+642;Antonis Papadopoulos;Larnaca;Cyprus;34.937254;33.620747;1.07;33747.37
+643;Paralimni;Paralimni;Cyprus;35.000156;34.068444;41.39;33788.76
+644;Sammy Ofer Stadium;Haifa;Israel;32.784590;34.962626;259.81;34048.57
+645;Netanya Stadium;Netanya;Israel;32.294425;34.864470;55.28;34103.85
+646;Municipal Stadium;Herzliya;Israel;32.167887;34.824986;14.55;34118.40
+647;HaMoshava Stadium;Petah Tikwa;Israel;32.104175;34.865070;8.03;34126.43
+648;Ramat Gan;Tel Awiw-Jafa;Israel;32.100326;34.824377;3.86;34130.28
+649;Bloomfield Stadium;Tel Awiw-Jafa;Israel;32.051837;34.761577;8.01;34138.29
+650;Yud-Alef;Ashdod;Israel;31.810410;34.648356;28.89;34167.18
+651;Turner Stadium;Beersheba;Israel;31.273410;34.779545;60.99;34228.18
+652;Teddy Stadium;Jerusalem;Israel;31.751120;35.190833;65.89;34294.07
+653;Ilut Stadium;Ilut;Israel;32.721744;35.265607;108.16;34402.22
+654;Yeni Malatya Stadyumu;Malatya;Turkey;38.337320;38.445898;687.43;35089.65
+655;Gümüşhane Stadyumu;Gümüşhane;Turkey;40.472583;39.462381;252.98;35342.63
+656;Çaykur Didi Stadyumu;Rize;Turkey;41.042021;40.572573;112.93;35455.56
+657;Stadion Ramaz Shengelia;Kutaisi;Georgia;42.255095;42.682385;221.18;35676.74
+658;Stadion Mikheil Meskhi;Tbilisi;Georgia;41.709804;44.746271;181.04;35857.78
+659;Hrazdan Stadion;Yerevan;Armenia;40.180367;44.494670;171.37;36029.15
+660;Republican Stadion;Yerevan;Armenia;40.172015;44.525545;2.78;36031.94
+661;Şəfa  Stadionu;Baku;Azerbaijan;40.410900;49.897884;456.36;36488.30
+662;Bakcell Arena;Baku;Azerbaijan;40.400161;49.943932;4.08;36492.38
+663;Bakı Olimpiya Stadionu;Baku;Azerbaijan;40.429982;49.919531;3.91;36496.28
+664;Anji Arena;Kaspiysk;Russia;42.906734;47.619660;335.14;36831.42
+665;Achmat Arena;Grozny;Russia;43.323205;45.745259;159.03;36990.46
+666;Volgograd Arena;Volgograd;Russia;48.734464;44.547394;608.75;37599.21
+667;Samara Arena;Samara;Russia;53.278008;50.237502;642.81;38242.02
+668;Metallurg Stadion;Samara;Russia;53.238610;50.271132;4.92;38246.94
+669;Astana Arena;Astana;Kazakhstan;51.108392;71.402867;1454.83;39701.77
+670;Spartak Stadion;Novosibirsk;Russia;55.038330;82.924211;883.53;40585.31
+671;Zvezda Stadion;Perm;Russia;57.990871;56.243744;1657.90;42243.20
+672;Kazan Arena;Kazan;Russia;55.823123;49.164024;492.45;42735.66
+673;Centralnyj Stadion;Kazan;Russia;55.796414;49.097192;5.12;42740.78
+674;Mordovia Arena;Saransk;Russia;54.181830;45.204429;306.37;43047.15
+675;Stadion Nizhny Novgorod;Nizhny Novgorod;Russia;56.267251;43.891511;246.37;43293.52
+676;Torpedo Stadion;Vladimir;Russia;56.123326;40.392583;217.03;43510.55
+677;Lokomotiv Stadion;Moscow;Russia;55.740547;37.774060;168.56;43679.11
+678;Torpedo Stadion;Moscow;Russia;55.716910;37.656404;7.82;43686.93
+679;Arena Khimki;Khimki;Russia;55.885401;37.454181;22.60;43709.53
+680;Stadion Dynamo;Moscow;Russia;55.837272;37.479229;5.58;43715.10
+681;VEB Arena;Moscow;Russia;55.791399;37.516653;5.61;43720.71
+682;Luzhniki;Moscow;Russia;55.720617;37.561311;8.35;43729.07
+683;Arsenał Stadion;Tula;Russia;54.174538;37.602532;171.94;43901.00
+684;Stadion Metalist;Kharkiv;Ukraine;49.980742;36.261518;475.23;44376.23
+685;Stadion Vorskla;Poltava;Ukraine;49.594791;34.549133;130.20;44506.43
+686;Dnipro Arena;Dnipropetrovsk;Ukraine;48.460393;35.031499;130.95;44637.38
+687;Stadion Meteor;Dnipropetrovsk;Ukraine;48.435668;35.004718;3.39;44640.77
+688;Donbass Arena;Donieck;Ukraine;48.021104;37.809053;212.77;44853.54
+689;Olimp-2 Stadion;Rostov-on-Don;Russia;47.243208;39.760828;169.91;45023.44
+690;Rostov Arena;Rostov-on-Don;Russia;47.209355;39.738282;4.13;45027.58
+691;Stadion FK Krasnodar;Krasnodar;Russia;45.042976;39.026715;247.05;45274.63
+692;Kuban Stadion;Krasnodar;Russia;45.025042;38.999305;2.94;45277.56
+693;19 Mayıs Stadyumu;Samsun;Turkey;41.227967;36.458562;469.81;45747.37
+694;19 Mayıs Stadyumu;Ankara;Turkey;39.941730;32.847830;336.75;46084.13
+695;Osmanlı Stadyumu;Sincan;Turkey;40.011670;32.502367;30.45;46114.57
+696;Yeni Eskişehir Stadyumu;Eskişehir;Turkey;39.762360;30.467053;175.85;46290.42
+697;Atatürk Stadyumu;Bursa;Turkey;40.191991;29.048763;129.95;46420.37
+698;Hasan Polat Stadyumu;Istanbul;Turkey;40.920439;29.131352;81.30;46501.67
+699;Şükrü Saracoğlu Stadyumu;Istanbul;Turkey;40.987778;29.036944;10.91;46512.58
+700;Zeytinburnu Stadyumu;Istanbul;Turkey;40.994051;28.912091;10.50;46523.08
+701;Recep Tayyip Erdoğan Stadyumu;Istanbul;Turkey;41.032795;28.972383;6.64;46529.72
+702;Tüpraş Stadyumu;Istanbul;Turkey;41.039170;28.994720;2.00;46531.73
+703;Rams Park;Istanbul;Turkey;41.103056;28.990833;7.11;46538.84
+704;Yusuf Ziya Öniş Stadyumu;Istanbul;Turkey;41.172607;29.050277;9.20;46548.03
+705;Fatih Terim Stadyumu;Istanbul;Turkey;41.122807;28.809385;20.92;46568.95
+706;Atatürk Olimpiyat Stadyumu;Istanbul;Turkey;41.074473;28.765661;6.50;46575.46
+707;Stadion Lazur;Burgas;Bulgaria;42.512436;27.470378;192.60;46768.06
+708;Stadion Spartak;Varna;Bulgaria;43.218674;27.912372;86.40;46854.45
+709;Stadionul Farul;Constanţa;Romania;44.198800;28.637871;123.60;46978.06
+710;Stadionul Municipal Brăila;Brăila;Romania;45.258220;27.947054;129.83;47107.89
+711;Stadionul Municipal Buzău;Buzău;Romania;45.376850;27.031259;72.81;47180.70
+712;Stadionul Tineretului;Urziceni;Romania;44.712723;26.656060;79.51;47260.21
+713;Stadionul Naţional;Bucarest;Romania;44.433335;26.152836;50.54;47310.75
+714;Stadionul Dinamo;Bucarest;Romania;44.455076;26.102311;4.68;47315.43
+715;Stadionul Regie;Bucarest;Romania;44.448060;26.053030;3.99;47319.42
+716;Stadionul Cotroceni;Bucarest;Romania;44.427692;26.074985;2.86;47322.28
+717;Stadionul Ghencea;Bucarest;Romania;44.413084;26.040305;3.20;47325.47
+718;Stadionul Marin Anastasovici;Giurgiu;Romania;43.896155;25.981336;57.67;47383.15
+719;Stadionul Concordia;Chiajna;Romania;44.462832;25.975504;63.01;47446.16
+720;Stadionul Ilie Oană;Ploieşti;Romania;44.940534;26.034502;53.32;47499.48
+721;Stadionul Flacăra;Moreni;Romania;44.981840;25.649673;30.62;47530.11
+722;Stadionul Viitorul;Scornicești;Romania;44.592770;24.551539;96.86;47626.97
+723;Stadionul Ion Oblemenco;Craiova;Romania;44.314030;23.784261;68.33;47695.30
+724;Stadionul Municipal Sibiu;Sibiu;Romania;45.783325;24.143810;165.80;47861.10
+725;Stadionul Ladislau Bölöni;Târgu Mureş;Romania;46.549890;24.549073;90.77;47951.87
+726;Stadionul Avântul;Reghin;Romania;46.780888;24.710765;28.50;47980.37
+727;Stadionul Dr. Constantin Rădulescu;Cluj-Napoca;Romania;46.779749;23.577766;86.27;48066.64
+728;Cluj Arena;Cluj-Napoca;Romania;46.768578;23.572453;1.31;48067.95
+729;Stadionul Metalul;Aiud;Romania;46.312348;23.729882;52.14;48120.09
+730;Stadionul Michael Klein;Hunedoara;Romania;45.761730;22.912927;87.89;48207.98
+731;Stadionul Mircea Chivu;Reșița;Romania;45.281881;21.889348;95.95;48303.93
+732;Stadionul Dan Paltinisanu;Timişoara;Romania;45.740474;21.244274;71.60;48375.53
+733;Stadionul Francisc von Neumann;Arad;Romania;46.192554;21.311995;50.54;48426.07
+734;Stadionul Iuliu Bodola;Oradea;Romania;47.071990;21.930060;108.58;48534.65
+735;Nagyerdei Stadion;Debrecen;Hungary;47.553991;21.632908;58.09;48592.74
+736;Štadión Lokomotívy;Košice;Slovakia;48.738953;21.245150;134.87;48727.61
+737;Štadión Tatran;Prešov;Slovakia;49.006799;21.235522;29.79;48757.40
+738;Stadion Karpat;Krosno;Poland;49.672593;21.746562;82.78;48840.17
+739;Izo Arena;Boguchwała;Poland;49.986857;21.937964;37.54;48877.72
+740;Stadion Ukraina;Lviv;Ukraine;49.819156;24.047914;152.25;49029.97
+741;Arena Lviv;Lviv;Ukraine;49.774787;24.028732;5.12;49035.09
+742;Stadion Bukovyna;Chernivtsi;Ukraine;48.275050;25.942543;217.43;49252.52
+743;Stadionul Municipal Botoșani;Botoșani;Romania;47.748168;26.652013;78.85;49331.38
+744;Stadionul Areni;Suceava;Romania;47.656296;26.261273;30.97;49362.35
+745;Stadionul Ceahlăul;Piatra Neamţ;Romania;46.938583;26.354493;80.12;49442.46
+746;Stadionul Municipal Bacău;Bacău;Romania;46.557331;26.913500;60.09;49502.56
+747;Stadionul Emil Alexandrescu;Iași;Romania;47.184565;27.561198;85.37;49587.93
+748;Dinamo;Kishinev;Moldova;47.026598;28.819208;96.82;49684.75
+749;Republican;Kishinev;Moldova;47.012571;28.838867;2.16;49686.91
+750;Zimbru;Kishinev;Moldova;46.981011;28.867203;4.12;49691.02
+751;NSC Olimpiyskiy;Kiev;Ukraine;50.433600;30.521700;402.62;50093.64
+752;Obolon Arena;Kiev;Ukraine;50.527070;30.507526;10.44;50104.08
+753;Stadion Traktor;Minsk;Belarus;53.881490;27.617504;421.71;50525.79
+754;Stadion Torpedo;Minsk;Belarus;54.092354;28.320004;51.57;50577.36
+755;Stadion Torpedo;Zhodino;Belarus;54.092354;28.320004;0.00;50577.36
+756;Borisov Arena;Borisov;Belarus;54.192831;28.476719;15.13;50592.50
+757;Celtnieks;Daugavpils;Latvia;55.875045;26.550079;223.73;50816.22
+758;LFF Stadionas;Vilnius;Lithuania;54.668509;25.294795;155.95;50972.17
+759;Neman Stadion;Grodno;Belarus;53.688931;23.820839;145.13;51117.31
+760;Suduvos;Marijampolė;Lithuania;54.568660;23.354754;102.43;51219.73
+761;S. Dariaus ir S. Gireno;Kaunas;Lithuania;54.893021;23.870292;48.95;51268.69
+762;Aukštaitijos;Panevėžys;Lithuania;55.739176;24.359491;99.05;51367.74
+763;Pakruojo miesto stadionas;Pakruojis;Lithuania;55.982488;23.864860;41.05;51408.78
+764;Savivaldybės stadionas;Šiauliai;Lithuania;55.937054;23.295499;35.80;51444.58
+765;Daugavas stadions;Liepāja;Latvia;56.501351;20.994952;155.45;51600.03
+766;Olimpija stadions;Liepāja;Latvia;56.512615;20.993889;1.25;51601.28
+767;Ventspils stadions;Ventspils;Latvia;57.387534;21.570446;103.38;51704.66
+768;Skonto;Riga;Latvia;56.961264;24.116215;160.59;51865.25
+769;Latvijas Universitates;Riga;Latvia;56.947819;24.115189;1.50;51866.75
+770;Daugavas stadions;Riga;Latvia;56.956273;24.158614;2.80;51869.55
+771;Valga Keskstaadion;Valga;Estonia;57.777454;26.041048;145.18;52014.72
+772;Petrovsky Stadion;Petersburg;Russia;59.951944;30.286251;343.44;52358.16
+773;Stadion Sankt Petersburg;Petersburg;Russia;59.972377;30.221061;4.28;52362.44
+774;Kadrioru Staadion;Tallinn;Estonia;59.434412;24.783458;310.74;52673.18
+775;Kalevi Keskstaadion;Tallinn;Estonia;59.425779;24.764680;1.43;52674.62
+776;A. Le Coq Arena;Tallinn;Estonia;59.420795;24.732260;1.92;52676.53
+777;Olympiastadion;Helsinki;Finland;60.187017;24.927241;85.90;52762.43
+778;Sonera Stadium;Helsinki;Finland;60.187602;24.922736;0.26;52762.68
+779;Myyrmäen jalkapallostadion;Vantaa;Finland;60.262257;24.838587;9.51;52772.20
+780;Lahden Stadion;Lahti;Finland;60.982995;25.635960;91.18;52863.38
+781;Ratina Stadion;Tampere;Finland;61.492666;23.766058;114.98;52978.36
+782;Veritas Stadion;Turku;Finland;60.442698;22.291855;141.27;53119.63
+783;Gavlevallen;Gävle;Sweden;60.691972;17.134554;283.09;53402.72
+784;Jernvallen;Sandviken;Sweden;60.608131;16.772484;21.82;53424.54
+785;Sollentunavallen;Sollentuna;Sweden;59.436341;17.953369;145.88;53570.42
+786;Friends Arena;Solna;Sweden;59.372504;18.001667;7.61;53578.02
+787;Stockholms Stadion;Stockholm;Sweden;59.345211;18.078824;5.32;53583.35
+788;Tele2 Arena;Stockholm;Sweden;59.291033;18.084543;6.03;53589.38
+789;Södertälje Fotbollsarena;Södertälje;Sweden;59.187556;17.570429;31.42;53620.80
+790;Tunavallen;Eskilstuna;Sweden;59.370669;16.495953;64.34;53685.14
+791;Arosvallen;Västerås;Sweden;59.620402;16.540613;27.88;53713.03
+792;Behrn Arena;Örebro;Sweden;59.266283;15.223386;84.23;53797.26
+793;Kopparvallen;Åtvidaberg;Sweden;58.194645;15.995732;127.22;53924.48
+794;Fredriksskans IP;Kalmar;Sweden;56.666308;16.362368;171.35;54095.84
+795;Guldfågeln Arena;Kalmar;Sweden;56.691286;16.314012;4.05;54099.89
+796;Varendsvallen;Vaxjo;Sweden;56.881237;14.772067;96.26;54196.15
+797;Örjans Vall;Halmstad;Sweden;56.684904;12.867997;118.02;54314.17
+798;Helsingør Stadion;Helsingør;Denmark;56.045881;12.596826;72.99;54387.16
+799;Olympia Stadion;Helsingborgs;Sweden;56.049991;12.707762;6.90;54394.06
+800;Landskrona IP;Landskrona;Sweden;55.889887;12.837685;19.55;54413.62
+801;Klostergårdens;Lund;Sweden;55.696510;13.178342;30.26;54443.88
+802;Malmö Stadion;Malmö;Sweden;55.585914;12.989355;17.08;54460.97
+803;Swedbank Stadion;Malmö;Sweden;55.583734;12.987735;0.26;54461.23
+804;Sundby IP;Kopenhagen;Denmark;55.662828;12.629046;24.18;54485.40
+805;Valby Idrætspark;Kopenhagen;Denmark;55.647116;12.514533;7.39;54492.80
+806;Brøndby Stadion;Brøndby;Denmark;55.650187;12.417281;6.11;54498.91
+807;Parken Stadium;Copenhagen;Denmark;55.702778;12.572500;11.35;54510.26
+808;Lyngby Stadion;Lyngby;Denmark;55.781307;12.505726;9.68;54519.94
+809;Right to Dream Park;Farum;Denmark;55.816199;12.353033;10.30;54530.25
+810;Slagelse Stadion;Slagelse;Denmark;55.400399;11.364295;77.42;54607.67
+811;Næstved Stadion;Næstved;Denmark;55.223050;11.766322;32.19;54639.86
+812;DKB Arena;Rostock;Germany;54.085009;12.095095;128.30;54768.16
+813;Lohmühle;Lübeck;Germany;53.881090;10.668867;95.97;54864.13
+814;Millerntor-Stadion;Hamburg;Germany;53.554557;9.967784;58.71;54922.83
+815;Volksparkstadion;Hamburg;Germany;53.587153;9.898706;5.83;54928.66
+816;Holstein-Stadion;Kiel;Germany;54.349209;10.123756;86.01;55014.66
+817;Sydbank Park;Haderslev;Denmark;55.261333;9.487717;109.31;55123.97
+818;Blue Water Arena;Esbjerg;Denmark;55.481943;8.438397;70.69;55194.67
+819;MCH Arena;Herning;Denmark;56.116791;8.951785;77.54;55272.21
+820;JYSK park;Silkeborg;Denmark;56.184187;9.575152;39.33;55311.54
+821;Ceres Park;Århus;Denmark;56.156303;10.192682;38.35;55349.89
+822;BioNutria Park Randers;Randers;Denmark;56.466072;10.010154;36.24;55386.13
+823;Aalborg Portland Park;Aalborg;Denmark;57.052035;9.898599;65.51;55451.64
+824;Gamla Ullevi;Göteborg;Sweden;57.706261;11.980123;144.42;55596.06
+825;Ullevi Stadion;Göteborg;Sweden;57.705920;11.987328;0.43;55596.49
+826;Borås Arena;Borås;Sweden;57.734400;12.934766;56.35;55652.84
+827;Sarpsborg Stadion;Sarpsborg;Norway;59.286289;11.097715;202.87;55855.71
+828;Åråsen Stadion;Lillestrøm;Norway;59.962740;11.063566;75.24;55930.95
+829;Strømmen Stadion;Strømmen;Norway;59.939648;11.003732;4.21;55935.16
+830;Intility Arena;Oslo;Norway;59.917905;10.806632;11.24;55946.40
+831;Ullevål Stadion;Oslo;Norway;59.949136;10.734349;5.32;55951.72
+832;Bislett Stadion;Oslo;Norway;59.924930;10.733363;2.69;55954.41
+833;Telenor Arena;Fornebu;Norway;59.901665;10.620797;6.79;55961.20
+834;Nadderud Stadion;Bærum;Norway;59.921318;10.580458;3.14;55964.34
+835;Marienlyst Stadion;Drammen;Norway;59.734380;10.201551;29.67;55994.01
+836;Sør Arena;Kristiansand;Norway;58.153697;8.030282;215.40;56209.41
+837;Viking Stadion;Stavanger;Norway;58.914595;5.730998;158.00;56367.41
+838;Brann Stadion;Bergen;Norway;60.366833;5.357426;162.84;56530.25
+839;Color Line Stadion;Ålesund;Norway;62.469670;6.188573;237.96;56768.21
+840;Aker Stadion;Molde;Norway;62.733401;7.148072;57.19;56825.40
+841;Lerkendal Stadion;Trondheim;Norway;63.412326;10.404466;180.49;57005.89
+842;Jämtkraft Arena;Östersund;Sweden;63.194919;14.656041;213.72;57219.62
+843;Aspmyra Stadion;Bodø;Norway;67.276648;14.384434;454.04;57673.66
+844;Alfheim Stadion;Tromsø;Norway;69.648918;18.934349;322.43;57996.09
+845;Nuuk Stadion;Nuuk;Greenland;64.180744;-51.732294;2958.16;60954.25
+846;Kaplakriki;Hafnarfjordur;Iceland;64.075508;-21.935292;1432.61;62386.86
+847;Samsung Völlurinn;Garðabær;Iceland;64.087396;-21.928971;1.36;62388.22
+848;Kópavogsvöllur;Kópavogur;Iceland;64.104198;-21.896615;2.44;62390.66
+849;Hlíðarendi;Reykjavík;Iceland;64.133016;-21.923065;3.45;62394.11
+850;Laugardalsvöllur;Reykjavík;Iceland;64.143501;-21.879052;2.43;62396.54
+851;Víkingsvöllur;Reykjavík;Iceland;64.116990;-21.852528;3.22;62399.76
+852;Fjölnisvöllur;Reykjavík;Iceland;64.138472;-21.788170;3.93;62403.69
+853;Svangaskarð;Toftir;Faroe Islands;62.100980;-6.736881;787.74;63191.43
+854;Gundadalur;Tórshavn;Faroe Islands;62.020755;-6.777388;9.17;63200.60
+855;Tórsvøllur;Tórshavn;Faroe Islands;62.019113;-6.778095;0.19;63200.78
+856;Skansi Arena;Argir;Faroe Islands;61.994989;-6.802777;2.98;63203.76
+857;Global Energy Stadium;Dingwall;Scotland;57.595758;-4.419075;506.94;63710.69
+858;Caledonian Stadium;Inverness;Scotland;57.494713;-4.216973;16.48;63727.18
+859;Pittodrie Stadium;Aberdeen;Scotland;57.158735;-2.088418;133.12;63860.29
+860;Tannadice Park;Dundee;Scotland;56.474580;-2.969046;93.06;63953.35
+861;McDiarmid Park;Perth;Scotland;56.409871;-3.476894;32.03;63985.38
+862;East End Park;Dunfermline;Scotland;56.075646;-3.441992;37.23;64022.61
+863;Stark’s Park;Kirkcaldy;Scotland;56.099775;-3.168428;17.18;64039.79
+864;Easter Road Stadium;Edinburgh;Scotland;55.961686;-3.165168;15.36;64055.15
+865;Meadowbank;Edinburgh;Scotland;55.956219;-3.159749;0.70;64055.84
+866;Tynecastle Park;Edinburgh;Scotland;55.939020;-3.232271;4.90;64060.75
+867;BT Murrayfield;Edinburgh;Scotland;55.946047;-3.247818;1.24;64061.99
+868;Tony Macaroni Arena;Livingston;Scotland;55.885962;-3.522018;18.35;64080.34
+869;Falkirk Stadium;Falkirk;Scotland;56.005383;-3.752597;19.56;64099.90
+870;Broadwood Stadium;Cumbernauld;Scotland;55.944588;-4.037843;18.99;64118.89
+871;Excelsior Stadium;Airdrie;Scotland;55.860267;-3.960113;10.55;64129.44
+872;Fir Park;Motherwell;Scotland;55.780423;-3.980263;8.97;64138.41
+873;New Douglas Park;Hamilton;Scotland;55.782166;-4.057878;4.86;64143.27
+874;Celtic Park;Glasgow;Scotland;55.850181;-4.206823;11.99;64155.26
+875;Petershill Park;Glasgow;Scotland;55.877743;-4.229133;3.37;64158.62
+876;Cathkin Park;Glasgow;Scotland;55.829864;-4.253079;5.53;64164.15
+877;Hampden Park;Glasgow;Scotland;55.825996;-4.251905;0.44;64164.59
+878;Ibrox Stadium;Glasgow;Scotland;55.853221;-4.309324;4.69;64169.28
+879;Cappielow;Greenock;Scotland;55.941229;-4.727031;27.82;64197.10
+880;Meadow Park;Irvine;Scotland;55.621741;-4.667572;35.72;64232.82
+881;Rugby Park;Kilmarnock;Scotland;55.604097;-4.509366;10.13;64242.95
+882;Dam Park;Ayr;Scotland;55.458554;-4.619023;17.59;64260.54
+883;The Oval;Belfast;Northern Ireland;54.602954;-5.891295;125.00;64385.54
+884;Solitude;Belfast;Northern Ireland;54.619505;-5.947285;4.05;64389.59
+885;Windsor Park;Belfast;Northern Ireland;54.582653;-5.955306;4.13;64393.72
+886;The Showgrounds;Sligo;Ireland;54.270026;-8.486723;167.39;64561.11
+887;Flancare Park;Longford;Ireland;53.720889;-7.814974;75.21;64636.32
+888;Thomond Park;Limerick;Ireland;52.674373;-8.642782;128.77;64765.09
+889;Tallaght Stadium;Tallaght;Ireland;53.283360;-6.373800;166.31;64931.40
+890;Dalymount Park;Dublin;Ireland;53.362048;-6.274921;10.94;64942.34
+891;Tolka Park;Dublin;Ireland;53.367557;-6.251982;1.64;64943.98
+892;Croke Park;Dublin;Ireland;53.360358;-6.250981;0.80;64944.78
+893;Aviva Stadium;Dublin;Ireland;53.335225;-6.228185;3.18;64947.96
+894;Park Avenue;Aberystwyth;Wales;52.411542;-4.080267;176.99;65124.95
+895;Racecourse Ground;Wrexham;Wales;53.051824;-3.003664;101.60;65226.56
+896;Swansway Chester Stadium;Chester;England;53.189225;-2.923472;16.19;65242.75
+897;Prenton Park;Birkenhead;England;53.373679;-3.032617;21.76;65264.50
+898;Anfield;Liverpool;England;53.430901;-2.960972;7.94;65272.44
+899;Goodison Park;Liverpool;England;53.438690;-2.966419;0.94;65273.38
+900;Totally Wicked Stadium;St Helens;England;53.447532;-2.725906;15.96;65289.34
+901;Merseyrail Community Stadium;Southport;England;53.638118;-2.978788;26.99;65316.33
+902;Deepdale Stadium;Preston;England;53.772215;-2.688561;24.23;65340.56
+903;Mill Farm;Medlar with Wesham;England;53.797400;-2.889712;13.51;65354.07
+904;Bloomfield Road;Blackpool;England;53.804041;-3.045073;10.23;65364.30
+905;Highbury Stadium;Fleetwood;England;53.916343;-3.024629;12.56;65376.86
+906;Globe Arena;Morecambe;England;54.061469;-2.867265;19.14;65395.99
+907;Palmerston Park;Dumfries;Scotland;55.070397;-3.624616;122.35;65518.34
+908;Galabank;Annan;Scotland;54.994642;-3.261417;24.63;65542.98
+909;Brunton Park;Carlisle;England;54.895553;-2.913600;24.80;65567.77
+910;St. James’ Park;Newcastle;England;54.975469;-1.621874;82.99;65650.76
+911;Stadium of Light;Sunderland;England;54.914395;-1.388258;16.39;65667.16
+912;Victoria Park;Hartlepool;England;54.689060;-1.212657;27.47;65694.63
+913;Riverside Stadium;Middlesbrough;England;54.578313;-1.216915;12.32;65706.94
+914;Darlington Arena;Darlington;England;54.508426;-1.534406;21.90;65728.85
+915;Elland Road;Leeds;England;53.781107;-1.559619;80.89;65809.74
+916;Valley Parade Stadium;Bradford;England;53.804337;-1.759364;13.37;65823.11
+917;John Smith’s Stadium;Huddersfield;England;53.654349;-1.768300;16.69;65839.80
+918;Turf Moor;Burnley;England;53.789364;-2.229850;33.88;65873.67
+919;Wham Stadium;Accrington;England;53.765401;-2.370969;9.65;65883.32
+920;Gigg Lane;Bury;England;53.580554;-2.294921;21.16;65904.48
+921;Spotland Stadium;Rochdale;England;53.620795;-2.179913;8.81;65913.29
+922;Boundary Park;Oldham;England;53.555224;-2.128340;8.05;65921.33
+923;Broadhurst Park;Manchester;England;53.516598;-2.180385;5.50;65926.84
+924;Tameside Stadium;Ashton-under-Lyne;England;53.494247;-2.115242;4.97;65931.81
+925;Academy Stadium;Manchester;England;53.481266;-2.192813;5.33;65937.14
+926;Etihad Stadium;Manchester;England;53.483056;-2.200278;0.53;65937.67
+927;Moor Lane;Salford;England;53.513604;-2.276907;6.10;65943.77
+928;Old Trafford;Manchester;England;53.463056;-2.291389;5.70;65949.48
