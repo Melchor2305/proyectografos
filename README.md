@@ -22,9 +22,9 @@ Si lo guardas en otro sitio, indícalo con `--mundo ruta/al/world.geojson`.
 
 ## Calcular un tour
 En la terminal, dentro de la carpeta del proyecto, escribe:
-
-```./tsp_estadios estadios_uefa_actualizado.csv --inicio "Old Trafford"```
-
+```
+./tsp_estadios estadios_uefa_actualizado.csv --inicio "Old Trafford"
+```
 En Windows escribe `tsp_estadios.exe` en vez de `tsp_estadios`.
 
 Se puede cambiar "Old Trafford" por otro estadio/equipo, sin importar las tíldes ni las mayúsculas.
@@ -32,9 +32,9 @@ Si no escribes `--inicio` el programa te lo pregunta.
 
 ## Ver el tour en un mapa
 Con el recorrido ya calculado escribe:
-
-```python mapa_ruta.py ruta.csv --extent todo```
-
+```
+python mapa_ruta.py ruta.csv --extent todo
+```
 Se crean dos ficheros:
 - Una imagen con el mapa de todo el recorrido dibujado, la linea va cambiando de color según se vaya distanciando(formato `png`).
 - Una animación que va dibujando el recorrido paso a paso (formato `gif`).
