@@ -9,12 +9,12 @@ Imagínese realizar un tour por toda Europa visitando estadios. Nuestro proyecto
 
 ## Instalación
 Desde la carpeta "proyectografos" descargar:
-
+`
 git clone <URL-del-repositorio>
 cd <carpeta-del-repositorio>
 pip install matplotlib pillow
 g++ -O2 -std=c++17 -o tsp_estadios tsp_estadios.cpp
-
+`
 ## Descargar mapa
 El mapa base es *world.geojson*.
 Está incluido en el repositorio, así que no hay que descargar nada más: mapa_ruta.py lo busca por defecto en la misma carpeta que el script. 
@@ -23,7 +23,7 @@ Si lo guardas en otro sitio, indícalo con --mundo ruta/al/world.geojson.
 ## Calcular un tour
 En la terminal, dentro de la carpeta del proyecto, escribe:
 
-./tsp_estadios estadios_uefa_actualizado.csv --inicio "Old Trafford"
+`./tsp_estadios estadios_uefa_actualizado.csv --inicio "Old Trafford"`
 
 En Windows escribe *tsp_estadios.exe* en vez de *tsp_estadios*.
 
@@ -33,7 +33,7 @@ Si no escribes *--inicio* el programa te lo pregunta.
 ## Ver el tour en un mapa
 Con el recorrido ya calculado escribe:
 
-python mapa_ruta.py ruta.csv --extent todo
+`python mapa_ruta.py ruta.csv --extent todo`
 
 Se crean dos ficheros:
 - Una imagen con el mapa de todo el recorrido dibujado, la linea va cambiando de color según se vaya distanciando(formato *png*).
