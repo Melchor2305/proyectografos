@@ -104,6 +104,4 @@ Opciones:
 - `mapa_ruta.png`: mapa final en imagen (se genera al ejecutar `mapa_ruta.py`).
 - `mapa_ruta.gif`: animación del mapa final (se genera al ejecutar `mapa_ruta.py`).
 - `ejemplos_busqueda.md` : listado de posibles ejemplo de equipos o estadios para pruebas.
-- Recorrido calculado --> `ruta.py`
-- Mapa final imagen (Varía depende el punto de salida) --> `mapa_ruta.png`
-- Animación del mapa final --> `mapa_ruta.gif`
+
