@@ -9,13 +9,13 @@ Imagínese realizar un tour por toda Europa visitando estadios. Nuestro proyecto
 
 ## Instalación
 
-# 1. Abrir una terminal
+#### 1. Abrir una terminal
 
 - **Ubuntu / Linux:** abre la aplicación *Terminal*.
 - **macOS:** abre la aplicación *Terminal*.
 - **Windows:** primero hay que instalar WSL (solo la primera vez). Abre *PowerShell como administrador*, ejecuta `wsl --install` y reinicia el ordenador. Después abre la aplicación **Ubuntu** desde el menú Inicio: esa es la terminal que se usa en todos los pasos siguientes.
 
-# 2. Instalar lo necesario
+#### 2. Instalar lo necesario
 
 Ubuntu, Linux y Windows (WSL):
 
@@ -32,7 +32,7 @@ pip3 install matplotlib pillow
 
 Si usas Anaconda: `conda install matplotlib pillow`.
 
-# 3. Descargar el proyecto
+#### 3. Descargar el proyecto
 
 ```
 git clone https://github.com/Melchor2305/proyectografos.git
@@ -41,7 +41,7 @@ cd proyectografos
 
 Si no quieres usar git, en la página del repositorio pulsa **Code > Download ZIP**, descomprime el archivo y entra en la carpeta resultante con `cd`.
 
-# 4. Compilar el programa
+#### 4. Compilar el programa
 
 ```
 g++ -O2 -std=c++17 -o tsp_estadios tsp_estadios.cpp
