@@ -103,5 +103,5 @@ Opciones:
 - `ruta.csv`: recorrido calculado (se genera al ejecutar `tsp_estadios`).
 - `mapa_ruta.png`: mapa final en imagen (se genera al ejecutar `mapa_ruta.py`).
 - `mapa_ruta.gif`: animación del mapa final (se genera al ejecutar `mapa_ruta.py`).
-- `ejemplos_busqueda.md` : listado de posibles ejemplo de equipos o estadios para pruebas.
+- `ejemplos_busqueda.md`: lista de equipos y estadios que puedes usar como punto de salida para probar distintos casos.
 
