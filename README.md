@@ -64,14 +64,18 @@ En Windows escribe `tsp_estadios.exe` en vez de `tsp_estadios`.
 Se puede cambiar "Old Trafford" por otro estadio/equipo, sin importar las tíldes ni las mayúsculas.
 Si no escribes `--inicio` el programa te lo pregunta.
 
+Puedes excluir paises con la opcion --excluir "A,B" (separas los paises a excluir entre comas).
+Puedes pedir que no te genere el listado de todos los estadios con la opcion --sin-listado .
+
 ## Ver el tour en un mapa
-Con el recorrido ya calculado escribe:
+Con el recorrido ya calculado escribe(en la terminal de la carpeta donde esten los archivos):
 ```
 python mapa_ruta.py ruta.csv --extent todo
 ```
 Se crean dos ficheros:
 - Una imagen con el mapa de todo el recorrido dibujado, la linea va cambiando de color según se vaya distanciando(formato `png`).
 - Una animación que va dibujando el recorrido paso a paso (formato `gif`).
+Puedes pedir que no genere el gif, con la opcion --sin-gif
 
 ## Estructura
 La carpeta se divide en varios ficheros:
