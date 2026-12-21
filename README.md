@@ -73,8 +73,7 @@ Otras opciones:
 - `--excluir "A,B"`: quita países del recorrido, separados por comas y con el nombre en inglés del CSV. Por ejemplo, `--excluir "Greenland,Russia,Kazakhstan"`.
 - `--sin-listado`: no imprime por pantalla el listado de estadios.
 
-En el archivo: "ejemplos_busqueda.md" se da un listado de posibles equipos/estadios que se pueden utilizar como punto de salida para diferentes pruebas, o casos.
-
+En "ejemplos_busqueda.md" hay una lista de equipos y estadios que puedes usar como punto de salida para probar distintos casos.
 ## Ver el tour en un mapa
 
 Con el recorrido ya calculado, en la misma carpeta escribe:
