@@ -48,8 +48,8 @@ g++ -O2 -std=c++17 -o tsp_estadios tsp_estadios.cpp
 ```
 
 Si todo va bien no muestra nada y aparece un archivo nuevo llamado `tsp_estadios`.
-```
-### Descargar el mapa
+
+## Descargar el mapa
 El mapa base es `world.geojson`.
 Está incluido en el repositorio, así que no hay que descargar nada más: `mapa_ruta.py` lo busca por defecto en la misma carpeta que el script. 
 Si lo guardas en otro sitio, indícalo con `--mundo ruta/al/world.geojson`.
